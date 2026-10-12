@@ -1,0 +1,111 @@
+{
+  "graphName": "resident-operator-validation",
+  "initializers": [],
+  "inputs": [
+    {
+      "name": "A",
+      "dataType": 1,
+      "shape": [
+        2,
+        511,
+        1024
+      ]
+    },
+    {
+      "name": "B",
+      "dataType": 1,
+      "shape": [
+        1024,
+        4096
+      ]
+    },
+    {
+      "name": "bias",
+      "dataType": 1,
+      "shape": [
+        4096
+      ]
+    },
+    {
+      "name": "scale",
+      "dataType": 1,
+      "shape": [
+        4096
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "Y",
+      "dataType": 1,
+      "shape": [
+        2,
+        511,
+        4096
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "projection",
+      "opType": "MatMul",
+      "inputs": [
+        "A",
+        "B"
+      ],
+      "outputs": [
+        "p"
+      ]
+    },
+    {
+      "name": "bias-add",
+      "opType": "Add",
+      "inputs": [
+        "p",
+        "bias"
+      ],
+      "outputs": [
+        "z"
+      ]
+    },
+    {
+      "name": "activation",
+      "opType": "Relu",
+      "inputs": [
+        "z"
+      ],
+      "outputs": [
+        "r"
+      ]
+    },
+    {
+      "name": "normalization",
+      "opType": "LayerNormalization",
+      "inputs": [
+        "r",
+        "scale",
+        "bias"
+      ],
+      "outputs": [
+        "n"
+      ],
+      "attributes": {
+        "axis": -1,
+        "epsilon": 1e-05
+      }
+    },
+    {
+      "name": "Y",
+      "opType": "Softmax",
+      "inputs": [
+        "n"
+      ],
+      "outputs": [
+        "Y"
+      ],
+      "attributes": {
+        "axis": -1
+      }
+    }
+  ]
+}

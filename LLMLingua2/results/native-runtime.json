@@ -1,0 +1,23 @@
+{
+  "node": "v22.20.0",
+  "runtime": "SpikyPanda ComputeGraph.infer, generic registered ONNX kernels",
+  "source_sha256": {
+    "packages/dev/core/src/compute/compute.node.base.ts": "00691b80b934af7dc14bc2fd6b85646127650edafbba8318846a9d5bd0349d71",
+    "packages/dev/core/src/compute/compute.graph.ts": "5791d3474610ae1ea6eab47f54b61257cf6b53ae0cc895dd800c640d78d8184b",
+    "packages/dev/onnx/src/onnx/ops/activations.ts": "d000867ec6904282921923b9ec44101bca8d3b7648419b0f7a24bb973d93bb10",
+    "packages/dev/onnx/src/onnx/ops/conv.ts": "10cbd429ea702e569dfe36cd43387740555cf396469c98e64610ed263adc8c56",
+    "packages/dev/onnx/src/onnx/ops/dsp.ts": "6476a2cf6c41eda0ce0a98bd3c702e68c28f56b5cf87edec21e0ec375e249cfb",
+    "packages/dev/onnx/src/onnx/ops/index.ts": "07ebf07213c6905748f5e64e4b6999886732d099c43d52e7be3683a2bdc4c44c",
+    "packages/dev/onnx/src/onnx/ops/math.ts": "97eef5bf19f6a22a5e6b5c07d34f6025dffa48a36f90422048baffb22ee437bd",
+    "packages/dev/onnx/src/onnx/ops/matrix.ts": "17fbe8f2dcda68fc78fe5777c42af0013b576fb4ebb3f7ed2a6a96070542a2df",
+    "packages/dev/onnx/src/onnx/ops/misc.ts": "487a36b93f09ec653a5dd38a72f8df87af6ce2657ab77874a6fb1633e3a93f04",
+    "packages/dev/onnx/src/onnx/ops/normalization.ts": "e62451fac54b79970a6e470e81b333fa7e7ce1b7a3135dfb44a895afce9be915",
+    "packages/dev/onnx/src/onnx/ops/quant.ts": "9ac06f1cad5f5f7e4db6a75c229bae062de94e7d605df2e0f450dac204f85240",
+    "packages/dev/onnx/src/onnx/ops/recurrent.ts": "695d5ef18570045ea490eefa7fe17749428421f5d60f9a3b46257fb1cac7798f",
+    "packages/dev/onnx/src/onnx/ops/selection.ts": "3274329b09558f43f08643d75d2311b308e1795ccf142196b838721f14d1aeaa",
+    "packages/dev/onnx/src/onnx/ops/tensor-utils.ts": "8b29f4e61ae42e3ac2289eff748cc6f2b6dfa22a949676e1e98a20850f08496f",
+    "packages/dev/onnx/src/onnx/onnx-parser.ts": "04f88269109de0af38c87fb3876255fe77883c36c1fc71dc0437d8ece486d7bb",
+    "packages/dev/onnx/src/onnx/graph-builder.ts": "53d2a95c7fe694c867d8305e8db661893b01f307eeaa5205dcd6354490961f95",
+    "packages/dev/onnx/src/onnx/registry.ts": "b814e530857acff15ab22ea95001da241356e4462ff25c027d7407d79d1ec7e6"
+  }
+}

@@ -1,0 +1,9 @@
+[
+ {"name":"projection-short","a":[1,22,1024],"b":[1024,1024],"constant_b":true},
+ {"name":"ffn-expand-short","a":[1,22,1024],"b":[1024,4096],"constant_b":true},
+ {"name":"ffn-contract-short","a":[1,22,4096],"b":[4096,1024],"constant_b":true},
+ {"name":"attention-short","a":[1,16,22,64],"b":[1,16,64,22],"constant_b":false},
+ {"name":"projection-long","a":[2,511,1024],"b":[1024,1024],"constant_b":true},
+ {"name":"ffn-expand-long","a":[2,511,1024],"b":[1024,4096],"constant_b":true},
+ {"name":"attention-long","a":[2,16,511,64],"b":[2,16,64,511],"constant_b":false}
+]

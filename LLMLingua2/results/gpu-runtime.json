@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-10-11T09:13:16.149383+00:00",
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "backend": "PyTorch CUDA kernels called individually by SpikyPanda ComputeGraph.inferAsync",
+  "source_sha256": {
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\Gaume\\spikypanda-harness\\LLMLingua2\\gpu\\backend.mjs": "bf1644f12a70b084485e204e728638b54aa7afc377fc603dfbd3dfaffb477ab0",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\Gaume\\spikypanda-harness\\LLMLingua2\\gpu\\backend.test.mjs": "a7d663d233d769b74317c40d5e97fb85d7cbdf417c6e866cc9bb3b51a6dd0381",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\Gaume\\spikypanda-harness\\LLMLingua2\\gpu\\README.md": "dc10215bfc071474f8253a82a18a8177c31e4f9126665ce36b3b5b96dd0a147d",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\Gaume\\spikypanda-harness\\LLMLingua2\\gpu\\run.mjs": "c30538a5dab3292ea40b05a46e9e1b81c4a8b533998a3a17709e59288e4f79cb",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\Gaume\\spikypanda-harness\\LLMLingua2\\gpu\\worker.py": "96f0e1f3efbe29fa95c368a0c9f2b13a703f079e35072ef02ab2e88137f3eeb0",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\Gaume\\spikypanda-harness\\LLMLingua2\\validate.py": "45a425dd6947523c3faef7f05e2902dc8ddeabd6155d30b1036468633cb7f385",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\core\\src\\compute\\compute.node.base.ts": "4aeaac137fd250012f28d5e9abf8dc52544c7420a88028bdc737dd136b7df39e",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\core\\src\\execution\\execution.graph.ts": "a4dac45c26ae02dbeed317973d08b7af4ff76fbfb034da4614d995cc46f7d50e",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\core\\src\\execution\\execution.scheduler.ts": "a0ade9c9b6189354688f9f655bdcadd77e47db7882cd02951413777f578a1a8a",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\tests\\execution\\async-compute.test.ts": "07960f4639b4d50fb21aa4597f5ce9d85770ad4da35044848fd3c6152b21c0e6"
+  },
+  "exact_export_reference": "manifest.json",
+  "validation": "validation-spikypanda-gpu.json",
+  "cpu_and_async_tests_passed": 263,
+  "backend_tests_passed": 3,
+  "preexisting_static_cycle_failure_reproduced_on_HEAD": true
+}

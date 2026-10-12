@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "suites": 7,
+  "tests": 231,
+  "compile": "Core and ONNX TypeScript build passed",
+  "command": "node -e require('jest-cli').run([...]) --runInBand --silent --runTestsByPath",
+  "test_files": [
+    "packages/tests/onnx-ops/transpose-cache.test.ts",
+    "packages/tests/onnx-ops/generic-kernel-optimizations.test.ts",
+    "packages/tests/onnx-ops/transformer-ops.test.ts",
+    "packages/tests/onnx-ops/onnx-ops.test.ts",
+    "packages/tests/execution/async-compute.test.ts",
+    "packages/tests/onnx-plugin/model-streaming.test.ts",
+    "packages/tests/onnx-plugin/model-validated.test.ts"
+  ],
+  "test_source_sha256": {
+    "packages/tests/onnx-ops/transpose-cache.test.ts": "16a32e1e22bb23286a4b6af99188db5f18f9e131b067e0c7d5fc49492337c748",
+    "packages/tests/onnx-ops/generic-kernel-optimizations.test.ts": "9b25f9b698b2f18be32ae99e5f526cefd8145cd2e091eab158780ef99e577d1f",
+    "packages/tests/onnx-ops/transformer-ops.test.ts": "c8dc59c5648270ea2a69e8a2c5cc11b1f7071dc5c8a1a8ae190ca2ed14e38980",
+    "packages/tests/onnx-ops/onnx-ops.test.ts": "15e367b768eb4e387f759d9d456e7ffcf1c9ed48618eed86c8c2447298c82fe0",
+    "packages/tests/execution/async-compute.test.ts": "07960f4639b4d50fb21aa4597f5ce9d85770ad4da35044848fd3c6152b21c0e6",
+    "packages/tests/onnx-plugin/model-streaming.test.ts": "f47f2826d72d29755f86c139736970b8ca1508f4b2afcb47855ef34a6d891f2e",
+    "packages/tests/onnx-plugin/model-validated.test.ts": "292cb483e3343e82a1d6fcd08f693d7722607ba6ba2c50cffe87fc4b854e503a"
+  },
+  "note": "Final formatted sources tested successfully after the timed full-model campaign."
+}

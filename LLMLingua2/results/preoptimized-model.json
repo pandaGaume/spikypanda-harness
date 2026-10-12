@@ -1,0 +1,6989 @@
+{
+  "status": "passed",
+  "optimizer": "OnnxConstantTransposeOptimizer implements IOptimizer<OnnxParseResult>",
+  "source_topology_sha256": "7f0784873ff8c805ea1cf1e8dc00ccb8d29f95c533cf536ad066130862f5f0fa",
+  "source_sha256": {
+    "core/src/graph/graph.optimizer.ts": "91e5925ab93482e1de133187da6fd72c30998be3a3efd35455a9493c93ef7fad",
+    "onnx/src/onnx/optimization/constant-transpose.optimizer.ts": "631d31c8fe47e1eddcacfe32c43b0e610282c7e65e98a9a65c5093b9324425b0"
+  },
+  "before": {
+    "nodes": 2511,
+    "initializers": 391,
+    "transposes": 241
+  },
+  "after": {
+    "nodes": 2366,
+    "initializers": 391,
+    "transposes": 96,
+    "weights_bytes": 2235781128
+  },
+  "optimization_seconds": 5.100776,
+  "removed_node_indices": [
+    57,
+    60,
+    81,
+    141,
+    146,
+    157,
+    162,
+    165,
+    184,
+    243,
+    248,
+    259,
+    264,
+    267,
+    286,
+    345,
+    350,
+    361,
+    366,
+    369,
+    388,
+    447,
+    452,
+    463,
+    468,
+    471,
+    490,
+    549,
+    554,
+    565,
+    570,
+    573,
+    592,
+    651,
+    656,
+    667,
+    672,
+    675,
+    694,
+    753,
+    758,
+    769,
+    774,
+    777,
+    796,
+    855,
+    860,
+    871,
+    876,
+    879,
+    898,
+    957,
+    962,
+    973,
+    978,
+    981,
+    1000,
+    1059,
+    1064,
+    1075,
+    1080,
+    1083,
+    1102,
+    1161,
+    1166,
+    1177,
+    1182,
+    1185,
+    1204,
+    1263,
+    1268,
+    1279,
+    1284,
+    1287,
+    1306,
+    1365,
+    1370,
+    1381,
+    1386,
+    1389,
+    1408,
+    1467,
+    1472,
+    1483,
+    1488,
+    1491,
+    1510,
+    1569,
+    1574,
+    1585,
+    1590,
+    1593,
+    1612,
+    1671,
+    1676,
+    1687,
+    1692,
+    1695,
+    1714,
+    1773,
+    1778,
+    1789,
+    1794,
+    1797,
+    1816,
+    1875,
+    1880,
+    1891,
+    1896,
+    1899,
+    1918,
+    1977,
+    1982,
+    1993,
+    1998,
+    2001,
+    2020,
+    2079,
+    2084,
+    2095,
+    2100,
+    2103,
+    2122,
+    2181,
+    2186,
+    2197,
+    2202,
+    2205,
+    2224,
+    2283,
+    2288,
+    2299,
+    2304,
+    2307,
+    2326,
+    2385,
+    2390,
+    2401,
+    2406,
+    2409,
+    2428,
+    2487,
+    2492,
+    2503,
+    2508
+  ],
+  "folds": [
+    {
+      "node": "/model/roberta/encoder/layer.0/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.0.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.0/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.0/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.0.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.0/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.0/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.0.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.0/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.0/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.0.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.0/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.0/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.0.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.0/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.0/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.0.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.0/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.1/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.1.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.1/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.1/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.1.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.1/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.1/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.1.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.1/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.1/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.1.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.1/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.1/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.1.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.1/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.1/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.1.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.1/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.2/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.2.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.2/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.2/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.2.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.2/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.2/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.2.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.2/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.2/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.2.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.2/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.2/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.2.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.2/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.2/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.2.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.2/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.3/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.3.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.3/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.3/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.3.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.3/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.3/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.3.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.3/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.3/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.3.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.3/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.3/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.3.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.3/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.3/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.3.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.3/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.4/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.4.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.4/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.4/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.4.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.4/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.4/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.4.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.4/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.4/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.4.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.4/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.4/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.4.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.4/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.4/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.4.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.4/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.5/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.5.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.5/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.5/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.5.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.5/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.5/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.5.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.5/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.5/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.5.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.5/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.5/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.5.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.5/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.5/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.5.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.5/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.6/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.6.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.6/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.6/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.6.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.6/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.6/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.6.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.6/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.6/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.6.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.6/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.6/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.6.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.6/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.6/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.6.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.6/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.7/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.7.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.7/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.7/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.7.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.7/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.7/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.7.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.7/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.7/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.7.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.7/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.7/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.7.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.7/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.7/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.7.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.7/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.8/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.8.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.8/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.8/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.8.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.8/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.8/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.8.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.8/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.8/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.8.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.8/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.8/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.8.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.8/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.8/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.8.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.8/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.9/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.9.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.9/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.9/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.9.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.9/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.9/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.9.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.9/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.9/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.9.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.9/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.9/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.9.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.9/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.9/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.9.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.9/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.10/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.10.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.10/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.10/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.10.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.10/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.10/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.10.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.10/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.10/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.10.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.10/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.10/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.10.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.10/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.10/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.10.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.10/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.11/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.11.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.11/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.11/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.11.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.11/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.11/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.11.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.11/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.11/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.11.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.11/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.11/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.11.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.11/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.11/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.11.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.11/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.12/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.12.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.12/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.12/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.12.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.12/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.12/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.12.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.12/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.12/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.12.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.12/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.12/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.12.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.12/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.12/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.12.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.12/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.13/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.13.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.13/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.13/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.13.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.13/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.13/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.13.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.13/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.13/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.13.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.13/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.13/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.13.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.13/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.13/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.13.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.13/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.14/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.14.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.14/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.14/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.14.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.14/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.14/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.14.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.14/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.14/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.14.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.14/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.14/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.14.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.14/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.14/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.14.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.14/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.15/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.15.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.15/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.15/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.15.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.15/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.15/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.15.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.15/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.15/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.15.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.15/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.15/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.15.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.15/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.15/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.15.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.15/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.16/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.16.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.16/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.16/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.16.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.16/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.16/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.16.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.16/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.16/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.16.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.16/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.16/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.16.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.16/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.16/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.16.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.16/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.17/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.17.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.17/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.17/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.17.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.17/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.17/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.17.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.17/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.17/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.17.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.17/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.17/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.17.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.17/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.17/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.17.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.17/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.18/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.18.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.18/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.18/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.18.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.18/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.18/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.18.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.18/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.18/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.18.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.18/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.18/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.18.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.18/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.18/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.18.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.18/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.19/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.19.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.19/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.19/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.19.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.19/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.19/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.19.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.19/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.19/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.19.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.19/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.19/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.19.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.19/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.19/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.19.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.19/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.20/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.20.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.20/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.20/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.20.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.20/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.20/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.20.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.20/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.20/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.20.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.20/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.20/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.20.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.20/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.20/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.20.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.20/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.21/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.21.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.21/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.21/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.21.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.21/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.21/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.21.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.21/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.21/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.21.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.21/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.21/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.21.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.21/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.21/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.21.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.21/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.22/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.22.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.22/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.22/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.22.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.22/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.22/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.22.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.22/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.22/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.22.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.22/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.22/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.22.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.22/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.22/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.22.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.22/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.23/attention/self/query/Transpose",
+      "input": "model.roberta.encoder.layer.23.attention.self.query.weight",
+      "output": "/model/roberta/encoder/layer.23/attention/self/query/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.23/attention/self/key/Transpose",
+      "input": "model.roberta.encoder.layer.23.attention.self.key.weight",
+      "output": "/model/roberta/encoder/layer.23/attention/self/key/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.23/attention/self/value/Transpose",
+      "input": "model.roberta.encoder.layer.23.attention.self.value.weight",
+      "output": "/model/roberta/encoder/layer.23/attention/self/value/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.23/attention/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.23.attention.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.23/attention/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 4194304
+    },
+    {
+      "node": "/model/roberta/encoder/layer.23/intermediate/dense/Transpose",
+      "input": "model.roberta.encoder.layer.23.intermediate.dense.weight",
+      "output": "/model/roberta/encoder/layer.23/intermediate/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        4096,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        4096
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/roberta/encoder/layer.23/output/dense/Transpose",
+      "input": "model.roberta.encoder.layer.23.output.dense.weight",
+      "output": "/model/roberta/encoder/layer.23/output/dense/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        1024,
+        4096
+      ],
+      "outputShape": [
+        4096,
+        1024
+      ],
+      "dataType": 1,
+      "bytes": 16777216
+    },
+    {
+      "node": "/model/classifier/Transpose",
+      "input": "model.classifier.weight",
+      "output": "/model/classifier/Transpose_output_0",
+      "permutation": [
+        1,
+        0
+      ],
+      "inputShape": [
+        2,
+        1024
+      ],
+      "outputShape": [
+        1024,
+        2
+      ],
+      "dataType": 1,
+      "bytes": 8192
+    }
+  ],
+  "initializers": [
+    {
+      "name": "model.roberta.embeddings.word_embeddings.weight",
+      "dataType": 1,
+      "dims": [
+        250102,
+        1024
+      ],
+      "offset": 0,
+      "length": 1024417792,
+      "sha256": "6f708168a7abe685119b8f5801e5736b8ed7bd07a03612d0759bbafe60be9275"
+    },
+    {
+      "name": "model.roberta.embeddings.position_embeddings.weight",
+      "dataType": 1,
+      "dims": [
+        514,
+        1024
+      ],
+      "offset": 1024417792,
+      "length": 2105344,
+      "sha256": "d3f696fb90418fda50fe74351835477801ab547a4264663e62059cd41b3b6dd4"
+    },
+    {
+      "name": "model.roberta.embeddings.token_type_embeddings.weight",
+      "dataType": 1,
+      "dims": [
+        1,
+        1024
+      ],
+      "offset": 1026523136,
+      "length": 4096,
+      "sha256": "d1708f2e53aae1cc9f10921df69adb5f2bc664fde858d8be2aa03ac4dea7c78b"
+    },
+    {
+      "name": "model.roberta.embeddings.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026527232,
+      "length": 4096,
+      "sha256": "ee60ac0bb573ac6acf1d16fceb041957b93e3511b6a7931841ee1b8c1fa3a2f5"
+    },
+    {
+      "name": "model.roberta.embeddings.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026531328,
+      "length": 4096,
+      "sha256": "5d73269e25a9a979cf6552e7a9e72a31910350b7ab2072937bc023172bce0fd5"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026535424,
+      "length": 4096,
+      "sha256": "c02912cf94efc7c5813ba183218448a206c41ced6a4ce6006c13cc91bb2a12af"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026539520,
+      "length": 4096,
+      "sha256": "dd3138a86b723684403126cb114f07ff2b4ecda3778927ea38b472545f452a0b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026543616,
+      "length": 4096,
+      "sha256": "a8884bb0d136ddc2df76df723d8318ee476baa7363c7488296c8c94f492223b4"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026547712,
+      "length": 4096,
+      "sha256": "e8c0dfe5f16568b7afb68366776be250bc74316269f39148c5b43b63b45b80cd"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026551808,
+      "length": 4096,
+      "sha256": "aa8e3293467c1af2fc7ec8c65b9a083ba48637ebdb06fa33a7d07fea8e8983da"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026555904,
+      "length": 4096,
+      "sha256": "3922b39d23cd373ea40defad976e62b66cd29bcd00411ae1fd10d3ce87728fbe"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026560000,
+      "length": 16384,
+      "sha256": "5f572aaa189524866e50e6770cfe8a8456e6cd284c943bc79bc05b78ed03af28"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026576384,
+      "length": 4096,
+      "sha256": "cea41dfd5dcbf61fcdd42d9b2812b42953be1d5898284b3a35f69ba57e3d5356"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026580480,
+      "length": 4096,
+      "sha256": "8d861201f96830f3d510a817b7bfaa104bcd224654cd305815237d15e35cba5f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.0.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026584576,
+      "length": 4096,
+      "sha256": "b18c2bc548be89fbd98d020ca743ce440e5c0bf4bc2c7c9ca0b18984d36ecc80"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026588672,
+      "length": 4096,
+      "sha256": "8a1752c3b54e124e661b835c89caf4346d5aafbd0eae5a58612de663a9c5d137"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026592768,
+      "length": 4096,
+      "sha256": "46b4f9f7fbb50e4717ef2342286b7544febd7579b91ce8a17853a8ec9b9921b2"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026596864,
+      "length": 4096,
+      "sha256": "0f3643aacd54fd80a58345c36142c7489645853a25fac77ae1978a03dcf6bd46"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026600960,
+      "length": 4096,
+      "sha256": "766cecc8b016af7ff7b1c460854c15b176b3f033a998dd6839226ed098b26f45"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026605056,
+      "length": 4096,
+      "sha256": "ba443b08a9ef8d5f262ffa2dd951affeaba736e5963d6375835f777d7b21ce57"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026609152,
+      "length": 4096,
+      "sha256": "d23c269fe7a6897278986290e22723546c32e336ca2ae3b6b0d7024a621d51a0"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026613248,
+      "length": 16384,
+      "sha256": "2756518ced5fc901fd2c71c0df663c9d3cea4a95ae7de7f2e0a0a7af3d40dd7e"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026629632,
+      "length": 4096,
+      "sha256": "4a0638306d96ddb3c652d694fa67ffbc70fc29ef5b8f72b76f9d5668f7555bca"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026633728,
+      "length": 4096,
+      "sha256": "c1dd37f8bdbe57a0a474efb830ebc19591d223a4171f14237fff34a7653d62ad"
+    },
+    {
+      "name": "model.roberta.encoder.layer.1.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026637824,
+      "length": 4096,
+      "sha256": "90d9e238b4a294a9c1a68510084496e85d0ed73adf0ee9e9b983f16b0956dcad"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026641920,
+      "length": 4096,
+      "sha256": "f39b3adf04b437c9e25cf86bf34f1e24ec0068d85bf178ebfac050b09625469a"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026646016,
+      "length": 4096,
+      "sha256": "8a46f1819b2f21704c238aa41709f5fc8192c4bb83434995beb05a1cdbf55efb"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026650112,
+      "length": 4096,
+      "sha256": "2a84968abc3d23a71486cb06d93959995ae66085520df1a774a6124c6b9ef4e9"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026654208,
+      "length": 4096,
+      "sha256": "e7d2b9051f2214403cae0e8fd512e8544491f185e18a87c63628daf8d753bc64"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026658304,
+      "length": 4096,
+      "sha256": "4934bd5ed83a2d6c5a1eb5a6af7da08116f70e68db065bbdd34bdfd1bdff2ef2"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026662400,
+      "length": 4096,
+      "sha256": "40da79d1a0736e794179d6245be45880f327e9bbfbcdfd8d274d171fba8ab7db"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026666496,
+      "length": 16384,
+      "sha256": "ff458ee83ed24872eabb19da4675277da09801c134f21c6975e72e71ea542498"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026682880,
+      "length": 4096,
+      "sha256": "6ce160b30805112c8b7c304310379099f114f69ddfd2f5a5abab20487cb6f234"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026686976,
+      "length": 4096,
+      "sha256": "033eda31c117fffa921bd869489ebfebaea0b9815d4601686aa6a0487ed4aa35"
+    },
+    {
+      "name": "model.roberta.encoder.layer.2.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026691072,
+      "length": 4096,
+      "sha256": "6690c60899e6c20876690b9886e891b8978331bbab2b91193735e00680bb362c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026695168,
+      "length": 4096,
+      "sha256": "46410e2a34101c74070615b7600da1734cad5b2896e1a9cc6a6e8ae9cfeeb4db"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026699264,
+      "length": 4096,
+      "sha256": "ef2567074d52e6df2aabdf58701a8687709b38b5696c4e90565e7a265561d11c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026703360,
+      "length": 4096,
+      "sha256": "d7ebfa1d4e437ceabd55f3823fcdf890cfc718e632aa3a6ca92e07ffe7988de1"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026707456,
+      "length": 4096,
+      "sha256": "f742c53a6bc3b6e299ede45088e91dd6cc6fef7c6c1d92b575ca82c0f5d8f4db"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026711552,
+      "length": 4096,
+      "sha256": "8ad293415a4908e69e62217d877ddf5fcab7b3f2a56fdc32998b61c410c90969"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026715648,
+      "length": 4096,
+      "sha256": "6bf91573282794eaeceb67853704116d6e510d1a1aac5fdbdfcfc1f6099157ec"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026719744,
+      "length": 16384,
+      "sha256": "d3420969575845dc5003aefe4cb7d0207e5f5708567f6e7957f5b2139ca4abde"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026736128,
+      "length": 4096,
+      "sha256": "240ee57dc326648ac0b2519e222dce6386927307994e317a72a9f844ea7b7386"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026740224,
+      "length": 4096,
+      "sha256": "bc1146be06615a23dda9d5a2a94c3727be8c44bedffafab0da6ea0726e512a6b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.3.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026744320,
+      "length": 4096,
+      "sha256": "282a34c0caef7902b672ef599197985cdfdc1a452903217a18a13b2a0126df02"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026748416,
+      "length": 4096,
+      "sha256": "33e576811e7e85b9202f4ba8cf463f4bffccafb73fe8e1005fea4f413cdb8635"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026752512,
+      "length": 4096,
+      "sha256": "abb8068b004791ff6a3696ce498ba8d1d5f67fb7cfcccb26fb307a626030f4db"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026756608,
+      "length": 4096,
+      "sha256": "db233e13a3daa8c731ede6c88e58d6fcf676f6d7106b9c6ea448053dbb9d6cf7"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026760704,
+      "length": 4096,
+      "sha256": "a91bc6b40b4c6aaa3720113f8cafc2d56ea89cd96082f46f978ed863676e6a6c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026764800,
+      "length": 4096,
+      "sha256": "c35257349775f0d9d1e86ba5092589a13b3b6bae0b65d99cb3d2d7526d7ea03d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026768896,
+      "length": 4096,
+      "sha256": "292cec06dfc2172c286166e182a9f35b14aad96a2ea08186012e522df7654048"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026772992,
+      "length": 16384,
+      "sha256": "222ce6851681a91abb9ae481e90886e84bccac24bfe9ed2dbbc846a21b2333ca"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026789376,
+      "length": 4096,
+      "sha256": "0edfb42f7ed88cf701b4903180af6f51939636a3cccb8a96fe00cf0c59cbcf50"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026793472,
+      "length": 4096,
+      "sha256": "39f5d8332ab5fdfaeca4a919ebaab50cd5fdb667f500d572170d3307d4038b58"
+    },
+    {
+      "name": "model.roberta.encoder.layer.4.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026797568,
+      "length": 4096,
+      "sha256": "184437c7daaea8b88a9316506fe549a612e7dc6c450c0bce49b59ce5f7d08f1e"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026801664,
+      "length": 4096,
+      "sha256": "e8a11f52098e1ae479876fcaeabbe69af1c1d87fc3690701fc07f8d08d533506"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026805760,
+      "length": 4096,
+      "sha256": "aca6106dc77c0a1bfe42c0140915b4dba792664605162201e565ffc4d4e9b918"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026809856,
+      "length": 4096,
+      "sha256": "b421d6a305ba5a1c4cadde60211ce6bae30825709ab0940aa4b711eef274bcd9"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026813952,
+      "length": 4096,
+      "sha256": "8c26aa6425a0459eae1cae0e1ceffec9a20e0a78106a297b4b446c9b568ba420"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026818048,
+      "length": 4096,
+      "sha256": "6d492e5d8420bf401157a671a50abec5bf2299d16aa9422666d5e3d67af83fc3"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026822144,
+      "length": 4096,
+      "sha256": "c205764068a5a58e8acb506d5c088b07634d797cc5847a1f1864d8aab781a986"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026826240,
+      "length": 16384,
+      "sha256": "4d171d43bf4cb8d8e2a5f7398159b4e12ca5211cf7e0b6eb08bf58cd269c09f1"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026842624,
+      "length": 4096,
+      "sha256": "a5bc7a49557788a5993c0968e809afecac17ea95df2f27c4cbd0543ee545c9a8"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026846720,
+      "length": 4096,
+      "sha256": "7818ef5c51323bec9afcda01d91c86cf5572707054f9f7b0bcc386cab3310956"
+    },
+    {
+      "name": "model.roberta.encoder.layer.5.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026850816,
+      "length": 4096,
+      "sha256": "894104d1a7498ddc6b63f8415579fe1aeb9500850b4fe6714c081b2283c43db9"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026854912,
+      "length": 4096,
+      "sha256": "de7760367797accdb9bd98dd561ec205863a4a4e3a2afb7bcbfacf487dc79d42"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026859008,
+      "length": 4096,
+      "sha256": "c2810be0637c2c2f108be67375402d5ea2f7c92c88672824999d8b6558987565"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026863104,
+      "length": 4096,
+      "sha256": "5aa1a63b7385709b16096cef5b938daa44ef3f6cd9a04d2ed62ff0c5e019272c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026867200,
+      "length": 4096,
+      "sha256": "afd66ea9a0cab2f0515d1b53f2dcc010c0f70127271f78f882ca618e8a8b666f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026871296,
+      "length": 4096,
+      "sha256": "f72e85537b666cbaee1073ae9655a30d1861899caa5a16841e080ccc963da5c4"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026875392,
+      "length": 4096,
+      "sha256": "206509361bde32f104ace530cc18da8ee6682f5617bdfd02b50b534234b47c94"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026879488,
+      "length": 16384,
+      "sha256": "c17901b1a0c54f3816d3ab3f13999c01a0e35aad2ed30d160b537ddedae95c12"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026895872,
+      "length": 4096,
+      "sha256": "670b1dfc12730d1a9db3e15a096a4c1e0f8de3a171712dd79a4152430e1fd6b6"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026899968,
+      "length": 4096,
+      "sha256": "942a9369ff5eba38db17861b9842086c4a17ccbcd94aa8d67331cb42ae9a76bf"
+    },
+    {
+      "name": "model.roberta.encoder.layer.6.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026904064,
+      "length": 4096,
+      "sha256": "a9b3f5963b85477a3304983e3f97fa1c354a3846b4bfe17d081bf230eda3ec90"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026908160,
+      "length": 4096,
+      "sha256": "21153849351d5d42f9aaae3000974ffdd84e4d324cdb0ec89677d4fa5972bbda"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026912256,
+      "length": 4096,
+      "sha256": "6f7a99555717544f69891eb9253176312cb51e4bc36964b66c8893f37e8ee662"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026916352,
+      "length": 4096,
+      "sha256": "e6e4940a06d8ed4d02bfaff3824ff6ce191da3670db8c453195f6b2034f6a5a8"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026920448,
+      "length": 4096,
+      "sha256": "e2c4591b8ff26000139ad02a2d9387b7acb15bfa6c1814958f420b8be797b233"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026924544,
+      "length": 4096,
+      "sha256": "de0b1ef499f3a30778204bdf791e660d2839332ec656dc09ef26e76d161b0ac6"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026928640,
+      "length": 4096,
+      "sha256": "1d827fd050d7fbbfd89940ab4a6d82804b67e64db20110a41d4a3f55bb379492"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026932736,
+      "length": 16384,
+      "sha256": "e6b6f832afa3fc77a585c55c20bba348c9647c7d0c1c227af093a2f5fe94fc77"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026949120,
+      "length": 4096,
+      "sha256": "120dbfe3d79c8dcfea76feb7343b4f3ebbc2fa11a4fbe506de8f1b5da464615c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026953216,
+      "length": 4096,
+      "sha256": "bbd06d2936d164342f35781eb3910c3bb0f2f9582bb5a1d1f54ae56398da3d9c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.7.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026957312,
+      "length": 4096,
+      "sha256": "3c806768ad7246c52da1c258744baf3b932dff05c2caef43eda5b3ed7f48997a"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026961408,
+      "length": 4096,
+      "sha256": "dd3ccefdd4c37e8aed3a30d4edaebe261874b6a6c0afcd4953477161ac6bc263"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026965504,
+      "length": 4096,
+      "sha256": "4a70711ce4047848fcd1706a3c53d5618e2bd04c0b2d7e3bfd3570097de4c41b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026969600,
+      "length": 4096,
+      "sha256": "5f3e71f4baa998d945d4c7f05975519d30d42993727e9a331deb9924332df5e2"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026973696,
+      "length": 4096,
+      "sha256": "1e6ac28d3de13bc03a66e47f26429dd595e69247b447eca115c64aa886b10ac8"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026977792,
+      "length": 4096,
+      "sha256": "edecea5f65e1c7fbece641351d84ecf5b82d354cc7979252b062f305538aa9f9"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1026981888,
+      "length": 4096,
+      "sha256": "8f7434cecf173b4b46b43e6ad26858a71366a99d05bb5eb2b32997a55af0c89f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1026985984,
+      "length": 16384,
+      "sha256": "1f3f2e5c4b0ea7220c6c218f531da1fb5126a63bc67a64887d20e8ba312ccb7f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027002368,
+      "length": 4096,
+      "sha256": "7774aa50c0555ab17df34f285c86d4cadb72b49f0a784309cc4be5b98be50b3d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027006464,
+      "length": 4096,
+      "sha256": "c86e943f1c67acc41ffd43b372fe698be0b08b5e368a2bc069ac9da9d5d99893"
+    },
+    {
+      "name": "model.roberta.encoder.layer.8.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027010560,
+      "length": 4096,
+      "sha256": "f60c42583dfbe9c7007a5025643ca447918d329539cf5b94723ab73710a54c5c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027014656,
+      "length": 4096,
+      "sha256": "34b8319578b2926e8fc48553a24386b28f4b11e794509b72958e7f522f0f1857"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027018752,
+      "length": 4096,
+      "sha256": "508098732f1955090e4a9c3ffaf94c6af2894d8c3ab436f42294301fade65fc5"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027022848,
+      "length": 4096,
+      "sha256": "390983acc87076ac0d2afe34da75787c72ca865507b5004a69316b0585d2e353"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027026944,
+      "length": 4096,
+      "sha256": "95644b1526064ceffb4131e779ec429ee83e47f5fec556f2050c91dfcee8e2aa"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027031040,
+      "length": 4096,
+      "sha256": "0ec36e8405496a230ef7b634c1776269039485292bb4d27a3c015ca90a718c9d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027035136,
+      "length": 4096,
+      "sha256": "d2cf46be2b3490a262f72caf4889b163ac8d1530da4e5ea23a056f3baa7fe503"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027039232,
+      "length": 16384,
+      "sha256": "19fd42717bebcaf170c66f8e73d0c557a9679f6890d458292e61107abea9d1bf"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027055616,
+      "length": 4096,
+      "sha256": "beec283eb85b83465b70900e010aef5c517485647a40e1cb318ef78cb60e829e"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027059712,
+      "length": 4096,
+      "sha256": "a60968892fc6f97c66df1b99009ea4db1c79963428094769668548c891f3aa13"
+    },
+    {
+      "name": "model.roberta.encoder.layer.9.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027063808,
+      "length": 4096,
+      "sha256": "31a3dda0d7140041b9f04f09836d67bd237ffb803b2c557e0815f6ee96c4afd1"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027067904,
+      "length": 4096,
+      "sha256": "83625bde674ff257dbea8bbc3f12faa5692ad343c0c0e19ddc8040afee2a5076"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027072000,
+      "length": 4096,
+      "sha256": "b1daa13c7ebc986a906e1d733efdb2e407897595f392ced29c319c0abf4395a1"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027076096,
+      "length": 4096,
+      "sha256": "7555efb9e91ef43ee8f0771bd5760539c4a4e47b1ae5d96df53e2bcbeb064b85"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027080192,
+      "length": 4096,
+      "sha256": "ec4eed54e468262a6c20cad6b24a691740fc0d9504a60cf14644c638c90f773f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027084288,
+      "length": 4096,
+      "sha256": "743ccedddc9381d43290f2076122734273b32268b9b5d976bf3d3a2e6ff4cf48"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027088384,
+      "length": 4096,
+      "sha256": "bd853b7a98954b2a6365c1db56d0ef200826d039b8afbcfb004a541db1cb0510"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027092480,
+      "length": 16384,
+      "sha256": "e5f770879b50480ee1d4a6874e8b0dc0b70fc4178e7cc9bb728d61d048b84510"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027108864,
+      "length": 4096,
+      "sha256": "6b64a64c9d3c78c614be7b1b57e6fafd725cee6b03492b55ab2f8c70f12d0c4f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027112960,
+      "length": 4096,
+      "sha256": "15586de9b8a626315dc968ae6b0307cc0dc0cdfbdfb5ade8a956d0945c8f8fdd"
+    },
+    {
+      "name": "model.roberta.encoder.layer.10.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027117056,
+      "length": 4096,
+      "sha256": "0419ebba002951629672b8f50d96f7f9d5423944839744d6f523c038c41149bf"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027121152,
+      "length": 4096,
+      "sha256": "e6e57ce308dc7fe48f730067637fad18e496104e6a496cd6d6888dee17fb9ec4"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027125248,
+      "length": 4096,
+      "sha256": "1717b6361c652d6334902360a10d81c4875660787dbac4a34f09a08c539b16a1"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027129344,
+      "length": 4096,
+      "sha256": "36e5f296964875d4d1ba2315d3202f19b98f95128979cd61cae20986ebf7611f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027133440,
+      "length": 4096,
+      "sha256": "5c5e9de1fbc5c8494eabff55454cdf4a367bdf261f1b5585da6cecf050ab133c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027137536,
+      "length": 4096,
+      "sha256": "18de76afa665e24e88b5fb702783b1af39e9130c02c6e364acffdb80110f665b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027141632,
+      "length": 4096,
+      "sha256": "424dd9d19e109b4520a690b6fc89b783509d65c261532beaccb4b369debdec33"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027145728,
+      "length": 16384,
+      "sha256": "f2211b6c3608c654729d92c017b99e771af5264ea2479d76d19d8df897f50071"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027162112,
+      "length": 4096,
+      "sha256": "b7e690d1ea42cca4ea7095126226aa59914f0d17b196c80d83734cf7bacbf9b6"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027166208,
+      "length": 4096,
+      "sha256": "9829658f551626d4c7e166e0231f977b75829cb36c843250121fc759a9825a88"
+    },
+    {
+      "name": "model.roberta.encoder.layer.11.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027170304,
+      "length": 4096,
+      "sha256": "ff2155e5e6d9be226ef1be3281e41a22e951bd54e91d16a8308926beb0e7029d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027174400,
+      "length": 4096,
+      "sha256": "0509ee8d175a6ab958eb2e2cb3c20e396518490ae3d15ebf9fd9c3878c5206c3"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027178496,
+      "length": 4096,
+      "sha256": "f55e7282c741a11a6d54e6432136fb200fbdafbbeda901990d21ddf7fa744684"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027182592,
+      "length": 4096,
+      "sha256": "ee8f4eed9c9d6a209d43ee884bae80725ce80338c03bfa4e336008c2b5ded16f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027186688,
+      "length": 4096,
+      "sha256": "54bb70798ec7ba893aba65b43041c7b8699a2cc643ed41194a580e0fae5881f0"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027190784,
+      "length": 4096,
+      "sha256": "efc8f000011bed209b14602ee95da970796223a04bdb0fb4d11ce2eaaf4f67fc"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027194880,
+      "length": 4096,
+      "sha256": "f6880c82b41325376c52871647ed8730482067e1ec92dd66f136b5173dd83d50"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027198976,
+      "length": 16384,
+      "sha256": "49061bbfd9369168b850de407640e3c7d2ea09acfe20a56831c47ecb7ee6313d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027215360,
+      "length": 4096,
+      "sha256": "e300e886b62e03796778075d21f13955e5091d22e3768197077db2f2ef5d691c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027219456,
+      "length": 4096,
+      "sha256": "217b961f5867db4007a94d812bc3c22ed07a357d342043300a123027fc305a72"
+    },
+    {
+      "name": "model.roberta.encoder.layer.12.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027223552,
+      "length": 4096,
+      "sha256": "4038cc1efd8e6df3db032f3c575fade6620eb620ed042c9be047c014bd1a66d2"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027227648,
+      "length": 4096,
+      "sha256": "cc8e8bfb6219c5135cf80ebb3eb3ee8a38795e4b4d4c2407b89298afdaf47980"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027231744,
+      "length": 4096,
+      "sha256": "24b8842dd668c034f3f81055e67c715b20bc5458438b209f6910f1f201a21512"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027235840,
+      "length": 4096,
+      "sha256": "4e27247e6447ec3eed0233849e9a209dcc5e56af6dac5262c19a483fcbda902b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027239936,
+      "length": 4096,
+      "sha256": "a0edd2c13e40bf9f6aa5571afa57d558a828e1ab71f8f7f72c8d2d9f5c766b81"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027244032,
+      "length": 4096,
+      "sha256": "859ee786d0eb4731f831a783e55a4efd2d7da2b3c80063cd8935b0b697d0dc2b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027248128,
+      "length": 4096,
+      "sha256": "7e4389b5fa4809179b823f25ff0914cca1fcb2b1256458d80edd92fb65edb4bb"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027252224,
+      "length": 16384,
+      "sha256": "1d06a77e58a5f42a8637ab33d0e088f6549de9b636c2587170df2442f1e4421e"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027268608,
+      "length": 4096,
+      "sha256": "85626356b831aadc6f2f3be43139127aa75d9180ff9dd0998a7a97d39e0585ea"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027272704,
+      "length": 4096,
+      "sha256": "65d9b7f2cc2b2fa2269444a4070dd52754292fc5010ad1dd9536bf9e46413143"
+    },
+    {
+      "name": "model.roberta.encoder.layer.13.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027276800,
+      "length": 4096,
+      "sha256": "580c175caed6999b209a8d9c9e8dbcd1bf704afe799dd54b6a5327a1d9938d94"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027280896,
+      "length": 4096,
+      "sha256": "cf0de8ba0ba70f0e8098a4339855f8f06694daa7fc6b2725e26f5066e0c60969"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027284992,
+      "length": 4096,
+      "sha256": "d3813efa88050573510811fb97f9ccb09f15ad62e053ed2d4ecb78ddec6c5411"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027289088,
+      "length": 4096,
+      "sha256": "24430b6d82e375952a7a659317166e4dc4b39ede74bf13e0672b92409e3dd1a5"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027293184,
+      "length": 4096,
+      "sha256": "d0e4dc6c7f49e129a94f5a7196c9b8b8f76da726fa9bfd72dff44257cf30e1e0"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027297280,
+      "length": 4096,
+      "sha256": "a1b8598362634e22dde6e2bbd42ff71a79f26ebb965942a4131551168017161a"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027301376,
+      "length": 4096,
+      "sha256": "639cf31e3dee1085dba21f6d2356b37388ebb269b6ac7a3586ba46cb94dc6440"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027305472,
+      "length": 16384,
+      "sha256": "99090d6774a4f2d3bf38dc9318cbcbb9db4666c8c4205bdefe78d6f438d526af"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027321856,
+      "length": 4096,
+      "sha256": "f78f74879e68aa0b4eb5b95fc35ea406fae679dbc392972ac8aebf7a07bba835"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027325952,
+      "length": 4096,
+      "sha256": "571d9ff4df2bbb2f861cbd7baa7dab070b3704baf78d8f366962bfce1513a21e"
+    },
+    {
+      "name": "model.roberta.encoder.layer.14.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027330048,
+      "length": 4096,
+      "sha256": "51faf5256c44f4ae94a3fa9ff728af2570d233f7f44ec2088792fc1628351cb0"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027334144,
+      "length": 4096,
+      "sha256": "2e6947fee8de60781723de2e4ff40d2da8714ca3a1ae15f66cb58a89b1f2fc28"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027338240,
+      "length": 4096,
+      "sha256": "cc3527e972bb996292857a2b687f45e8973f6b6db39db80a819463bf41f1ba38"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027342336,
+      "length": 4096,
+      "sha256": "fdd4852a1cea8d3cb86aa8cf00f78ba3e3b80b6134ca1956814aca9bbfa308f3"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027346432,
+      "length": 4096,
+      "sha256": "672d7ae17e37edfbf4378e80ce7a30d9e87003988396abad25ef4c451349d3f6"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027350528,
+      "length": 4096,
+      "sha256": "e4dc4da0b7f3e9dcdee5d01d5701d03365a16b81492c4e064526f113f1b60560"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027354624,
+      "length": 4096,
+      "sha256": "23f9dea69fcc00ccc33eb0e666be0599730bce9aaa02aa60d2614e400b5c5069"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027358720,
+      "length": 16384,
+      "sha256": "016fc8807307b79c69efccf256084487f0578410c49ddfc7a38074d03e0e021d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027375104,
+      "length": 4096,
+      "sha256": "dbc03c25125bbe5a33f621d33040e4ad26ecd43dcc9c8c73412350cfccc6802e"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027379200,
+      "length": 4096,
+      "sha256": "229a905a61509e395f9ddd0bf71cceec377bbfba8195f2efa213a80bce22c59f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.15.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027383296,
+      "length": 4096,
+      "sha256": "082abdd53340320e533f26e83c6ed41195374d805977508398da57938a30d935"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027387392,
+      "length": 4096,
+      "sha256": "cbdaa310c87c6d2d5158ca1d7c5a42499c41fb7ace597352fb76d923cd14468c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027391488,
+      "length": 4096,
+      "sha256": "b175e00961436974c44c8f19d2384668dfed42078d5fb9f6178a2d8d5c7ab4bc"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027395584,
+      "length": 4096,
+      "sha256": "520abe4c0ab879efcf4244dd53ff7e722aa6000bf3af557c30e019d2caccde67"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027399680,
+      "length": 4096,
+      "sha256": "b37fcf39426e5aa5357aa26aea75b97f9a772988ba018ab7e6e81ddd237b7ca8"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027403776,
+      "length": 4096,
+      "sha256": "fbc800d7d9311a0f10ea48346e41a7b72ee0af63342649ea063f7ef09be50bcc"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027407872,
+      "length": 4096,
+      "sha256": "3b8b04849020033f6bd40277ffa2a94d33af6dc9e1ba895fc244cc156dc48136"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027411968,
+      "length": 16384,
+      "sha256": "83a7a3271fb400545d77755bfa1a98f6c272a9fe63ff05c245878da634d7b37a"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027428352,
+      "length": 4096,
+      "sha256": "33cc746c9c25d065e9b2f6f8b47999379cf3f957cba4dd2d00f8296bd7c17db4"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027432448,
+      "length": 4096,
+      "sha256": "8a98454799fb448dff5ad12282c48a00bbd80f27ac2a1855d59f87ae2ba216de"
+    },
+    {
+      "name": "model.roberta.encoder.layer.16.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027436544,
+      "length": 4096,
+      "sha256": "7b4c692d5fb1eed63eac5592013ad5d40a1343f63fef5da318db2126f7125fd2"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027440640,
+      "length": 4096,
+      "sha256": "51bf820e9b55b7f5098214d1fa729d208b66a6a3cd8be994c6341da9bf7a05ad"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027444736,
+      "length": 4096,
+      "sha256": "c565ef18e7589638b0283edfbac07a43e51de42a79888c34f9f0d48c10cc0b54"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027448832,
+      "length": 4096,
+      "sha256": "c9f969be7db817eac8441aee34614cd8ad815f9350982d6ac71f5345e1640e11"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027452928,
+      "length": 4096,
+      "sha256": "e3549a6cb7e902a58352ab1c2461e41181e1ddc37bb4f7a7ddf8fb0aa1c5f912"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027457024,
+      "length": 4096,
+      "sha256": "83a507bbab1bf23f5cfcb664a4775f463c1e7950cd49b965e6537b0ff9d914bb"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027461120,
+      "length": 4096,
+      "sha256": "e09f7f4df02b18d716516527cc92cd3e6c63ea336b9a21ccc1dbc3922ebdff4d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027465216,
+      "length": 16384,
+      "sha256": "e40cd92991ce1f1de490fdbd75457f44de42e12dd6031b8fe9247cc2e199f7c7"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027481600,
+      "length": 4096,
+      "sha256": "eec7ee7ca1ca0d6ed6b451275f253a25069326679aa7cea5d9a348446dddd779"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027485696,
+      "length": 4096,
+      "sha256": "a33745953b4ed8be6ce80b179865e7ab0346ce7d8c537f5348550d5d858ffc31"
+    },
+    {
+      "name": "model.roberta.encoder.layer.17.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027489792,
+      "length": 4096,
+      "sha256": "be424f97d47c544008cefeacea2e4fb108ae7ef47a9370187bb5cb07e7ae0593"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027493888,
+      "length": 4096,
+      "sha256": "3151f46d03907b5ca5f3f494cbff8f32585d986954429bc35ff50513019f6b04"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027497984,
+      "length": 4096,
+      "sha256": "46b732f4a88e3a572482a95a4029ca5712fdbed4010ef29e486f54c930ea3ab3"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027502080,
+      "length": 4096,
+      "sha256": "062f70432f2256e86fd43caff7a87967b3e8d427ac4eac807866e759b8fcd053"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027506176,
+      "length": 4096,
+      "sha256": "e454ab4cf12f6cb33b8c295590b9892e10606b93f5b9fb67a96f185de5dea353"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027510272,
+      "length": 4096,
+      "sha256": "6d8791dbfda2d4d2f38d4007df14a4f5dd6096a0bf96aa6cc7d7ae8c4c346526"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027514368,
+      "length": 4096,
+      "sha256": "b33b287eb07e51d3800d7cbfacdb5df15e9f003f829a747a0b32a06be8d1534a"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027518464,
+      "length": 16384,
+      "sha256": "0f31c1a29ddfac8722c92bfc47ba33b640f4f3c91723774208f75ae8c72b460b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027534848,
+      "length": 4096,
+      "sha256": "ae2fbf0d6ec24a94f97debbc13bb0b1602b9fc394eda1e936ce912b76fe5efd0"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027538944,
+      "length": 4096,
+      "sha256": "e2e979bcc08bf33dfecdbbfebca313d412341299bdd57b6077aae1dd81a97f78"
+    },
+    {
+      "name": "model.roberta.encoder.layer.18.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027543040,
+      "length": 4096,
+      "sha256": "34e7f19549f3bd215de66b543f5b077598a79beb9d7cc8179f52015f3e90aaed"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027547136,
+      "length": 4096,
+      "sha256": "ee38ede56d90fe1e6aa3ec4422531623e915829c4fe43e1d1c9f4d529320d057"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027551232,
+      "length": 4096,
+      "sha256": "3b427e3edf0439f3d947f46f64af1738c130f020fb78671c7e8175bac8f80b85"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027555328,
+      "length": 4096,
+      "sha256": "80b6d9a848f542bed8af303820bb9f93f5a2a651255ae0f410de5e7423d8621a"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027559424,
+      "length": 4096,
+      "sha256": "354ff47daef0c6e3ad8370a7e4290b3555e7e289c3267df20e10d033de9ff367"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027563520,
+      "length": 4096,
+      "sha256": "69813cfcfda69d2a91b4790a3adead1bcb189a099b4d923552e5dacfe7a2ee96"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027567616,
+      "length": 4096,
+      "sha256": "b770c0e3841f0b6b1539e1e54360e27f56e13ee39ed4a3db6a56b3aa64de5f72"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027571712,
+      "length": 16384,
+      "sha256": "347ec88aff36a87f6bed704a64ae16db48f55095916cf51a32a910aab4583d1f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027588096,
+      "length": 4096,
+      "sha256": "d2208d4a6be2b74baec195de91ad34d936df69fc9d39875523a4ab2623fe084c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027592192,
+      "length": 4096,
+      "sha256": "3f564a64c7b901c23323df37fbe18ca9b812df9332a97dd556110b410f25b62f"
+    },
+    {
+      "name": "model.roberta.encoder.layer.19.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027596288,
+      "length": 4096,
+      "sha256": "7f8426b7061986781dc7e6d83fb9ce916c0b8927114d3c3f2957ed3c2adc89d2"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027600384,
+      "length": 4096,
+      "sha256": "b4d127fdb743c72094a4f8ce5c5941ff96533d54799b1ddce6687696ddee7451"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027604480,
+      "length": 4096,
+      "sha256": "bc615aa31eb1d2dd87117ea453490ddfd237b8b19bfcfb3bb781070d8052c13b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027608576,
+      "length": 4096,
+      "sha256": "36d6bbd3a341ff9deddf9fb90426a5e593fa228d975fe5baa3d8948563c5f463"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027612672,
+      "length": 4096,
+      "sha256": "6350a911d1aeadbabc1ed076f6b6e73623319ee1bf32ab7b150f347962f2352c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027616768,
+      "length": 4096,
+      "sha256": "6e58a1054fa3a675bd30d0f07a4b5fb623cd5d643caf7894d1689baaa5ae4145"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027620864,
+      "length": 4096,
+      "sha256": "7262a964d45afb1dc73944b52d28c068c31dfa3ca9930485390aa015cae07dfb"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027624960,
+      "length": 16384,
+      "sha256": "f0e5e2ec4f1dde55bf6f771544f920d19ccf80dbef1cb8e7db53217ade138e3c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027641344,
+      "length": 4096,
+      "sha256": "85f71e02b511184f3f4d578d2b742817dba897650ef0f457324131cb91a40829"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027645440,
+      "length": 4096,
+      "sha256": "c1dee99e7131445ab623d4a3348ecd3f7dd574b9deefb3a8b37ae427c227139b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.20.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027649536,
+      "length": 4096,
+      "sha256": "5f6f8dd2f30e03b2de733e597dc65940c65d02e4d60129c00cc7b53ba7905d70"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027653632,
+      "length": 4096,
+      "sha256": "f99253dafdffd38f7160e17e9235b11c334858c22b2e7d1238f113ecc4dc33f5"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027657728,
+      "length": 4096,
+      "sha256": "09074191ec48f73779bb72c04f5be04590e67344900f8bd521af4c5d24c414db"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027661824,
+      "length": 4096,
+      "sha256": "fd77dac016e16de4fe18ff339411299eb846f71de2b9e80553ffec670b73b076"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027665920,
+      "length": 4096,
+      "sha256": "1b4507c09ddc2e3d7d3b886702edb75d6bf09023d39dedc0cbea41dd94bc7ab6"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027670016,
+      "length": 4096,
+      "sha256": "1c48e1a69f339505314042b4d286d8f461e8b36796a5f1db4785472c8fc33872"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027674112,
+      "length": 4096,
+      "sha256": "731a8faa819f04c6396d3372818bccd8bddb5a850fedfe323fe12b33e3b455a2"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027678208,
+      "length": 16384,
+      "sha256": "c213c58df3ab45acd487e9d45c192ba6857dbb7049eae926ecd39fc944962bf0"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027694592,
+      "length": 4096,
+      "sha256": "c094ba51e95420d24a9a9b5c21b4409e5b7aadc54bb3e3e576b48e1f5e6a87b5"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027698688,
+      "length": 4096,
+      "sha256": "0ef09eef18e97c6e092006f466b3b42392b3442e4f1e96db63941b92ac11ca9e"
+    },
+    {
+      "name": "model.roberta.encoder.layer.21.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027702784,
+      "length": 4096,
+      "sha256": "006eb8a6b756c1e1461d5f0d79b618145d9c86191aa9bf91d3c8e294afcefc16"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027706880,
+      "length": 4096,
+      "sha256": "fc76f2b63c013ca583660186e27640c7c20d13c0f4bb467337201e183c5ca27d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027710976,
+      "length": 4096,
+      "sha256": "a97b8ee3bdddc377984781f8edfb41c214e1f84b5babcb293776b2e7f82bf495"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027715072,
+      "length": 4096,
+      "sha256": "c5169b008db814c1eef83b6a17c7b2d32363d6eafecceb9056e92b2043eae6f8"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027719168,
+      "length": 4096,
+      "sha256": "3a1a9eb4a225b353819f1f9e65aaa301657af580899d407138eef3a891809c27"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027723264,
+      "length": 4096,
+      "sha256": "006b1862121cc8e6df517d4240dec6638c9b765d9c3cbb112c1213f915c8d4dc"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027727360,
+      "length": 4096,
+      "sha256": "31f3d6700dd5f71e60b54ca22cef9253816e11d642b76d61ea2ee14430bf864b"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027731456,
+      "length": 16384,
+      "sha256": "87803e9c267227f7f6e99b0e392c3045f78203f79ef23cfccf8b21dd7f00c832"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027747840,
+      "length": 4096,
+      "sha256": "4beec253ee5ceb88aa879b19d044f51541f6d472e5bff57063ade05177e3c809"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027751936,
+      "length": 4096,
+      "sha256": "0126b7c44c925f05b8754c8bc6d571c85aa166ccee924695ae758988f87d8759"
+    },
+    {
+      "name": "model.roberta.encoder.layer.22.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027756032,
+      "length": 4096,
+      "sha256": "9e2f681a501dbfc266cc6e01dc948734179fdb6b013ceabde17e0a691c90bcc5"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.attention.self.query.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027760128,
+      "length": 4096,
+      "sha256": "515e8970d9734b43ff9539e5c193409b1919f246f57185ff1a4f3ca8cfbbd618"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.attention.self.key.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027764224,
+      "length": 4096,
+      "sha256": "adacee9d522f4b8ac2ea02af834e2c1048867ff5bf18659b658482dff4657c90"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.attention.self.value.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027768320,
+      "length": 4096,
+      "sha256": "26e1a188a09125520d99e301539b1119c2311796bda08dbd8be2f708621a4724"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.attention.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027772416,
+      "length": 4096,
+      "sha256": "4403e998eed00cd87dd0f52be42ea6711cafd24da80b31386bc1888a68aa0180"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.attention.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027776512,
+      "length": 4096,
+      "sha256": "f1b7cc295be6bc61b1c885674fb5f3d1ed2117e8cddcea7424515ea56b7e938d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.attention.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027780608,
+      "length": 4096,
+      "sha256": "c485df0015ddc7fc53faf5280340efdaf6341b406ce9d47e48b045b9e027a61c"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.intermediate.dense.bias",
+      "dataType": 1,
+      "dims": [
+        4096
+      ],
+      "offset": 1027784704,
+      "length": 16384,
+      "sha256": "3e7e1b16b26825b76863eadb1c7d6dba541f2eeae7e44fea0e1587b3960e8aa1"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.output.dense.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027801088,
+      "length": 4096,
+      "sha256": "55550440ffa01e7015e656dd44521192ca410fb852301edd04e8265e5777140d"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.output.LayerNorm.weight",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027805184,
+      "length": 4096,
+      "sha256": "7d30ae2612db2f14502b94b900f7149d178fb81f94d3790133d420da1a7e4b54"
+    },
+    {
+      "name": "model.roberta.encoder.layer.23.output.LayerNorm.bias",
+      "dataType": 1,
+      "dims": [
+        1024
+      ],
+      "offset": 1027809280,
+      "length": 4096,
+      "sha256": "2e7d06d1a8af9f349206846e2cd70ef8651f4fa605d0b5298ea6d0c95b81cc9c"
+    },
+    {
+      "name": "model.classifier.bias",
+      "dataType": 1,
+      "dims": [
+        2
+      ],
+      "offset": 1027813376,
+      "length": 8,
+      "sha256": "e3b833efb0fbf7359e45f68e2f541e88beb0b58320d5bd9ee077a9e99d68a082"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.0/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1027813384,
+      "length": 4194304,
+      "sha256": "b44a0462abd04b0c1b2f8dd0c140a463af9173bd3ffa4d37a14f050b9e2e54a6"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.0/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1032007688,
+      "length": 4194304,
+      "sha256": "c9078c52b46e419c2f140f94099e5c4df9102694096dbf7d76f8e4960857cadc"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.0/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1036201992,
+      "length": 4194304,
+      "sha256": "7db31f5d4a280aecbe9c05d9971499b0446555b927a5b301d86c559f08c28a27"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.0/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1040396296,
+      "length": 4194304,
+      "sha256": "abcbd3f0d6df0918bddbe1d32d5c5f4d9395c75c31c668a7f03c0b51bba4a54b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.0/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1044590600,
+      "length": 16777216,
+      "sha256": "2050614413cb4ccf7d3fc189138183440814b12c41eeebc4016c1b7cc0ac2084"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.0/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1061367816,
+      "length": 16777216,
+      "sha256": "5b432e6508683a16f4d95eb0d41ac70b983dc27b0435f4930e4748428ffac9ab"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.1/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1078145032,
+      "length": 4194304,
+      "sha256": "9b0856275bdde1422bf3c29c3d2f4b7185a10b402b0429fc9a5859a65a013ea7"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.1/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1082339336,
+      "length": 4194304,
+      "sha256": "d2b6d5a34ce440623e1c0c3121d1804ceda03a50694cafa3d927dcc7bd47233d"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.1/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1086533640,
+      "length": 4194304,
+      "sha256": "a02b6d2c39e3c4ec76526bdf5a29dd10b735717ee2f44e9b822a4fe0e4265be4"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.1/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1090727944,
+      "length": 4194304,
+      "sha256": "45f5187adb2f9efcabf3af23faef78ec9ff735c8055444931cc57750e9c9e111"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.1/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1094922248,
+      "length": 16777216,
+      "sha256": "03b643e050f5d64bff5ee27e88057fd92995dbf9b55818848b8bd863fb076efb"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.1/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1111699464,
+      "length": 16777216,
+      "sha256": "c286ace3e5d5af005712cddfd6a3e855049dde1f51eddeadac40431e0027a9f5"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.2/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1128476680,
+      "length": 4194304,
+      "sha256": "2b3f777211fe1ab791b9975a6c18d15551393e4ca0efc657d68b5c5c0aae3104"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.2/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1132670984,
+      "length": 4194304,
+      "sha256": "a3e858a19d55f49cb4050e2b836c07642f5c398833452cccb96d93b7748b7d2a"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.2/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1136865288,
+      "length": 4194304,
+      "sha256": "b39ccc32f5a174d31b529fa943d62a69128a25c7639f4d576bcc9d0ff0b43a79"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.2/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1141059592,
+      "length": 4194304,
+      "sha256": "20cce7a21243d87f30cd10ad01068417a95382a1959837fc7481da9cab0a4346"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.2/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1145253896,
+      "length": 16777216,
+      "sha256": "5f04bdfd81a4fd685e55c8df1895e3b23c8a192a8b5cf542a7212e81d75227d3"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.2/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1162031112,
+      "length": 16777216,
+      "sha256": "364ec411207ad81758bf8c343848ba4b4434144ad9c604932c79a3ee3a7c6101"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.3/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1178808328,
+      "length": 4194304,
+      "sha256": "d5f0817fa52748521ee32bce305ac17f34d1f9abd2dbf4dfddf48e92849dc666"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.3/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1183002632,
+      "length": 4194304,
+      "sha256": "56b0526ed702ef3046b4f6f8b8eaf0a74ff2ec327b5a547c120bfe67e884f9d9"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.3/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1187196936,
+      "length": 4194304,
+      "sha256": "27c4fac4d85b257124e95f50c48a8385370a7e94d97e4f178aa7de790a78864e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.3/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1191391240,
+      "length": 4194304,
+      "sha256": "1a7eed2615e495b48805bf18f2b42fad2df92f682ef53333232a01bf8cf08850"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.3/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1195585544,
+      "length": 16777216,
+      "sha256": "626d66c90662f4f63cbac0293cd26697aed2ac1fe316701d932c2bb92aa29b8a"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.3/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1212362760,
+      "length": 16777216,
+      "sha256": "9f251a14b114b3be4c2e4c7d8bbd597cbc489e9ba67817114fc9bd59d4fec417"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.4/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1229139976,
+      "length": 4194304,
+      "sha256": "d8d2221d71720a924227d1aad0d29d8b603e67a9d021b93e93cc54842e78ad77"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.4/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1233334280,
+      "length": 4194304,
+      "sha256": "2f80599286b70d0537d1728782ab4a630f4f615191c289e5204939adad328b03"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.4/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1237528584,
+      "length": 4194304,
+      "sha256": "ae9d2d3eaaa7747f996e64d2f05d2f6f68cf523ecc1153ebb4bb37200be73dff"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.4/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1241722888,
+      "length": 4194304,
+      "sha256": "f0c2a7c62cf901fb2c466a9147d8ac276f53ad07562f151ff960ebae9891349b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.4/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1245917192,
+      "length": 16777216,
+      "sha256": "00013b1da722eda6c717c265bd143c6400258ddeb679a4adfe29b6a6589396f2"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.4/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1262694408,
+      "length": 16777216,
+      "sha256": "026ecf8da4c5d837da1d41f407417a7d0656328de483dc1c7b58d3eafb9cedfd"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.5/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1279471624,
+      "length": 4194304,
+      "sha256": "3b903588aa76a23f52b54310b932764baf0bc383023effa7c723d6b1a5f317c3"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.5/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1283665928,
+      "length": 4194304,
+      "sha256": "29088097e281da9f51b8796a558fb7b7c3433a42c7b2ce26755412ec0c999613"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.5/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1287860232,
+      "length": 4194304,
+      "sha256": "37f6dd7af01c07a89a9320dac7deb9966c1f664edbc26020738f6d979c215956"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.5/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1292054536,
+      "length": 4194304,
+      "sha256": "59a4c43f4a2eae5ae4c188d6e497f1e1b9aa424dae5dffd961def87f3daa4b83"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.5/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1296248840,
+      "length": 16777216,
+      "sha256": "88ccaa95e58402c5fb470f04d3136d3d2a3e726e5365f19699c3b8e5bb0f443d"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.5/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1313026056,
+      "length": 16777216,
+      "sha256": "65431eade07e29e35db95f037566e9c71fa1856847350411f8d0f01833fbbcda"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.6/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1329803272,
+      "length": 4194304,
+      "sha256": "f4275280464fee3e8cba880662a50ed0e17bdd12bc737b1707c1b64a3ab22334"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.6/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1333997576,
+      "length": 4194304,
+      "sha256": "20a462fe5c3fe4dd479f013346a480cd68a56be7791b3adda5cda62522a9db64"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.6/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1338191880,
+      "length": 4194304,
+      "sha256": "09d1ef0e4a5d69edf003edb1b49fa7aa25792ebd549364b496f710114be53d50"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.6/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1342386184,
+      "length": 4194304,
+      "sha256": "2ae57fbc8164ae7a338502960e27efd14760e3a416e8736addfe323623fe8ce7"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.6/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1346580488,
+      "length": 16777216,
+      "sha256": "67a812fc0bff84f9609d0721514b10cc6a62a9e816467e2f1d242be63416a394"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.6/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1363357704,
+      "length": 16777216,
+      "sha256": "eb9a7913ff7e06a38e601e0733458fd9b9dfc08c0957fe794e24381834c86136"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.7/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1380134920,
+      "length": 4194304,
+      "sha256": "c4a302fbc11646f03681015a82a99fc7ab6ceed500e49c97271cff5c75439a7d"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.7/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1384329224,
+      "length": 4194304,
+      "sha256": "b469f40d041302fa01487b0d6d4cfa6f0abcb67b0f3288869a217dc5d8c01489"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.7/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1388523528,
+      "length": 4194304,
+      "sha256": "af775f082fcc39ad5431e2a1f0f3d84ac7a989b4094e0b75d14c228c62cb2a30"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.7/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1392717832,
+      "length": 4194304,
+      "sha256": "8b2db651c2395baef9e856b86b5ed3931617527231eef88a808a6fee8164aa08"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.7/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1396912136,
+      "length": 16777216,
+      "sha256": "02a3baa61cec1ab8b7c52392a177e6e6d08fc971ddabfb1d9215fa36b745aeab"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.7/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1413689352,
+      "length": 16777216,
+      "sha256": "e08e8f633da5a438d27186266845238d7434f0dcb31cedbf2604b96dfc730ca4"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.8/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1430466568,
+      "length": 4194304,
+      "sha256": "743c674be3984beef5f55d9c57f57fc18c896c62f30b27b30dabf9ddabf3a652"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.8/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1434660872,
+      "length": 4194304,
+      "sha256": "0399a430d113f2c5b8dca545972089e35957e6cc2f4607fb9467380aa7d86f17"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.8/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1438855176,
+      "length": 4194304,
+      "sha256": "da576e3f55d74962bca9796997d7227b66f53aee1da3e3c0483b2fed03cb0c7b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.8/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1443049480,
+      "length": 4194304,
+      "sha256": "e6bd93c63c70a6f0e872704db3bd23cb5cf1f56e120d05a5c299fb9f0ef80c89"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.8/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1447243784,
+      "length": 16777216,
+      "sha256": "151c40dcdae5a45383b5ae80ee6493af30869ea1858da46d863e556ca57b94bc"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.8/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1464021000,
+      "length": 16777216,
+      "sha256": "d7b4fa1a3d7f2f6a484df813143bed57fc5593b1227391a7ad0d3b60bcd77c4e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.9/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1480798216,
+      "length": 4194304,
+      "sha256": "8a217c2702f7382cf411b93addb2309a1fab181a1b36cba512e435c8dd16576f"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.9/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1484992520,
+      "length": 4194304,
+      "sha256": "1d1e97f134c0dbef964473b2e92375e7356b54c4c5eb78661280a6a39ace6237"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.9/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1489186824,
+      "length": 4194304,
+      "sha256": "d8e488cca2ad039e76980ba8d1efd426a17b9f4ac606a2c735aac1a27d747843"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.9/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1493381128,
+      "length": 4194304,
+      "sha256": "5fb220769f93525370337c926136321b46977c375bfa34231009dedcb7bdd327"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.9/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1497575432,
+      "length": 16777216,
+      "sha256": "1fe083633dc579e970f511398e0187679e39de1c9d4821c7c87fd489138c6ae7"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.9/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1514352648,
+      "length": 16777216,
+      "sha256": "ba7e62c9aa826caaf8f3d11c6c523dce300efdf23a148653f10a71d7112f8c65"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.10/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1531129864,
+      "length": 4194304,
+      "sha256": "15b79232c48344fb1a71bca3562e5129d8d532400f924ff2bb1fbee86016f14e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.10/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1535324168,
+      "length": 4194304,
+      "sha256": "552b716bd13ce8dd24293daa5f9e873ca6a17857d3b3b6454c3f248976808766"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.10/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1539518472,
+      "length": 4194304,
+      "sha256": "663ede02e8a7a13fe6593bec2db06bc5fbf253a0a4d0cf3ebd94412a3a9cae78"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.10/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1543712776,
+      "length": 4194304,
+      "sha256": "9cd80b1ccba0da2a941353bbd3bc586ff6c1bc51859bc389b8dda4513df54658"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.10/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1547907080,
+      "length": 16777216,
+      "sha256": "91d04b4c26759714d8c6e25e79cd45c12579da7fd6a46e217783a506770fb5b7"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.10/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1564684296,
+      "length": 16777216,
+      "sha256": "443bb10c48c1e4cc1ec6d5dac3ffad3b36878fd67ea042723b5e94eca68ccc3e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.11/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1581461512,
+      "length": 4194304,
+      "sha256": "1bd65bfe5184dee9672351788d5a13eebf4065b6a73fe70909901b8a7cfe555d"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.11/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1585655816,
+      "length": 4194304,
+      "sha256": "9875f0f8ddb19f7ee39acc30a7b962354ea8b076fb3dcd2a72cad25b3f1dc2d7"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.11/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1589850120,
+      "length": 4194304,
+      "sha256": "c2f7565ce15abd1d4c72d3e7ec50e9f12008a76be35f51f4dbeeda43641a1658"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.11/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1594044424,
+      "length": 4194304,
+      "sha256": "3f2b66718837a97c11a7be5e23f5b51ee0ba422cfafc7b38827c717c809359a5"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.11/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1598238728,
+      "length": 16777216,
+      "sha256": "5fee7803a35b1454a0dc5c69c19394a03b9569fe7f71f235f773180b6d752ade"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.11/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1615015944,
+      "length": 16777216,
+      "sha256": "0654248830c94b8ff509eb8d25c76c0d15059a09d4ae8bc13836871549017fb1"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.12/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1631793160,
+      "length": 4194304,
+      "sha256": "ce6c25d214bdbef0d38babf6dcf6726bf10121254494851b0c2a1354c40344b3"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.12/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1635987464,
+      "length": 4194304,
+      "sha256": "ffb5277fe416a69018603fbe2e544510614fbb66255773c64d916e7520b94018"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.12/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1640181768,
+      "length": 4194304,
+      "sha256": "ac911c305509bb07413d92c0822c47e6dddae0c79e9baff4e830bb57af7255bf"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.12/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1644376072,
+      "length": 4194304,
+      "sha256": "0e732adc240084d3dcf04a6b4d83c420c56a1042ee0c7475361a61d7d68bf4a1"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.12/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1648570376,
+      "length": 16777216,
+      "sha256": "10dd6a3796d5bd1c1e2459d91503c863619b289a60fb8791b2f1c0c59c87fc30"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.12/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1665347592,
+      "length": 16777216,
+      "sha256": "4f3db0fa71a3ac7b9d8147b16fb3ee003e8740f32641871bf75dcda09a8cda8b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.13/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1682124808,
+      "length": 4194304,
+      "sha256": "b4d770a7547bea2364a76aad2ddeb99d687b4c6a39f3a5a1bde5a1094b12f8d0"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.13/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1686319112,
+      "length": 4194304,
+      "sha256": "e1f48c05bdbd87420443e6cfaec32cb7ca2e3c68cbfebb0d7d10ba1dd65f9e25"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.13/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1690513416,
+      "length": 4194304,
+      "sha256": "cd205af33152dd76afe651cab5ec9166a58c7b3d60bff713eb367b91b4f81934"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.13/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1694707720,
+      "length": 4194304,
+      "sha256": "fbaa7a83843d0d787d72c4b4b7d055dee071b6ca1b1bb0556653b3e5809aabab"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.13/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1698902024,
+      "length": 16777216,
+      "sha256": "d2cd77155ce78181c1f94fb5a5c6bad99057c17107b9bb97faf603a629636bc4"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.13/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1715679240,
+      "length": 16777216,
+      "sha256": "a7358ba0364b84d3dcfafcafddb951a16d431913b445544a35cda4874c654b66"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.14/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1732456456,
+      "length": 4194304,
+      "sha256": "18115c2eaafa17993a468c3c2adcc104ec105b5d97d7232083cc477e4b3e1280"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.14/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1736650760,
+      "length": 4194304,
+      "sha256": "8fd01eb78f94657efe506f51c16d2cd2565bbf8e3499d60970471653b063e2b3"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.14/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1740845064,
+      "length": 4194304,
+      "sha256": "da9a8d338d34e511c5fd36f19edb1813dab6b77dbd99e2ea0193fb02b68a034c"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.14/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1745039368,
+      "length": 4194304,
+      "sha256": "24fde0653c9903eb1ad08dba2bb8890926236e9747b19cc7b495476bd088166b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.14/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1749233672,
+      "length": 16777216,
+      "sha256": "1db899980dafaef2e6ecbdb3d3691e28f5355a4e11273cc9ceb040b080c6bbc0"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.14/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1766010888,
+      "length": 16777216,
+      "sha256": "d86873687fb4e3d1965ff70fa5339534bc2a010ea3c2b7e3e82f484aeea0dd3e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.15/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1782788104,
+      "length": 4194304,
+      "sha256": "4a0cca44e32fb78a26e7a1ae3c9fd6ff85f7ee4c0be43eb7d58c293471bc6148"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.15/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1786982408,
+      "length": 4194304,
+      "sha256": "4c318dadc192b11102113dbf32df11e0c3042c1abdf8104d1069f7c9600e1bba"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.15/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1791176712,
+      "length": 4194304,
+      "sha256": "8fad5f126bbcb031cef548378b57e03a4c8e62205a8f3334bcc36d43a26199c1"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.15/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1795371016,
+      "length": 4194304,
+      "sha256": "73f2b486966877dc66f564831f4da177c05326a4654a761deb51f963a166342e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.15/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1799565320,
+      "length": 16777216,
+      "sha256": "944c0ae71774a17e261453ba8e86eb16dab1ac6e7ade80229e7797f95191544e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.15/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1816342536,
+      "length": 16777216,
+      "sha256": "d863b468f5b453f3fc0eae59734793b7910080a51061bc491738b1bebd55c1ea"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.16/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1833119752,
+      "length": 4194304,
+      "sha256": "047a0feb2c5087bd1c6e30a23c91bc880c27c24f8d9f51f34f4497e239ea6d04"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.16/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1837314056,
+      "length": 4194304,
+      "sha256": "6980582eb3596659fcfa8f33a32ee94c2aefa6bfdab296a0c744237877abe878"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.16/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1841508360,
+      "length": 4194304,
+      "sha256": "0bc783395ae94ff97794a42fed589e83ac9b0de199c415750d413dd51af5efff"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.16/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1845702664,
+      "length": 4194304,
+      "sha256": "2c4eca6bec9a4a32787b0eca3cdb9defd4175b15cd69387669fe265005856b81"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.16/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1849896968,
+      "length": 16777216,
+      "sha256": "26fef463e9282601c40cf327854b6a18f3bb66cad532fedba160895ee4309ce7"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.16/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1866674184,
+      "length": 16777216,
+      "sha256": "812b90fba287e6ed9e0ba3b9105725bbaab0c062eac5b8de39f5453f2c3380be"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.17/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1883451400,
+      "length": 4194304,
+      "sha256": "a050e96414d82f44d3b4698fae33537066489802fec27d431780b0895239e5ce"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.17/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1887645704,
+      "length": 4194304,
+      "sha256": "d40bb984a49ec5f5c493c79cbc6c2fe166905a8313150a93d725527664876601"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.17/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1891840008,
+      "length": 4194304,
+      "sha256": "91f9160daab095dbb9078b0a912512dff7e163f5b2dd55f9f2fcccdd930af269"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.17/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1896034312,
+      "length": 4194304,
+      "sha256": "daaf4c96df12f237b24008f62da969291e7472e54c3e71ccae374bd6d67975d6"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.17/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1900228616,
+      "length": 16777216,
+      "sha256": "1cfbefcf2f4030296d03f098a48c31ab7d01d32b8c3390cbd1c19bd9abf7d2a7"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.17/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1917005832,
+      "length": 16777216,
+      "sha256": "1b85baffd16852bcac5c4e6e22a34d91a0d444922c34437230ab5e5db5a80d16"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.18/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1933783048,
+      "length": 4194304,
+      "sha256": "e7d482db545863c73fbf934f917011d9869ac147bdff7a01f5567925af4bc81d"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.18/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1937977352,
+      "length": 4194304,
+      "sha256": "4d6173065ab230ac33dc4b78c3b20c23ebe48aa5c3325e7c6796132eff2687d8"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.18/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1942171656,
+      "length": 4194304,
+      "sha256": "505c1bd2af12d11d0b0c8f760e7862f6e99c9c3207abf1d84efe3355e8eb0e9c"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.18/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1946365960,
+      "length": 4194304,
+      "sha256": "d9832cec17a02c627e88700350982a468794f1d653120777ff296e1c57a46ca6"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.18/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 1950560264,
+      "length": 16777216,
+      "sha256": "0805acea06b3b835505a4907487830e6c0d61cca097b2374469b9a1032f033cc"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.18/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 1967337480,
+      "length": 16777216,
+      "sha256": "2365a63d7bc642101658b7b2ff484353415f9a119c32552b45b709f056daca38"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.19/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1984114696,
+      "length": 4194304,
+      "sha256": "806d67f3494807313cb7b8fb7d5517d6a71f98455bf94bd117d8779826e06481"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.19/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1988309000,
+      "length": 4194304,
+      "sha256": "4cd677dded34f379f20dfe1f06cae796eec9063c0715d7ab746dad470de7ef67"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.19/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1992503304,
+      "length": 4194304,
+      "sha256": "54690959253b21fa67093e51628c0b2d589d479dd0ffc39df28db2feca54b16b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.19/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 1996697608,
+      "length": 4194304,
+      "sha256": "d7665f93f248b2d10b5c0de25186f6c256f61c7b86d1505a9acaf7385f700737"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.19/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 2000891912,
+      "length": 16777216,
+      "sha256": "3d3bd023755148be53723ec33bf08e89b8005f6d72440bfb3ec02df7225d6340"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.19/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 2017669128,
+      "length": 16777216,
+      "sha256": "7c7a1fb7107cadfebd7fc7aac66572039d9825726a1e4dc810e637b012ea76c1"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.20/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2034446344,
+      "length": 4194304,
+      "sha256": "5c7ea6e437bf67a98e2dec52fffb3eb9c77f325807d96c2cccd78a107149b322"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.20/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2038640648,
+      "length": 4194304,
+      "sha256": "6538d350fa6626165cfe58e1ff6e0099f6520b71e424a03e5adb7e80c970ab86"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.20/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2042834952,
+      "length": 4194304,
+      "sha256": "7ea41eb781b799b4b568663a6f37c303cc6fcaef60618c61c6b1044a880274e5"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.20/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2047029256,
+      "length": 4194304,
+      "sha256": "8b32c8696b318aa0564ff0ab602cff055d0f2d4acd316903904b9cc4e441c841"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.20/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 2051223560,
+      "length": 16777216,
+      "sha256": "b2e1b0d8a5640ffda467f37937a2eebed49aa42141a862b1017482edb02e4454"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.20/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 2068000776,
+      "length": 16777216,
+      "sha256": "106a3b3febfd3913aa8f22543337d441f6a36dfd0b454cf196d69516f8ed375b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.21/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2084777992,
+      "length": 4194304,
+      "sha256": "66d64434e8b56320bc61e9b3f366e0f09194eafd3c8cf3cd8cf67bf72695155d"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.21/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2088972296,
+      "length": 4194304,
+      "sha256": "c9504e84746b475722171fe1c5e44be22ca5cfa006d0f276fa99f63269b4f20c"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.21/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2093166600,
+      "length": 4194304,
+      "sha256": "1a7f4a890ec749b5d1d2e3a5aa5a761d4e788e6f38f271b3e53cc479f252cead"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.21/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2097360904,
+      "length": 4194304,
+      "sha256": "9ffc1d8db3015d0a14500057c9e8b1b1047a21ae2be9fa5ae2511336c5cfdce0"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.21/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 2101555208,
+      "length": 16777216,
+      "sha256": "2d802ec37ef1299d14a2288e91d72d4e12650d5a6f56e281d59e331d5b289654"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.21/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 2118332424,
+      "length": 16777216,
+      "sha256": "298efe2eb1e7b3f910751b25eda16a08c226be0242be0649de38d8e4aa3aae7c"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.22/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2135109640,
+      "length": 4194304,
+      "sha256": "909cf3dcf17beb9d9c4ff2cc15966b8eaf0534221d9e61d7f14553544572573f"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.22/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2139303944,
+      "length": 4194304,
+      "sha256": "bcc314089bfb748f545c9ceb4a1620bc53d5f2cdfb5add66977fc1b56cbdfe9e"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.22/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2143498248,
+      "length": 4194304,
+      "sha256": "00588026f66fb1913afced09fd86de6f02845c9f2024429c855dad989e1e89a0"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.22/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2147692552,
+      "length": 4194304,
+      "sha256": "702e05a84bbe4d326bc2aa2f1d1bfffe5e14cc8f26c782d1182f986c3c0fcd11"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.22/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 2151886856,
+      "length": 16777216,
+      "sha256": "348365fd527f0932e23946cca076c14a973b4264071c946e6610303046c29a59"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.22/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 2168664072,
+      "length": 16777216,
+      "sha256": "104d6dcc7fd5c3d70bf238c28eb4ad762a1e50ca42fae5015e8aec6f40475b54"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.23/attention/self/query/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2185441288,
+      "length": 4194304,
+      "sha256": "8432816a78089e0ec1dd837d8c1ac7b7c876465fcdfc467f24c1713b74c4619b"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.23/attention/self/key/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2189635592,
+      "length": 4194304,
+      "sha256": "6f7200c47a778cbcf1ff2863559c8575e17a71a9015544bfa85b1007ad2b56c1"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.23/attention/self/value/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2193829896,
+      "length": 4194304,
+      "sha256": "c493e3edf2eeb52113a4d829ae2b2a5407ba5299e69da17ac307e97684f4b694"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.23/attention/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        1024
+      ],
+      "offset": 2198024200,
+      "length": 4194304,
+      "sha256": "f70eb2c862a68e5d101c16a447f5b5e14aff07fcc27bbe0825efcea9e5c052b4"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.23/intermediate/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        4096
+      ],
+      "offset": 2202218504,
+      "length": 16777216,
+      "sha256": "88a5bac0b082b2ced380bd0b5f6c0bde3098fdab3d310325f62d5a55ce1bc3ee"
+    },
+    {
+      "name": "/model/roberta/encoder/layer.23/output/dense/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        4096,
+        1024
+      ],
+      "offset": 2218995720,
+      "length": 16777216,
+      "sha256": "4211611a26d965db7c09e7e57fc04653c2d0ec83de9064d64f1b4f76b3040e01"
+    },
+    {
+      "name": "/model/classifier/Transpose_output_0",
+      "dataType": 1,
+      "dims": [
+        1024,
+        2
+      ],
+      "offset": 2235772936,
+      "length": 8192,
+      "sha256": "434e58af329f69b122f1a8a7538161b1213ac1635115d3994ec2302987f1e2a5"
+    }
+  ],
+  "independent_tensor_bit_checks": 391,
+  "onnx_checker": "passed",
+  "optimized_topology_sha256": "34360e77b6c501d083baa05126534612363f1c0f88dc338515da1ed0855e7b52",
+  "optimized_weights_sha256": "06b7f834373d265853fc0065437e3634eaa47063d49f17435122f1ea97848061"
+}

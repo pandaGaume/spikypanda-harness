@@ -1,0 +1,252 @@
+{
+  "status": "passed",
+  "validationDate": "2026-10-11",
+  "node": "v22.20.0",
+  "implementation": "Dedicated CUDA FP32 tiled 16x16 kernel loaded through a Node-API addon inside a Node worker thread",
+  "python": false,
+  "pytorch": false,
+  "cublas": false,
+  "device": {
+    "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "computeMajor": 8,
+    "computeMinor": 9,
+    "driverVersion": 13030,
+    "runtimeVersion": 13030,
+    "liveAllocations": 0,
+    "liveBytes": 0
+  },
+  "startupMilliseconds": 109.87559999999996,
+  "cases": [
+    {
+      "name": "matrix",
+      "shape": [
+        3,
+        7
+      ],
+      "maxError": 1.4901161193847656e-8,
+      "gpuMilliseconds": 0.13516800105571747,
+      "passed": true
+    },
+    {
+      "name": "tiles-and-tails",
+      "shape": [
+        17,
+        23
+      ],
+      "maxError": 7.450580596923828e-8,
+      "gpuMilliseconds": 0.013311999849975109,
+      "passed": true
+    },
+    {
+      "name": "dot",
+      "shape": [],
+      "maxError": 1.1920928955078125e-7,
+      "gpuMilliseconds": 0.035840000957250595,
+      "passed": true
+    },
+    {
+      "name": "vector-matrix",
+      "shape": [
+        7
+      ],
+      "maxError": 7.450580596923828e-9,
+      "gpuMilliseconds": 0.013311999849975109,
+      "passed": true
+    },
+    {
+      "name": "matrix-vector",
+      "shape": [
+        3
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": 0.03686400130391121,
+      "passed": true
+    },
+    {
+      "name": "batch",
+      "shape": [
+        2,
+        3,
+        7
+      ],
+      "maxError": 1.4901161193847656e-8,
+      "gpuMilliseconds": 0.01228800043463707,
+      "passed": true
+    },
+    {
+      "name": "broadcast",
+      "shape": [
+        2,
+        4,
+        3,
+        7
+      ],
+      "maxError": 1.4901161193847656e-8,
+      "gpuMilliseconds": 0.011264000087976456,
+      "passed": true
+    },
+    {
+      "name": "zero-inner",
+      "shape": [
+        2,
+        3
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": 0.006144000217318535,
+      "passed": true
+    },
+    {
+      "name": "empty",
+      "shape": [
+        0,
+        2
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": 0,
+      "passed": true
+    },
+    {
+      "name": "empty-batch",
+      "shape": [
+        0,
+        2,
+        2
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": 0,
+      "passed": true
+    }
+  ],
+  "integration": {
+    "binaryBitPatternsPreserved": true,
+    "residentChain": {
+      "passes": 2,
+      "dispatches": 4,
+      "additionalUploads": 0,
+      "downloads": 2
+    },
+    "explicitDownloadBoundary": true,
+    "parallelNativeGpuSessions": true,
+    "foreignAndReleasedAllocationsRejected": true,
+    "allocationsAfterRelease": {
+      "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "computeMajor": 8,
+      "computeMinor": 9,
+      "driverVersion": 13030,
+      "runtimeVersion": 13030,
+      "liveAllocations": 0,
+      "liveBytes": 0
+    },
+    "closedBackendRejected": true
+  },
+  "benchmarks": [
+    {
+      "name": "projection-short",
+      "aShape": [
+        22,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "cpuReferenceMilliseconds": 39.6558,
+      "uploadMilliseconds": 2.797799999999995,
+      "samples": [
+        {
+          "graphMilliseconds": 0.4189999999999827,
+          "gpuMilliseconds": 0.1382399946451187,
+          "downloadMilliseconds": 0.09030000000001337,
+          "maxError": 4.023313522338867e-7
+        },
+        {
+          "graphMilliseconds": 0.38910000000004175,
+          "gpuMilliseconds": 0.16076800227165222,
+          "downloadMilliseconds": 0.17509999999998627,
+          "maxError": 4.023313522338867e-7
+        },
+        {
+          "graphMilliseconds": 0.33339999999998327,
+          "gpuMilliseconds": 0.12492799758911133,
+          "downloadMilliseconds": 0.10529999999999973,
+          "maxError": 4.023313522338867e-7
+        },
+        {
+          "graphMilliseconds": 0.47690000000000055,
+          "gpuMilliseconds": 0.16281600296497345,
+          "downloadMilliseconds": 0.1423000000000343,
+          "maxError": 4.023313522338867e-7
+        },
+        {
+          "graphMilliseconds": 0.3018000000000143,
+          "gpuMilliseconds": 0.13312000036239624,
+          "downloadMilliseconds": 0.08270000000004529,
+          "maxError": 4.023313522338867e-7
+        }
+      ],
+      "residentUploads": 0
+    },
+    {
+      "name": "projection-long-batch",
+      "aShape": [
+        2,
+        511,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "cpuReferenceMilliseconds": 1307.2071,
+      "uploadMilliseconds": 5.667500000000018,
+      "samples": [
+        {
+          "graphMilliseconds": 4.451600000000099,
+          "gpuMilliseconds": 3.259392023086548,
+          "downloadMilliseconds": 1.3284000000001015,
+          "maxError": 4.470348358154297e-7
+        },
+        {
+          "graphMilliseconds": 4.358999999999924,
+          "gpuMilliseconds": 3.259392023086548,
+          "downloadMilliseconds": 1.331199999999626,
+          "maxError": 4.470348358154297e-7
+        },
+        {
+          "graphMilliseconds": 4.460099999999784,
+          "gpuMilliseconds": 3.259392023086548,
+          "downloadMilliseconds": 1.5064000000002125,
+          "maxError": 4.470348358154297e-7
+        },
+        {
+          "graphMilliseconds": 4.409299999999803,
+          "gpuMilliseconds": 3.2583680152893066,
+          "downloadMilliseconds": 1.4355000000000473,
+          "maxError": 4.470348358154297e-7
+        },
+        {
+          "graphMilliseconds": 5.209000000000287,
+          "gpuMilliseconds": 3.259392023086548,
+          "downloadMilliseconds": 1.2544000000002598,
+          "maxError": 4.470348358154297e-7
+        }
+      ],
+      "residentUploads": 0
+    }
+  ],
+  "stats": {
+    "uploads": 30,
+    "uploadedBytes": 12673668,
+    "downloads": 27,
+    "dispatches": 28,
+    "lastGpuMilliseconds": 3.259392023086548
+  },
+  "sourcesSha256": {
+    "native/matmul.cu": "04ffd898d3daad23f5523d686dabb3371555a880a69e309968b22b0888aead06",
+    "backend.mjs": "d540996cc4bcd71da6d70dc8d32d859458b878eafa247b4c0f4dec1154b1217a",
+    "worker.mjs": "664374d146b01a52f81c699145c580aa63157255043dbca643140131479412aa",
+    "worker-backend.mjs": "764f70d1e6fa71aedca6c022196c7abb98dc13e02539b793705c3d2a846d9453",
+    "validate.mjs": "a5033ddaed0717fd478654bd2d3f7da070756e32aebdf5174e2c76ab190fb9d7",
+    "build/matmul.node": "89f5787e4ee64428f5f0fe725095b030af29bde4d4d6061f41d3b2160dc1596f"
+  }
+}

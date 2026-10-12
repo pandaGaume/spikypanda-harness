@@ -1,0 +1,349 @@
+{
+  "status": "passed",
+  "transport": "direct-device",
+  "device": {
+    "vendor": "intel",
+    "architecture": "xe-lpg",
+    "device": "intel-r-arc-tm-140t-gpu-32gb-",
+    "description": "D3D12 driver version 32.0.101.8860",
+    "powerPreference": "low-power"
+  },
+  "model": "gameplay-mlp-32-32-16-16",
+  "architecture": [
+    32,
+    32,
+    16,
+    16
+  ],
+  "parameters": 1856,
+  "weightBytes": 7424,
+  "output": "16 linear intention scores; fixture weights are not trained",
+  "gemmCases": [
+    {
+      "attrs": {},
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {},
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": null,
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [],
+      "maxError": 1.1175870895385742e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    }
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "maxError": 5.960464477539063e-8,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 0.8652999999999338,
+        "p95Ms": 1.3485000000000582,
+        "minMs": 0.7688000000000557,
+        "maxMs": 3.057600000000093
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 0.990500000000111,
+        "p95Ms": 1.449500000000171,
+        "minMs": 0.8709000000001197,
+        "maxMs": 1.5382999999999356
+      },
+      "cpu": {
+        "medianMs": 0.06379999999990105,
+        "p95Ms": 0.11140000000000327,
+        "minMs": 0.055399999999963256,
+        "maxMs": 0.15260000000012042
+      }
+    },
+    {
+      "batch": 16,
+      "maxError": 1.043081283569336e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 0.8262999999999465,
+        "p95Ms": 1.3728000000000975,
+        "minMs": 0.7662000000000262,
+        "maxMs": 4.028700000000072
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 0.9325000000001182,
+        "p95Ms": 1.128500000000031,
+        "minMs": 0.8746000000001004,
+        "maxMs": 1.1837000000000444
+      },
+      "cpu": {
+        "medianMs": 0.10159999999996217,
+        "p95Ms": 0.13259999999991123,
+        "minMs": 0.09579999999982647,
+        "maxMs": 0.2765999999999167
+      }
+    },
+    {
+      "batch": 64,
+      "maxError": 1.0803341865539551e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 0.8704000000000178,
+        "p95Ms": 2.6936000000000604,
+        "minMs": 0.7729999999999109,
+        "maxMs": 49.5607
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 1.0208000000000084,
+        "p95Ms": 2.0617999999999483,
+        "minMs": 0.878800000000183,
+        "maxMs": 5.331699999999955
+      },
+      "cpu": {
+        "medianMs": 0.24579999999991742,
+        "p95Ms": 0.30719999999996617,
+        "minMs": 0.22849999999993997,
+        "maxMs": 0.575099999999793
+      }
+    },
+    {
+      "batch": 256,
+      "maxError": 1.4901161193847656e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 0.8488999999999578,
+        "p95Ms": 0.9656999999999698,
+        "minMs": 0.7581000000000131,
+        "maxMs": 1.84699999999998
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 1.0670999999999822,
+        "p95Ms": 2.529700000000048,
+        "minMs": 0.9739999999999327,
+        "maxMs": 5.551100000000133
+      },
+      "cpu": {
+        "medianMs": 0.8123000000000502,
+        "p95Ms": 0.8867999999999938,
+        "minMs": 0.7833000000000538,
+        "maxMs": 0.977100000000064
+      }
+    }
+  ],
+  "concurrency": {
+    "sessions": 2,
+    "distinctContexts": true,
+    "correctResults": true
+  },
+  "limitations": [
+    "Native Node/Dawn benchmark; browser renderer interleaving not measured.",
+    "Wall-clock latency includes graph runtime and worker transport; not pure GPU shader time."
+  ],
+  "allocationsAfterClose": 0
+}

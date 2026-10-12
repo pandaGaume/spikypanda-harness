@@ -1,0 +1,365 @@
+{
+  "status": "passed",
+  "measurement": "Text input through official LLMLingua 0.2.2 pipeline, live SpikyPanda native async graph WebGPU execution, and text reconstruction",
+  "weights_resident": true,
+  "logit_replay": false,
+  "warmups_per_case": 1,
+  "repetitions": 3,
+  "torch_cpu_threads": 1,
+  "startup_excluded": {
+    "official_pipeline_seconds": 2.202814199961722,
+    "native_graph_service_seconds": 16.814870700007305
+  },
+  "runtime": {
+    "ready": true,
+    "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+    "vendor": "nvidia",
+    "node": "v22.20.0",
+    "graph_nodes": 2759,
+    "gpu_nodes": 824,
+    "node_startup_seconds": 16.5694297,
+    "weights_bytes": 2235781128
+  },
+  "cases": [
+    {
+      "name": "francais",
+      "samples": [
+        {
+          "seconds": 0.5050620999536477,
+          "forward_seconds": 0.5033019999973476,
+          "outside_forward_seconds": 0.0017600999563001096,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.5096120000234805,
+          "forward_seconds": 0.5081274999538437,
+          "outside_forward_seconds": 0.0014845000696368515,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.48360089998459443,
+          "forward_seconds": 0.48189120000461116,
+          "outside_forward_seconds": 0.0017096999799832702,
+          "forward_calls": 1,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 0.5050620999536477,
+      "max_seconds": 0.5096120000234805,
+      "all_samples_under_one_second": true,
+      "result": {
+        "compressed_prompt": "capteur 12 bars Fermer vanne intervention",
+        "compressed_prompt_list": [
+          "capteur 12 bars Fermer vanne intervention"
+        ],
+        "origin_tokens": 23,
+        "compressed_tokens": 11,
+        "ratio": "2.1x",
+        "rate": "47.8%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "Le 0\t\t|\t\tcapteur 1\t\t|\t\tindique 0\t\t|\t\tune 0\t\t|\t\tpression 0\t\t|\t\tde 0\t\t|\t\t12 1\t\t|\t\tbars 1\t\t|\t\t. 0\t\t|\t\tFermer 1\t\t|\t\tla 0\t\t|\t\tvanne 1\t\t|\t\tavant 0\t\t|\t\ttoute 0\t\t|\t\tintervention 1\t\t|\t\t. 0"
+      }
+    },
+    {
+      "name": "english",
+      "samples": [
+        {
+          "seconds": 0.540536799991969,
+          "forward_seconds": 0.5390276000252925,
+          "outside_forward_seconds": 0.0015091999666765332,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.5426180000067689,
+          "forward_seconds": 0.5411442000186071,
+          "outside_forward_seconds": 0.0014737999881617725,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.5768040000111796,
+          "forward_seconds": 0.5753426000010222,
+          "outside_forward_seconds": 0.0014614000101573765,
+          "forward_calls": 1,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 0.5426180000067689,
+      "max_seconds": 0.5768040000111796,
+      "all_samples_under_one_second": true,
+      "result": {
+        "compressed_prompt": "safety valve open inspection Record pressure pump",
+        "compressed_prompt_list": [
+          "safety valve open inspection Record pressure pump"
+        ],
+        "origin_tokens": 17,
+        "compressed_tokens": 8,
+        "ratio": "2.1x",
+        "rate": "47.1%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "The 0\t\t|\t\tsafety 1\t\t|\t\tvalve 1\t\t|\t\tmust 0\t\t|\t\tremain 0\t\t|\t\topen 1\t\t|\t\tduring 0\t\t|\t\tinspection 1\t\t|\t\t. 0\t\t|\t\tRecord 1\t\t|\t\tthe 0\t\t|\t\tpressure 1\t\t|\t\tbefore 0\t\t|\t\trestarting 0\t\t|\t\tthe 0\t\t|\t\tpump 1\t\t|\t\t. 0"
+      }
+    },
+    {
+      "name": "forced-words-digits",
+      "samples": [
+        {
+          "seconds": 0.5698743999819271,
+          "forward_seconds": 0.5682096999953501,
+          "outside_forward_seconds": 0.001664699986577034,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.5112625999609008,
+          "forward_seconds": 0.5096972999745049,
+          "outside_forward_seconds": 0.0015652999863959849,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.5559342000051402,
+          "forward_seconds": 0.5535003000404686,
+          "outside_forward_seconds": 0.002433899964671582,
+          "forward_calls": 1,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 0.5559342000051402,
+      "max_seconds": 0.5698743999819271,
+      "all_samples_under_one_second": true,
+      "result": {
+        "compressed_prompt": "HX-204 42 Préserverdiagnostic industriel pompe",
+        "compressed_prompt_list": [
+          "HX-204 42 Préserverdiagnostic industriel pompe"
+        ],
+        "origin_tokens": 31,
+        "compressed_tokens": 14,
+        "ratio": "2.2x",
+        "rate": "45.2%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "La 0\t\t|\t\tpompe 0\t\t|\t\tHX-204 1\t\t|\t\tfonctionne 0\t\t|\t\tà 0\t\t|\t\t42 1\t\t|\t\tdegrés 0\t\t|\t\t. 0\t\t|\t\tPréserver 1\t\t|\t\tle 0\t\t|\t\tdiagnostic industriel 1\t\t|\t\tet 0\t\t|\t\tarrêter 0\t\t|\t\tla 0\t\t|\t\tpompe 1\t\t|\t\t. 0"
+      }
+    },
+    {
+      "name": "multilingual-batch",
+      "samples": [
+        {
+          "seconds": 0.7176114000030793,
+          "forward_seconds": 0.715284000034444,
+          "outside_forward_seconds": 0.002327399968635291,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.6361540000070818,
+          "forward_seconds": 0.6338456000084989,
+          "outside_forward_seconds": 0.0023083999985828996,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.6027987999841571,
+          "forward_seconds": 0.6005040999734774,
+          "outside_forward_seconds": 0.0022947000106796622,
+          "forward_calls": 1,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 0.6361540000070818,
+      "max_seconds": 0.7176114000030793,
+      "all_samples_under_one_second": true,
+      "result": {
+        "compressed_prompt": "température\n\nmotor stable\n\nPumpe stoppen",
+        "compressed_prompt_list": [
+          "température",
+          "motor stable",
+          "Pumpe stoppen"
+        ],
+        "origin_tokens": 22,
+        "compressed_tokens": 10,
+        "ratio": "2.2x",
+        "rate": "45.5%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "La 0\t\t|\t\ttempérature 1\t\t|\t\taugmente 0\t\t|\t\trapidement 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tmotor 1\t\t|\t\tremains 0\t\t|\t\tstable 1\t\t|\t\t. 0\t\t|\t\tDie 0\t\t|\t\tPumpe 1\t\t|\t\tmuss 0\t\t|\t\tsofort 0\t\t|\t\tstoppen 1\t\t|\t\t. 0"
+      }
+    },
+    {
+      "name": "context-selection",
+      "samples": [
+        {
+          "seconds": 1.134229899966158,
+          "forward_seconds": 1.129930900002364,
+          "outside_forward_seconds": 0.004298999963793904,
+          "forward_calls": 2,
+          "exact_output": true
+        },
+        {
+          "seconds": 1.183154599973932,
+          "forward_seconds": 1.17900170001667,
+          "outside_forward_seconds": 0.00415289995726198,
+          "forward_calls": 2,
+          "exact_output": true
+        },
+        {
+          "seconds": 1.1094761000131257,
+          "forward_seconds": 1.10567760001868,
+          "outside_forward_seconds": 0.003798499994445592,
+          "forward_calls": 2,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 1.134229899966158,
+      "max_seconds": 1.183154599973932,
+      "all_samples_under_one_second": false,
+      "result": {
+        "compressed_prompt": "sunny today\n\nStop pump",
+        "compressed_prompt_list": [
+          "sunny today",
+          "Stop pump"
+        ],
+        "origin_tokens": 20,
+        "compressed_tokens": 5,
+        "ratio": "4.0x",
+        "rate": "25.0%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "Inspection 0\t\t|\t\tcompleted 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tvalve 0\t\t|\t\tis 0\t\t|\t\tleaking 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tweather 0\t\t|\t\tis 0\t\t|\t\tsunny 1\t\t|\t\ttoday 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\tthe 0\t\t|\t\tpump 1\t\t|\t\timmediately 0\t\t|\t\t. 0"
+      }
+    },
+    {
+      "name": "word-first-target-budget",
+      "samples": [
+        {
+          "seconds": 0.4382954000029713,
+          "forward_seconds": 0.4369058000156656,
+          "outside_forward_seconds": 0.0013895999873057008,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.4892390000168234,
+          "forward_seconds": 0.48778550000861287,
+          "outside_forward_seconds": 0.0014535000082105398,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.49364240001887083,
+          "forward_seconds": 0.4921485999948345,
+          "outside_forward_seconds": 0.001493800024036318,
+          "forward_calls": 1,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 0.4892390000168234,
+      "max_seconds": 0.49364240001887083,
+      "all_samples_under_one_second": true,
+      "result": {
+        "compressed_prompt": "operator inspect damaged seal before starting pump",
+        "compressed_prompt_list": [
+          "operator inspect damaged seal before starting pump"
+        ],
+        "origin_tokens": 13,
+        "compressed_tokens": 7,
+        "ratio": "1.9x",
+        "rate": "53.8%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "The 0\t\t|\t\toperator 1\t\t|\t\tmust 0\t\t|\t\tinspect 1\t\t|\t\tthe 0\t\t|\t\tdamaged 1\t\t|\t\tseal 1\t\t|\t\tbefore 1\t\t|\t\tstarting 1\t\t|\t\tthe 0\t\t|\t\tpump 1\t\t|\t\tagain 0\t\t|\t\t. 0"
+      }
+    },
+    {
+      "name": "forced-consecutive",
+      "samples": [
+        {
+          "seconds": 0.45682729996042326,
+          "forward_seconds": 0.4553277000086382,
+          "outside_forward_seconds": 0.0014995999517850578,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.4897896000184119,
+          "forward_seconds": 0.4879267999785952,
+          "outside_forward_seconds": 0.0018628000398166478,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 0.5050228000036441,
+          "forward_seconds": 0.5031502000056207,
+          "outside_forward_seconds": 0.001872599998023361,
+          "forward_calls": 1,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 0.4897896000184119,
+      "max_seconds": 0.5050228000036441,
+      "all_samples_under_one_second": true,
+      "result": {
+        "compressed_prompt": "ALARM pressure highALARM Stop pump",
+        "compressed_prompt_list": [
+          "ALARM pressure highALARM Stop pump"
+        ],
+        "origin_tokens": 17,
+        "compressed_tokens": 8,
+        "ratio": "2.1x",
+        "rate": "47.1%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "ALARM 1\t\t|\t\tALARM 0\t\t|\t\tthe 0\t\t|\t\tpressure 1\t\t|\t\tis 0\t\t|\t\ttoo 0\t\t|\t\thigh 1\t\t|\t\t. 0\t\t|\t\tALARM 1\t\t|\t\tStop 1\t\t|\t\tthe 0\t\t|\t\tpump 1\t\t|\t\tnow 0\t\t|\t\t. 0"
+      }
+    },
+    {
+      "name": "chunking-over-512",
+      "samples": [
+        {
+          "seconds": 2.4952176999649964,
+          "forward_seconds": 2.490196500031743,
+          "outside_forward_seconds": 0.005021199933253229,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 2.520596799964551,
+          "forward_seconds": 2.5157431000261568,
+          "outside_forward_seconds": 0.004853699938394129,
+          "forward_calls": 1,
+          "exact_output": true
+        },
+        {
+          "seconds": 2.5311960999970324,
+          "forward_seconds": 2.526420700014569,
+          "outside_forward_seconds": 0.0047753999824635684,
+          "forward_calls": 1,
+          "exact_output": true
+        }
+      ],
+      "median_seconds": 2.520596799964551,
+      "max_seconds": 2.5311960999970324,
+      "all_samples_under_one_second": false,
+      "result": {
+        "compressed_prompt": "pump leaks. Stop immediately. pump leaks Stop immediately leaks Stop immediately leaks Stop leaks Stop leaks Stop pump leaks Stop pump leaks Stop leaks Stop pump leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop pump leaks Stop immediately leaks Stop immediately pump leaks Stop pump leaks Stop immediately pump leaks Stop immediately leaks Stop immediately leaks Stop pump leaks Stop leaks Stop pump leaks Stop immediately pump leaks Stop pump leaks Stop leaks Stop leaks Stop pump leaks Stop pump leaks Stop pump leaks Stop leaks Stop immediately pump leaks Stop immediately leaks Stop leaks Stop leaks Stop pump leaks Stop immediately pump leaks Stop pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop leaks Stop leaks Stop pump leaks Stop leaks Stop Stop Stop Stop Stop leaks Stop StopStop immediately pump leaks. Stop immediately pump leaks Stop immediately Stop immediately Stop immediately pump Stop immediately",
+        "compressed_prompt_list": [
+          "pump leaks. Stop immediately. pump leaks Stop immediately leaks Stop immediately leaks Stop leaks Stop leaks Stop pump leaks Stop pump leaks Stop leaks Stop pump leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop leaks Stop pump leaks Stop immediately leaks Stop immediately pump leaks Stop pump leaks Stop immediately pump leaks Stop immediately leaks Stop immediately leaks Stop pump leaks Stop leaks Stop pump leaks Stop immediately pump leaks Stop pump leaks Stop leaks Stop leaks Stop pump leaks Stop pump leaks Stop pump leaks Stop leaks Stop immediately pump leaks Stop immediately leaks Stop leaks Stop leaks Stop pump leaks Stop immediately pump leaks Stop pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop immediately pump leaks Stop leaks Stop leaks Stop pump leaks Stop leaks Stop Stop Stop Stop Stop leaks Stop StopStop immediately pump leaks. Stop immediately pump leaks Stop immediately Stop immediately Stop immediately pump Stop immediately"
+        ],
+        "origin_tokens": 491,
+        "compressed_tokens": 191,
+        "ratio": "2.6x",
+        "rate": "38.9%",
+        "saving": ", Saving $0.0 in GPT-4.",
+        "fn_labeled_original_prompt": "The 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 1\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 1\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 0\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 0\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 1\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 1\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 1\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 1\t\t|\t\timmediately 1\t\t|\t\t. 0\t\t|\t\tThe 0\t\t|\t\tpump 0\t\t|\t\tleaks 0\t\t|\t\t. 0\t\t|\t\tStop 0\t\t|\t\timmediately 0\t\t|\t\t. 0"
+      }
+    }
+  ],
+  "all_measured_samples_under_one_second": false,
+  "source_sha256": {
+    "prepare.py": "4e6cc7bbad59af425c002252b858a5015a5b905242ff037e0612b849d2851a82",
+    "gpu-node\\benchmark-pipeline.py": "352ba275bba883e5ea1a2136bd841c6c94f1e3b8e25e10cbb9d0376735a5d898",
+    "gpu-node\\run-model.mjs": "7abba31ab1b5316ea39b3132243db41ea4e29a50d66916ef1a2ae10068d840db",
+    "gpu-node\\webgpu.backend.mjs": "ed44223deb707f02fabc08c488ea26395a7d9aab54c7168e78bae5f7787b4b6d",
+    "gpu-node\\webgpu.worker.mjs": "04d4c87ec7748426612018af0ef7799ec6c1fd21ed1017726d3c2ca696be3256",
+    "gpu-node\\worker-backend.mjs": "764f70d1e6fa71aedca6c022196c7abb98dc13e02539b793705c3d2a846d9453"
+  }
+}

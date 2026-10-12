@@ -1,0 +1,257 @@
+{
+  "status": "passed",
+  "validationDate": "2026-10-11",
+  "node": "v22.20.0",
+  "implementation": "FP32 tiled 8x8 WGSL shader through native Node Dawn/D3D12, no CUDA",
+  "python": false,
+  "pytorch": false,
+  "cublas": false,
+  "device": {
+    "vendor": "nvidia",
+    "architecture": "lovelace",
+    "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+    "description": "D3D12 driver version 32.0.16.1060",
+    "isFallbackAdapter": false,
+    "powerPreference": "high-performance",
+    "timestampQuery": false,
+    "maxBufferSize": 268435456,
+    "maxStorageBufferBindingSize": 134217728
+  },
+  "startupMilliseconds": 510.65109999999993,
+  "cases": [
+    {
+      "name": "matrix",
+      "shape": [
+        3,
+        7
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "tiles-and-tails",
+      "shape": [
+        17,
+        23
+      ],
+      "maxError": 8.940696716308594e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "dot",
+      "shape": [],
+      "maxError": 1.1920928955078125e-7,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "vector-matrix",
+      "shape": [
+        7
+      ],
+      "maxError": 1.4901161193847656e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "matrix-vector",
+      "shape": [
+        3
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "batch",
+      "shape": [
+        2,
+        3,
+        7
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "broadcast",
+      "shape": [
+        2,
+        4,
+        3,
+        7
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "zero-inner",
+      "shape": [
+        2,
+        3
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "empty",
+      "shape": [
+        0,
+        2
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "empty-batch",
+      "shape": [
+        0,
+        2,
+        2
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": null,
+      "passed": true
+    }
+  ],
+  "integration": {
+    "binaryBitPatternsPreserved": true,
+    "residentChain": {
+      "passes": 2,
+      "dispatches": 4,
+      "additionalUploads": 0,
+      "downloads": 2
+    },
+    "explicitDownloadBoundary": true,
+    "parallelNativeGpuSessions": true,
+    "foreignAndReleasedAllocationsRejected": true,
+    "allocationsAfterRelease": {
+      "vendor": "nvidia",
+      "architecture": "lovelace",
+      "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+      "description": "D3D12 driver version 32.0.16.1060",
+      "isFallbackAdapter": false,
+      "powerPreference": "high-performance",
+      "timestampQuery": false,
+      "maxBufferSize": 268435456,
+      "maxStorageBufferBindingSize": 134217728,
+      "liveAllocations": 0,
+      "liveBytes": 0
+    },
+    "closedBackendRejected": true
+  },
+  "benchmarks": [
+    {
+      "name": "projection-short",
+      "aShape": [
+        22,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "cpuReferenceMilliseconds": 38.312599999999975,
+      "uploadMilliseconds": 4.137199999999893,
+      "samples": [
+        {
+          "graphMilliseconds": 1.3632000000000062,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.6630000000000109,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 0.7520999999999276,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.9005999999999403,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 1.1692000000000462,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.7773999999999432,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 0.8565999999998439,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.5363999999999578,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 0.843599999999924,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.49830000000019936,
+          "maxError": 4.76837158203125e-7
+        }
+      ],
+      "residentUploads": 0
+    },
+    {
+      "name": "projection-long-batch",
+      "aShape": [
+        2,
+        511,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "cpuReferenceMilliseconds": 1293.4263999999998,
+      "uploadMilliseconds": 5.587199999999939,
+      "samples": [
+        {
+          "graphMilliseconds": 6.276599999999689,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 2.0174000000001797,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 7.0656999999996515,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 1.8542999999999665,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 20.587999999999738,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 3.183600000000297,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 18.659299999999803,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 3.1585000000000036,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 19.773299999999836,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 3.1161000000001877,
+          "maxError": 5.960464477539062e-7
+        }
+      ],
+      "residentUploads": 0
+    }
+  ],
+  "stats": {
+    "uploads": 32,
+    "uploadedBytes": 12676708,
+    "downloads": 27,
+    "dispatches": 28,
+    "lastGpuMilliseconds": null
+  },
+  "sourcesSha256": {
+    "webgpu.backend.mjs": "0a63f504eb063e9bcaeeaf3942329745903d496cc1f12516ace80e5f04b00555",
+    "webgpu.worker.mjs": "ede8d208fb844f80c40f11d73d8f5ad8d01729b2a67249cb006bdb3720fb25ba",
+    "worker-backend.mjs": "764f70d1e6fa71aedca6c022196c7abb98dc13e02539b793705c3d2a846d9453",
+    "validate-webgpu.mjs": "004a056750fdce4c438df5d9a947451763643b2136300316067ef1d525d37b0d",
+    "package-lock.json": "80cc5f6c38b8a306f693ed87ce5de40f45c6642a4b41b47b324d946714c558bc"
+  }
+}

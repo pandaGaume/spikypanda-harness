@@ -1,0 +1,22 @@
+{
+  "graphName": "gameplay-mlp-32-32-16-16",
+  "opsetVersion": 17,
+  "weightSeed": 20261012,
+  "inputs": [{"name": "observations", "dataType": 1, "shape": [0, 32]}],
+  "outputs": [{"name": "intentions", "dataType": 1, "shape": [0, 16]}],
+  "initializers": [
+    {"name": "W1", "dataType": 1, "dims": [32, 32]},
+    {"name": "b1", "dataType": 1, "dims": [32]},
+    {"name": "W2", "dataType": 1, "dims": [16, 32]},
+    {"name": "b2", "dataType": 1, "dims": [16]},
+    {"name": "W3", "dataType": 1, "dims": [16, 16]},
+    {"name": "b3", "dataType": 1, "dims": [16]}
+  ],
+  "nodes": [
+    {"name": "dense1", "opType": "Gemm", "inputs": ["observations", "W1", "b1"], "outputs": ["dense1_out"], "attributes": {"transB": 1}},
+    {"name": "relu1", "opType": "Relu", "inputs": ["dense1_out"], "outputs": ["hidden1"]},
+    {"name": "dense2", "opType": "Gemm", "inputs": ["hidden1", "W2", "b2"], "outputs": ["dense2_out"], "attributes": {"transB": 1}},
+    {"name": "relu2", "opType": "Relu", "inputs": ["dense2_out"], "outputs": ["hidden2"]},
+    {"name": "dense3", "opType": "Gemm", "inputs": ["hidden2", "W3", "b3"], "outputs": ["intentions"]}
+  ]
+}

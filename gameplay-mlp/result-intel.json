@@ -1,0 +1,353 @@
+{
+  "status": "passed",
+  "transport": "worker-per-operation",
+  "device": {
+    "vendor": "intel",
+    "architecture": "xe-lpg",
+    "device": "intel-r-arc-tm-140t-gpu-32gb-",
+    "description": "D3D12 driver version 32.0.101.8860",
+    "isFallbackAdapter": false,
+    "powerPreference": "low-power",
+    "timestampQuery": false,
+    "maxBufferSize": 268435456,
+    "maxStorageBufferBindingSize": 134217728
+  },
+  "model": "gameplay-mlp-32-32-16-16",
+  "architecture": [
+    32,
+    32,
+    16,
+    16
+  ],
+  "parameters": 1856,
+  "weightBytes": 7424,
+  "output": "16 linear intention scores; fixture weights are not trained",
+  "gemmCases": [
+    {
+      "attrs": {},
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {},
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": null,
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [],
+      "maxError": 1.1175870895385742e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    }
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "maxError": 5.960464477539063e-8,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 1.8597999999999502,
+        "p95Ms": 2.7736999999999625,
+        "minMs": 1.5419999999999163,
+        "maxMs": 3.6266999999998006
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.5335000000000036,
+        "p95Ms": 3.623299999999972,
+        "minMs": 1.927500000000009,
+        "maxMs": 7.0482999999999265
+      },
+      "cpu": {
+        "medianMs": 0.0764000000001488,
+        "p95Ms": 0.16059999999993124,
+        "minMs": 0.04969999999980246,
+        "maxMs": 0.24630000000001928
+      }
+    },
+    {
+      "batch": 16,
+      "maxError": 1.043081283569336e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 1.7600999999999658,
+        "p95Ms": 2.4269999999999072,
+        "minMs": 1.4191000000000713,
+        "maxMs": 53.52670000000012
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.356899999999996,
+        "p95Ms": 3.078999999999951,
+        "minMs": 1.8773999999998523,
+        "maxMs": 4.294299999999794
+      },
+      "cpu": {
+        "medianMs": 0.11429999999995744,
+        "p95Ms": 0.13820000000009713,
+        "minMs": 0.08960000000001855,
+        "maxMs": 0.14609999999993306
+      }
+    },
+    {
+      "batch": 64,
+      "maxError": 1.0803341865539551e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 1.8430000000000746,
+        "p95Ms": 2.5225000000000364,
+        "minMs": 1.3979999999999109,
+        "maxMs": 2.9743000000000848
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.293999999999869,
+        "p95Ms": 3.203499999999849,
+        "minMs": 1.8631000000000313,
+        "maxMs": 6.696300000000065
+      },
+      "cpu": {
+        "medianMs": 0.24610000000006949,
+        "p95Ms": 0.3005000000000564,
+        "minMs": 0.22690000000011423,
+        "maxMs": 0.320699999999988
+      }
+    },
+    {
+      "batch": 256,
+      "maxError": 1.4901161193847656e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 1.880200000000059,
+        "p95Ms": 3.5569000000000415,
+        "minMs": 1.5371000000000095,
+        "maxMs": 6.329499999999825
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.46349999999984,
+        "p95Ms": 3.744499999999789,
+        "minMs": 2.0996000000000095,
+        "maxMs": 5.126600000000053
+      },
+      "cpu": {
+        "medianMs": 0.8351999999999862,
+        "p95Ms": 0.9199000000003252,
+        "minMs": 0.792699999999968,
+        "maxMs": 1.0450999999998203
+      }
+    }
+  ],
+  "concurrency": {
+    "sessions": 2,
+    "distinctContexts": true,
+    "correctResults": true
+  },
+  "limitations": [
+    "Native Node/Dawn benchmark; browser renderer interleaving not measured.",
+    "Wall-clock latency includes graph runtime and worker transport; not pure GPU shader time."
+  ],
+  "allocationsAfterClose": 0
+}

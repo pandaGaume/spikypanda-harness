@@ -1,0 +1,257 @@
+{
+  "status": "passed",
+  "validationDate": "2026-10-11",
+  "node": "v22.20.0",
+  "implementation": "FP32 tiled 8x8 WGSL shader through native Node Dawn/D3D12, no CUDA",
+  "python": false,
+  "pytorch": false,
+  "cublas": false,
+  "device": {
+    "vendor": "intel",
+    "architecture": "xe-lpg",
+    "device": "intel-r-arc-tm-140t-gpu-32gb-",
+    "description": "D3D12 driver version 32.0.101.8860",
+    "isFallbackAdapter": false,
+    "powerPreference": "low-power",
+    "timestampQuery": false,
+    "maxBufferSize": 268435456,
+    "maxStorageBufferBindingSize": 134217728
+  },
+  "startupMilliseconds": 513.667,
+  "cases": [
+    {
+      "name": "matrix",
+      "shape": [
+        3,
+        7
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "tiles-and-tails",
+      "shape": [
+        17,
+        23
+      ],
+      "maxError": 8.940696716308594e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "dot",
+      "shape": [],
+      "maxError": 1.1920928955078125e-7,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "vector-matrix",
+      "shape": [
+        7
+      ],
+      "maxError": 1.4901161193847656e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "matrix-vector",
+      "shape": [
+        3
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "batch",
+      "shape": [
+        2,
+        3,
+        7
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "broadcast",
+      "shape": [
+        2,
+        4,
+        3,
+        7
+      ],
+      "maxError": 2.9802322387695312e-8,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "zero-inner",
+      "shape": [
+        2,
+        3
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "empty",
+      "shape": [
+        0,
+        2
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": null,
+      "passed": true
+    },
+    {
+      "name": "empty-batch",
+      "shape": [
+        0,
+        2,
+        2
+      ],
+      "maxError": 0,
+      "gpuMilliseconds": null,
+      "passed": true
+    }
+  ],
+  "integration": {
+    "binaryBitPatternsPreserved": true,
+    "residentChain": {
+      "passes": 2,
+      "dispatches": 4,
+      "additionalUploads": 0,
+      "downloads": 2
+    },
+    "explicitDownloadBoundary": true,
+    "parallelNativeGpuSessions": true,
+    "foreignAndReleasedAllocationsRejected": true,
+    "allocationsAfterRelease": {
+      "vendor": "intel",
+      "architecture": "xe-lpg",
+      "device": "intel-r-arc-tm-140t-gpu-32gb-",
+      "description": "D3D12 driver version 32.0.101.8860",
+      "isFallbackAdapter": false,
+      "powerPreference": "low-power",
+      "timestampQuery": false,
+      "maxBufferSize": 268435456,
+      "maxStorageBufferBindingSize": 134217728,
+      "liveAllocations": 0,
+      "liveBytes": 0
+    },
+    "closedBackendRejected": true
+  },
+  "benchmarks": [
+    {
+      "name": "projection-short",
+      "aShape": [
+        22,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "cpuReferenceMilliseconds": 45.45700000000011,
+      "uploadMilliseconds": 3.4431999999999334,
+      "samples": [
+        {
+          "graphMilliseconds": 3.413000000000011,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.8622000000000298,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 2.7835000000000036,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.8162999999999556,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 2.4715000000001055,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.716899999999896,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 2.1834000000001197,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.7932000000000698,
+          "maxError": 4.76837158203125e-7
+        },
+        {
+          "graphMilliseconds": 2.213799999999992,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 0.5791999999999007,
+          "maxError": 4.76837158203125e-7
+        }
+      ],
+      "residentUploads": 0
+    },
+    {
+      "name": "projection-long-batch",
+      "aShape": [
+        2,
+        511,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "cpuReferenceMilliseconds": 1298.2984000000001,
+      "uploadMilliseconds": 6.359399999999823,
+      "samples": [
+        {
+          "graphMilliseconds": 15.855799999999817,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 2.416700000000219,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 14.279799999999796,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 2.750300000000152,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 15.726500000000215,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 2.62480000000005,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 15.188400000000001,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 2.174699999999575,
+          "maxError": 5.960464477539062e-7
+        },
+        {
+          "graphMilliseconds": 15.9382999999998,
+          "gpuMilliseconds": null,
+          "downloadMilliseconds": 2.078899999999976,
+          "maxError": 5.960464477539062e-7
+        }
+      ],
+      "residentUploads": 0
+    }
+  ],
+  "stats": {
+    "uploads": 32,
+    "uploadedBytes": 12676708,
+    "downloads": 27,
+    "dispatches": 28,
+    "lastGpuMilliseconds": null
+  },
+  "sourcesSha256": {
+    "webgpu.backend.mjs": "0a63f504eb063e9bcaeeaf3942329745903d496cc1f12516ace80e5f04b00555",
+    "webgpu.worker.mjs": "ede8d208fb844f80c40f11d73d8f5ad8d01729b2a67249cb006bdb3720fb25ba",
+    "worker-backend.mjs": "764f70d1e6fa71aedca6c022196c7abb98dc13e02539b793705c3d2a846d9453",
+    "validate-webgpu.mjs": "004a056750fdce4c438df5d9a947451763643b2136300316067ef1d525d37b0d",
+    "package-lock.json": "80cc5f6c38b8a306f693ed87ce5de40f45c6642a4b41b47b324d946714c558bc"
+  }
+}

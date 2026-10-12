@@ -1,0 +1,171 @@
+{
+  "status": "passed",
+  "atol": 0.0005,
+  "rtol": 0.0005,
+  "padding_policy": "Only the common masked right tail is removed; active logits compared against the official full 512 PyTorch forward.",
+  "pipeline": "Unmodified LLMLingua 0.2.2 compress_prompt_llmlingua2; only model.forward logits are substituted.",
+  "backends": {
+    "spikypanda-preoptimized": {
+      "frames": [
+        {
+          "key": "2056ba81302be6383350053c037380ebb49fc03836c5cc157194b9d1e0ce9ecc",
+          "shape": [
+            1,
+            22
+          ],
+          "full_shape": [
+            1,
+            512
+          ],
+          "active_tokens": 22,
+          "max_absolute_error": 8.344650268554688e-06,
+          "mean_absolute_error": 2.5871320303849643e-06,
+          "class_mismatches": 0,
+          "seconds": 2.777804899999999
+        },
+        {
+          "key": "14a8dd80411ad522d70d49a58ceb4b83fb202a688e074cb182dfa74ef5967e13",
+          "shape": [
+            1,
+            23
+          ],
+          "full_shape": [
+            1,
+            512
+          ],
+          "active_tokens": 23,
+          "max_absolute_error": 7.3909759521484375e-06,
+          "mean_absolute_error": 2.436015847706585e-06,
+          "class_mismatches": 0,
+          "seconds": 2.864225600000005
+        },
+        {
+          "key": "96aad6ebca301577d1240361f472f81684781951014ab08073dcec5c8c1a614e",
+          "shape": [
+            1,
+            23
+          ],
+          "full_shape": [
+            1,
+            512
+          ],
+          "active_tokens": 23,
+          "max_absolute_error": 1.138448715209961e-05,
+          "mean_absolute_error": 3.1853560358285904e-06,
+          "class_mismatches": 0,
+          "seconds": 2.831733100000005
+        },
+        {
+          "key": "62a261f0ba839a5d8fcf2cf144ccd8d65025c081941e524686f898adbeaa511f",
+          "shape": [
+            3,
+            9
+          ],
+          "full_shape": [
+            3,
+            512
+          ],
+          "active_tokens": 25,
+          "max_absolute_error": 1.4543533325195312e-05,
+          "mean_absolute_error": 3.338754140713718e-06,
+          "class_mismatches": 0,
+          "seconds": 2.898172599999998
+        },
+        {
+          "key": "4d9aaf958a502a87144c3b7d816f5fc25d251c0c33817eb7dffd5383f3cba92a",
+          "shape": [
+            3,
+            15
+          ],
+          "full_shape": [
+            3,
+            512
+          ],
+          "active_tokens": 31,
+          "max_absolute_error": 2.777576446533203e-05,
+          "mean_absolute_error": 4.608965355146211e-06,
+          "class_mismatches": 0,
+          "seconds": 3.5606631999999956
+        },
+        {
+          "key": "959dc94a672c06a044f27dc90c60a13465db77654db9f5dd148fdc67328e8935",
+          "shape": [
+            2,
+            9
+          ],
+          "full_shape": [
+            2,
+            512
+          ],
+          "active_tokens": 16,
+          "max_absolute_error": 6.61611557006836e-05,
+          "mean_absolute_error": 1.0467832908034325e-05,
+          "class_mismatches": 0,
+          "seconds": 2.7965002000000094
+        },
+        {
+          "key": "02ed7bfef42e264819a2d1b5644cd135589498745b364b7f66ae0b8864721acf",
+          "shape": [
+            1,
+            16
+          ],
+          "full_shape": [
+            1,
+            512
+          ],
+          "active_tokens": 16,
+          "max_absolute_error": 4.76837158203125e-06,
+          "mean_absolute_error": 1.7546117305755615e-06,
+          "class_mismatches": 0,
+          "seconds": 2.943881699999998
+        },
+        {
+          "key": "e0ab2c1bc4051fb237acd1d78a05510d58552bb9fa41e989f629dcf8adc2e6f3",
+          "shape": [
+            1,
+            16
+          ],
+          "full_shape": [
+            1,
+            512
+          ],
+          "active_tokens": 16,
+          "max_absolute_error": 5.91278076171875e-05,
+          "mean_absolute_error": 6.327871233224869e-06,
+          "class_mismatches": 0,
+          "seconds": 2.8107305999999954
+        },
+        {
+          "key": "1bb6dadd1081bdc04605b3271d20ba2f0096b166048e34c7d3a5ecf99f73a7ac",
+          "shape": [
+            2,
+            511
+          ],
+          "full_shape": [
+            2,
+            512
+          ],
+          "active_tokens": 564,
+          "max_absolute_error": 1.537799835205078e-05,
+          "mean_absolute_error": 3.2958464544208255e-06,
+          "class_mismatches": 0,
+          "seconds": 36.0501642
+        }
+      ],
+      "replayed_forward_calls": 9,
+      "exact_pipeline_outputs": 8
+    }
+  },
+  "cases": 8,
+  "frames": 9,
+  "saved_tokenizer_roundtrip": "passed",
+  "vocabulary_size": 250102,
+  "reserved_embeddings_roundtrip": "passed",
+  "evidence_sha256": {
+    "cases.json": "237125f5e02364a69efdf06c8c886369bc24267be7162394a6b98c41794b020b",
+    "results\\frames.json": "8dcd46349a736c6eb2ab098c68766a0535c4ee98b05450eff2d1bb7144f53337",
+    "results\\reference.json": "d42f60dcd04b7bf8a1c619d5f841b53f03b9f411f542b15d8ad54d0c66f5d978",
+    "results\\spikypanda-preoptimized.json": "d2c0ee1133f4f1315e84b77abc1ce67e5bf8a260d22122c3a16e4b797f4a3307",
+    "results\\reconstructed-spikypanda-preoptimized.json": "d42f60dcd04b7bf8a1c619d5f841b53f03b9f411f542b15d8ad54d0c66f5d978"
+  }
+}

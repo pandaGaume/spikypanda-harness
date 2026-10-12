@@ -1,0 +1,484 @@
+{
+  "calls": 45,
+  "provider_prompt_tokens": 589479,
+  "provider_cached_tokens": 182784,
+  "provider_completion_tokens": 116936,
+  "provider_reasoning_tokens": 74304,
+  "llm_seconds_sum": 348.765,
+  "llm_seconds_median": 3.319,
+  "dynamic_input_proxy_tokens": 283673,
+  "dynamic_output_proxy_tokens": 164534,
+  "dynamic_input_bytes": 1089569,
+  "dynamic_output_bytes": 631592,
+  "cuda_compression_seconds_sum": 132.0712679999997,
+  "cuda_compression_seconds_median": 2.6447940999642015,
+  "original_state_json_parseable": 45,
+  "compressed_state_json_parseable": 0,
+  "preserved_proxy_tokens": 225354,
+  "preserved_bytes": 1014410,
+  "full_budget_policy": "system + compact tool schemas + stable task preserved; only subsequent message contents compressed; additive content counts exclude chat wrappers",
+  "token_proxy": "cl100k_base, not the Nemotron tokenizer",
+  "budgets": [
+    {
+      "call": 1,
+      "preserved_proxy_tokens": 3095,
+      "preserved_bytes": 13798,
+      "dynamic_input_proxy_tokens": 1168,
+      "dynamic_output_proxy_tokens": 644,
+      "dynamic_input_bytes": 4663,
+      "dynamic_output_bytes": 2707
+    },
+    {
+      "call": 2,
+      "preserved_proxy_tokens": 3198,
+      "preserved_bytes": 14297,
+      "dynamic_input_proxy_tokens": 1683,
+      "dynamic_output_proxy_tokens": 1000,
+      "dynamic_input_bytes": 6499,
+      "dynamic_output_bytes": 3844
+    },
+    {
+      "call": 3,
+      "preserved_proxy_tokens": 3198,
+      "preserved_bytes": 14297,
+      "dynamic_input_proxy_tokens": 1716,
+      "dynamic_output_proxy_tokens": 1036,
+      "dynamic_input_bytes": 6719,
+      "dynamic_output_bytes": 4063
+    },
+    {
+      "call": 4,
+      "preserved_proxy_tokens": 6072,
+      "preserved_bytes": 26781,
+      "dynamic_input_proxy_tokens": 5865,
+      "dynamic_output_proxy_tokens": 2995,
+      "dynamic_input_bytes": 23174,
+      "dynamic_output_bytes": 13201
+    },
+    {
+      "call": 5,
+      "preserved_proxy_tokens": 6072,
+      "preserved_bytes": 26781,
+      "dynamic_input_proxy_tokens": 5171,
+      "dynamic_output_proxy_tokens": 2768,
+      "dynamic_input_bytes": 20098,
+      "dynamic_output_bytes": 11578
+    },
+    {
+      "call": 6,
+      "preserved_proxy_tokens": 6072,
+      "preserved_bytes": 26781,
+      "dynamic_input_proxy_tokens": 5400,
+      "dynamic_output_proxy_tokens": 2895,
+      "dynamic_input_bytes": 21108,
+      "dynamic_output_bytes": 12159
+    },
+    {
+      "call": 7,
+      "preserved_proxy_tokens": 6072,
+      "preserved_bytes": 26781,
+      "dynamic_input_proxy_tokens": 5436,
+      "dynamic_output_proxy_tokens": 2918,
+      "dynamic_input_bytes": 21299,
+      "dynamic_output_bytes": 12293
+    },
+    {
+      "call": 8,
+      "preserved_proxy_tokens": 6072,
+      "preserved_bytes": 26781,
+      "dynamic_input_proxy_tokens": 5049,
+      "dynamic_output_proxy_tokens": 2704,
+      "dynamic_input_bytes": 19669,
+      "dynamic_output_bytes": 11381
+    },
+    {
+      "call": 9,
+      "preserved_proxy_tokens": 6072,
+      "preserved_bytes": 26781,
+      "dynamic_input_proxy_tokens": 6310,
+      "dynamic_output_proxy_tokens": 3391,
+      "dynamic_input_bytes": 23877,
+      "dynamic_output_bytes": 13598
+    },
+    {
+      "call": 10,
+      "preserved_proxy_tokens": 6072,
+      "preserved_bytes": 26781,
+      "dynamic_input_proxy_tokens": 10824,
+      "dynamic_output_proxy_tokens": 5750,
+      "dynamic_input_bytes": 41542,
+      "dynamic_output_bytes": 22479
+    },
+    {
+      "call": 11,
+      "preserved_proxy_tokens": 3397,
+      "preserved_bytes": 15173,
+      "dynamic_input_proxy_tokens": 3802,
+      "dynamic_output_proxy_tokens": 1997,
+      "dynamic_input_bytes": 14045,
+      "dynamic_output_bytes": 7846
+    },
+    {
+      "call": 12,
+      "preserved_proxy_tokens": 3346,
+      "preserved_bytes": 14967,
+      "dynamic_input_proxy_tokens": 3739,
+      "dynamic_output_proxy_tokens": 1962,
+      "dynamic_input_bytes": 14247,
+      "dynamic_output_bytes": 8126
+    },
+    {
+      "call": 13,
+      "preserved_proxy_tokens": 3525,
+      "preserved_bytes": 15734,
+      "dynamic_input_proxy_tokens": 5535,
+      "dynamic_output_proxy_tokens": 2777,
+      "dynamic_input_bytes": 19966,
+      "dynamic_output_bytes": 10307
+    },
+    {
+      "call": 14,
+      "preserved_proxy_tokens": 4278,
+      "preserved_bytes": 19336,
+      "dynamic_input_proxy_tokens": 3158,
+      "dynamic_output_proxy_tokens": 1662,
+      "dynamic_input_bytes": 11877,
+      "dynamic_output_bytes": 6673
+    },
+    {
+      "call": 15,
+      "preserved_proxy_tokens": 920,
+      "preserved_bytes": 4302,
+      "dynamic_input_proxy_tokens": 1705,
+      "dynamic_output_proxy_tokens": 853,
+      "dynamic_input_bytes": 6030,
+      "dynamic_output_bytes": 2927
+    },
+    {
+      "call": 16,
+      "preserved_proxy_tokens": 3378,
+      "preserved_bytes": 15125,
+      "dynamic_input_proxy_tokens": 2302,
+      "dynamic_output_proxy_tokens": 1198,
+      "dynamic_input_bytes": 8516,
+      "dynamic_output_bytes": 4793
+    },
+    {
+      "call": 17,
+      "preserved_proxy_tokens": 920,
+      "preserved_bytes": 4302,
+      "dynamic_input_proxy_tokens": 1705,
+      "dynamic_output_proxy_tokens": 853,
+      "dynamic_input_bytes": 6030,
+      "dynamic_output_bytes": 2927
+    },
+    {
+      "call": 18,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 2092,
+      "dynamic_output_proxy_tokens": 1160,
+      "dynamic_input_bytes": 8141,
+      "dynamic_output_bytes": 4519
+    },
+    {
+      "call": 19,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 2797,
+      "dynamic_output_proxy_tokens": 1704,
+      "dynamic_input_bytes": 11167,
+      "dynamic_output_bytes": 6548
+    },
+    {
+      "call": 20,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 4191,
+      "dynamic_output_proxy_tokens": 2431,
+      "dynamic_input_bytes": 16694,
+      "dynamic_output_bytes": 9800
+    },
+    {
+      "call": 21,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 4593,
+      "dynamic_output_proxy_tokens": 2792,
+      "dynamic_input_bytes": 18347,
+      "dynamic_output_bytes": 11050
+    },
+    {
+      "call": 22,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 5780,
+      "dynamic_output_proxy_tokens": 3374,
+      "dynamic_input_bytes": 22555,
+      "dynamic_output_bytes": 13187
+    },
+    {
+      "call": 23,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 4986,
+      "dynamic_output_proxy_tokens": 2889,
+      "dynamic_input_bytes": 19507,
+      "dynamic_output_bytes": 11334
+    },
+    {
+      "call": 24,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 5310,
+      "dynamic_output_proxy_tokens": 3209,
+      "dynamic_input_bytes": 21180,
+      "dynamic_output_bytes": 12640
+    },
+    {
+      "call": 25,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 7171,
+      "dynamic_output_proxy_tokens": 4180,
+      "dynamic_input_bytes": 27926,
+      "dynamic_output_bytes": 16726
+    },
+    {
+      "call": 26,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 8541,
+      "dynamic_output_proxy_tokens": 5113,
+      "dynamic_input_bytes": 33468,
+      "dynamic_output_bytes": 20064
+    },
+    {
+      "call": 27,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 8098,
+      "dynamic_output_proxy_tokens": 4866,
+      "dynamic_input_bytes": 31866,
+      "dynamic_output_bytes": 19218
+    },
+    {
+      "call": 28,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 8102,
+      "dynamic_output_proxy_tokens": 4867,
+      "dynamic_input_bytes": 31890,
+      "dynamic_output_bytes": 19224
+    },
+    {
+      "call": 29,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 9561,
+      "dynamic_output_proxy_tokens": 5745,
+      "dynamic_input_bytes": 38126,
+      "dynamic_output_bytes": 22949
+    },
+    {
+      "call": 30,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 6907,
+      "dynamic_output_proxy_tokens": 4156,
+      "dynamic_input_bytes": 27269,
+      "dynamic_output_bytes": 16381
+    },
+    {
+      "call": 31,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 7885,
+      "dynamic_output_proxy_tokens": 4783,
+      "dynamic_input_bytes": 30881,
+      "dynamic_output_bytes": 18437
+    },
+    {
+      "call": 32,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 13416,
+      "dynamic_output_proxy_tokens": 8074,
+      "dynamic_input_bytes": 50935,
+      "dynamic_output_bytes": 29225
+    },
+    {
+      "call": 33,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 11160,
+      "dynamic_output_proxy_tokens": 6850,
+      "dynamic_input_bytes": 43103,
+      "dynamic_output_bytes": 25449
+    },
+    {
+      "call": 34,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 12436,
+      "dynamic_output_proxy_tokens": 7550,
+      "dynamic_input_bytes": 47683,
+      "dynamic_output_bytes": 27816
+    },
+    {
+      "call": 35,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 11206,
+      "dynamic_output_proxy_tokens": 6782,
+      "dynamic_input_bytes": 43045,
+      "dynamic_output_bytes": 25214
+    },
+    {
+      "call": 36,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 11210,
+      "dynamic_output_proxy_tokens": 6784,
+      "dynamic_input_bytes": 43068,
+      "dynamic_output_bytes": 25220
+    },
+    {
+      "call": 37,
+      "preserved_proxy_tokens": 5171,
+      "preserved_bytes": 23489,
+      "dynamic_input_proxy_tokens": 11961,
+      "dynamic_output_proxy_tokens": 7410,
+      "dynamic_input_bytes": 46139,
+      "dynamic_output_bytes": 27372
+    },
+    {
+      "call": 38,
+      "preserved_proxy_tokens": 6441,
+      "preserved_bytes": 28973,
+      "dynamic_input_proxy_tokens": 5625,
+      "dynamic_output_proxy_tokens": 3285,
+      "dynamic_input_bytes": 21088,
+      "dynamic_output_bytes": 12207
+    },
+    {
+      "call": 39,
+      "preserved_proxy_tokens": 6441,
+      "preserved_bytes": 28973,
+      "dynamic_input_proxy_tokens": 6608,
+      "dynamic_output_proxy_tokens": 3894,
+      "dynamic_input_bytes": 24549,
+      "dynamic_output_bytes": 14009
+    },
+    {
+      "call": 40,
+      "preserved_proxy_tokens": 6441,
+      "preserved_bytes": 28973,
+      "dynamic_input_proxy_tokens": 7840,
+      "dynamic_output_proxy_tokens": 4510,
+      "dynamic_input_bytes": 29008,
+      "dynamic_output_bytes": 16411
+    },
+    {
+      "call": 41,
+      "preserved_proxy_tokens": 6441,
+      "preserved_bytes": 28973,
+      "dynamic_input_proxy_tokens": 6623,
+      "dynamic_output_proxy_tokens": 3901,
+      "dynamic_input_bytes": 24631,
+      "dynamic_output_bytes": 14061
+    },
+    {
+      "call": 42,
+      "preserved_proxy_tokens": 6441,
+      "preserved_bytes": 28973,
+      "dynamic_input_proxy_tokens": 6839,
+      "dynamic_output_proxy_tokens": 4027,
+      "dynamic_input_bytes": 25579,
+      "dynamic_output_bytes": 14660
+    },
+    {
+      "call": 43,
+      "preserved_proxy_tokens": 6441,
+      "preserved_bytes": 28973,
+      "dynamic_input_proxy_tokens": 8388,
+      "dynamic_output_proxy_tokens": 4847,
+      "dynamic_input_bytes": 31815,
+      "dynamic_output_bytes": 18144
+    },
+    {
+      "call": 44,
+      "preserved_proxy_tokens": 6441,
+      "preserved_bytes": 28973,
+      "dynamic_input_proxy_tokens": 7990,
+      "dynamic_output_proxy_tokens": 4635,
+      "dynamic_input_bytes": 30112,
+      "dynamic_output_bytes": 17310
+    },
+    {
+      "call": 45,
+      "preserved_proxy_tokens": 5088,
+      "preserved_bytes": 23021,
+      "dynamic_input_proxy_tokens": 5789,
+      "dynamic_output_proxy_tokens": 3313,
+      "dynamic_input_bytes": 20438,
+      "dynamic_output_bytes": 11515
+    }
+  ],
+  "webgpu": [
+    {
+      "call": 1,
+      "input_proxy_tokens": 1168,
+      "output_proxy_tokens": 644,
+      "input_bytes": 4663,
+      "output_bytes": 2707,
+      "samples_seconds": [
+        7.085616199998185,
+        5.700044600002002,
+        5.671339900000021
+      ],
+      "median_seconds": 5.700044600002002,
+      "break_even_ms_per_saved_proxy_token": 10.877947709927485,
+      "original_state_json_parseable": true,
+      "compressed_state_json_parseable": false,
+      "compressed_prompt": "Observation step (state workshop:plan:start harness's brief Stage 1 of 6 situation Nothing read tools say installed unknown (factory.inventory station.registry_list), who module medical monitor works (biomed.presence biomed.describe). Reasoning state harness's rebuilt step conversation not replayed):\"marchingOrder\"\"stages\"\":1\"goal\"Read installation installed unknown who each module\"tools\"factory.inventory\",\"biomed.presence\",\"biomed.describe\"current:2\"method\",\"next:3\"next:4\"next:5\"next:6\"hand-over\",\"next\"allowedNow\"\"factory.inventory\",\"biomed.presence\",\"biomed.describe\"closedNow\"\"task.plan plan needs installationRead read factory.inventory installed where unknown plan needs methodRead find method missing quantity (library.methods read card (library.read\"doneWhen\"\"item\"read factory.inventory installed where unknown:false}\"read biomed.presence (who module:false\"find method missing quantity (library.methods read card (library.read:false plan declared with task.plan signed norm read method card person signed:false procedure accepted by guard limits steps aborts watch occupants number checked justified:false\"handed over with taskaccepted procedure file artifact\",:false\"phase\"iteration\":0\"budget\"iterationsLeft\":25\"runsLeft\":40\"invariants\"objective\"outputs\"V_lab (Volume m3)\"threshold:null\"constraints\"known[]\"missingInformation[\"hypotheses[]\"observed\"persons[\"devices[]\"device/habitat/lab/eclss/scrubber-1\"telemetry:null\"shelf\"\"id\"habitat\",\"description physical reference two-module lunar habitat Lab Hab-B two volumes air mass substrate atmosphere four persons activity crew module centralised CO2 scrubber Lab datasheet units flow efficiency lag drawing Lab air measured command inter-module ventilation\"types\"Control.Sim:rk4-solver\",\"DSP:transducer\",.Time:timeline\",\"Physics:crew\",:scrubber\",:lunar_dust\",:atmosphere\",Scene:moon\"variables default 30, 10 to 200 m3\", 400, 50 to 1000 m3\", default 0.127, 0 to 0.2 default 0.38, 0.26 to 0.45 L/min\", default 0.3 L/min\", default 1 m3/min\", default 0.30303\", default 3.33 min\"labOccupants default 2 (lab default 2 (habB)\"probes\"co2-1.lastMeasured against co2_lab co2_habb_ppm\"contracts\"CONSISTENT\",\"conflicts\"missing\"evidence\"hypothesis\"measured\"lastAction\"lastRefusal\"justify\"evaluation\"requirements\"methodRead\"signedNorm\"planDeclared\"procedureAccepted\"openQuestions installed unknown in volume under test procedure volume occupancy not read method measures Volume rules of applicationread\"nextActions\"factory.inventory\",\"biomed.describe\",.presence\",\"library.justify\",.facts\",\"physics.units_convert\",\"task.ask\",.fail\"memory:null Answer with tool calls tools given Several in answer taken depend results run in order each judged refused call stops",
+      "exact_cuda_text_match": true
+    },
+    {
+      "call": 45,
+      "input_proxy_tokens": 5789,
+      "output_proxy_tokens": 3313,
+      "input_bytes": 20438,
+      "output_bytes": 11515,
+      "samples_seconds": [
+        26.566178100008983,
+        24.674466700002085,
+        24.992785700014792
+      ],
+      "median_seconds": 24.992785700014792,
+      "break_even_ms_per_saved_proxy_token": 10.094016841686104,
+      "original_state_json_parseable": true,
+      "compressed_state_json_parseable": false,
+      "compressed_prompt": "Observation step (state workshop:build:graph.evaluate:completed:PASS). harness's brief Hand over Candidate 1.spikypanda) holds threshold co2_lab_ppm 4.6 ppm worst 10 minute 34 co2_habb_ppm 1 ppm worst 3 minute 59 harness hands numbers over evaluation state's evaluation.parameters each variable value unit name summary says found variable meaning calibration passed telemetry validation another profile hatch state occupancy not performed fitted parameters not assessed say both End task.done artifact \"candidate-1.spikypanda Reasoning state harness's rebuilt step conversation not replayed):\"marchingOrder\"\"stages\"\":1\"passed:2\"passed:4\"hand-over\",\"goal candidate holds threshold hand over task.done file artifact\"tools.done\"current\"allowedNow\"\"task.done\"closedNow plan needs telemetry documented constants reference sources:true plan declared task.plan accepted\",:true candidate within threshold nothing left add:true\"handed over task.done candidate's file artifact:false\"iteration\":34\"iterationsLeft\":0\"runsLeft\":519\"invariants\"objective\"outputs\"co2_lab (Concentration, ppm)\"threshold\":10\"rmseMax\":10\"absoluteMax:null\"unit\"ppm\"\"constraints\"validation\"criteria\"Root‐mean‐square error simulated measured Lab CO2 concentration below 5 ppm\"compare\"output\"co2_lab\",\"co2_lab_ppm\"rmsePpmMax\"known_scrub_max\",\"value:3.3\"unit\"m3/min\",\"scrubber-1-datasheet\",\"factId\"scrubber.flowAtFull_scrub\",:0.3\"scrubber-1-datasheet\",\"factId\"scrubber.singlePassEfficiency\"Q_vent_closed\",:3\"m3/min\",\"station\"factId\"habitat.interModuleVentilation.designFlow.hatchClosed\"V_CO2_awake\",\":0.38\"L\"nasa-metabolic-loads\",\"factId\"crew.co2Rate.awake\"V_CO2_asleep\",.24\"L\"nasa-crew-metabolic-loads\",\"factId\"crew.co2Rate.asleep\"missingInformation\"Volume air scrubber volume one room\"Flow inter‐module ventilation between Lab Hab‐B hatch open\"hypotheses\"observed\"persons\"CDR hab-b hab-b lab light lab light_work\"devices/habitat/hab-b/eclss/co2-2 (Co2Sensor/lab/eclss/co2-1 (Co2Sensor/scrubber-1 commands speed set_speed 0 to 100 percent/lab/hatch-1/power/battery-1 (Battery\"entities-B\"CO2 scrubber\",\"Inter‐module\"Crew\"observables\"co2\"co2_habb\"scrubber_speed\"telemetry:61\"columns_lab_ppm\",_habb_ppm\",_percent\"minutes:60\"shelf physical reference two-module lunar habitat Lab Hab-B volumes air substrate atmosphere four persons crew module centralised CO2 scrubber Lab datasheet units flow efficiency lag drawing Lab air measured command inter-module ventilation\"types.Sim:rk4-solver\",.Sensor:transducer\",.Time:timeline\",\"Physics.Habitat:crew\",.Particulate:lunar:atmosphere\",\"variables default 30, 10 to 200 m3\", 400, 50 to 1000 m3\", 0.127, 0 to 0.2 default 0.38, 0.26 to 0.45 L/min\", default 0.3 L default 1 m3/min\", 0.30303\", 3.33 min\"labOccupants default 2 (lab 2 (habB)\"probes\"co2-1.lastMeasured against co2_lab_ppm\", co2_habb_ppm\"contracts\"CONSISTENT\",\"conflicts\"missing\"[\"evidence\"{}\"readDocuments\"capability-contract generated node satisfy written by finds node missing\",\"step:5\"text Capability contract generated node written by finds node missing capability contract sheet factory writes when no node produces required output node takes gives exposes does for inputs Another factory writes node forge runs contract says what fails contract never writes code acceptance makes generated node trustworthy by factory before declaring capability missing`task.plan `missing_capabilities.contract code factory read contract against by code`slots/forge/contract.ts `contractProblems shape units formulas forge runs behavior on node\\n\\n## Shape\\n\\n```json\\n{ \\\"inputs\":<port>:\"quantity\"Dimensionless\"unit\"ratio\"range: [0, 1]\"unwired: 1\"outputs: {<port>\"quantity\"MassFlow\"unit\"kg/s\"sign\"nonpositive\"parameters\\\":<name>:\"quantity\"MassFlow\"unit\"kg/s\"editable true\"value 0.002\"behaviors: [\"output(<input>=<number>, ...) == <formula>\"output(unwired) == <formula>\\\"\\n``` **inputs**, by port name: quantity unit range node accepts `unwired` value takes input when nothing wired Every input request names input with unwired value. **outputs** by port name: quantity unit sign when fixed (`negative` `positive `nonnegative contract with one output names `output` behaviors with several each behavior names output.**parameters** name editables node expose under names getter setter quantity unit knows `value` set before measuring constant quantity gas constant discharge coefficient molar mass parameter without quantity unit **behaviors** one line output for inputs nothing wired `output(command=0.5) == -0.5 * rate `output(unwired) == -rate` `co2Delta(opening=1 pressure=101325) == rate comparison is `==` 1e-6), `~=` `<` `>`== formula over parameters `value` inputs wired `unwired` `+ - * / ^` parentheses functions `sqrt` `abs` `exp` `log` `ln` `log10 `min` `max` `pow` optional plugin register under `Generated. left out code factory names outside refused Rules Say node does every behavior is measurement forge document node timeline per wired input transducer output ticks last measurement against input contract value when unwired forge reads node takes unwired wiring nothing contract forgets unwired value checkedtwo behaviors unwired case request node nothing wired behavior repeats same inputs teaches nothing Units system's (UCUM codes catalogue signatures `ppm `kg/s `m3ps `m3/min `L/min `percent `ratio `Pa `K unit system quantity refused units Two units quantity convert `m3/min` catalogue `m3ps` accepted parameter's `value acceptance sets behaviors written for values (-0.5 * rate 0.002 measured -0.001) Nothing contract names node file describes capability not implementation leak out volume constant rate scaled by command request mass flow out constant rate full opening scaled command between 0 1 leak open nothing commands rate editable\\n\\n```json\\n \"inputs:\"command:\"quantity\"Dimensionless\"unit\"ratio\"range: [0, 1]\"unwired: 1\"outputs: {\"co2Delta:\"quantity\"MassFlow\"unit\"kg/s\"sign\"nonpositive\"parameters:\"rateKgps\":\"quantity\"MassFlow\"unit\"kg/s\"editable true\"value 0.002\"behaviors:\"output(command=0) == 0\"output(command=0.5) == -0.5 * rateKgps\"output(command=1) == -rateKgps\"output(unwired) == -rateKgps first-order lag on command request said flow follows command with time constant steady state flow command times full flow.\\n\\n```json\"inputs:\"command\"quantity\"Dimensionless\"unit\"ratio\"range: [0, 1]\"unwired: 0\\\"outputs\\:\"flow\"quantity\"VolumetricFlow\"unit\"m3ps\"sign\"nonnegative\"parameters:\"fullFlow\"\"quantity\"VolumetricFlow\"unit\"m3ps\"editable true\"value 0.05\"tauSeconds:\"quantity\"Time\"unit \"s\\\",\"editable: true\"value: 1\"behaviors\\:\"output(command=0) == 0\"output(command=1) ~ fullFlow\"output(unwired) == 0\\ acceptance runs few ticks of one second time constant of one second settling to node's physics contract measure transient says behavio...\"}}\"hypothesis\":\"candidate\":1\"path\"candidate-1.spikypanda\",\"graph\"habitat\",\"label\"habitat twin with observed crew fitted volumes CO2 rates\",\"types\"\"Control.Sim:rk4-solver\",\"DSP.Sensor:transducer\",\"Logic.Time:timeline\",\"Physics.Habitat:crew\",.Particulate:lunar.Scene:atmosphere\",:moon\"variables\"gRest\"value:0.3\"documented's default\"Qe\"\"value\":1\"device\"eta\":0.303\"device\"lag\":3.33\"device\"V\"\"value\":26.73\"fitted\"Vh\"\"value\":411.7\"fitted\"L\"\"value\":0.08784\"fitted\"g\"\"value:0.4147\"fitted\"settings\"labOccupants\":2:2\"persons\"CDR in habB at\"FE-3 in habB\"FE-1 lab light lab light_work\"lastAction\"\"graph.evaluate\",\"outcome\"completed\",\"summary\"candidate\":1\"candidate-1.\"calibration:true\"thresholds\"rmseMax\"absoluteMax:null\"ppm\"\"expected:122\"predicted:122\"missing\"valid:true\"residuals\"co2_lab_ppm\",\"rmse:4.6\"worst\":10\":34\"co2_habb:3\":59\"gRest:0.3\"Qe\":1\"eta:0.303\"lag\":3.33\"V\":26.73\"Vh\":411.7\"L\":0\"g\":0.4147\"parameters\"gRest\"0.3 L/min default CO2 person\"1 m3/min scrubber's\"0.303 scrubber single-pas...\"\"3.33 min time constant\"26.73 m3 Lab's volume m3\"411.7 m3 Hab-B's volume m3\"0.08784 kg filter's loading...\"\"0.4147 L/min CO2 operato...\"\"gRest\"\"Qe\":1:0.303:3.33\"V\"estimate\":26.73\"nearOptimalRange[26.2,27.96.95,31.54:0.066\"nearOptimalRange[404.8,428.5\"underThresholdRange[404.1,449.3]:0.058\"L\"nearOptimalRange[0.08169,0.111\"underThresholdRange[0.08169,0.1591].334\"g:0.4147\"nearOptimalRange[0.4115,0.4191]\"underThresholdRange[0.4009,0.4222\"identifiabilityAssessment\"firstSlope_lab:5.8.6 not assessed 1480 vs 1618 vs 1656 vs 1680 vs 1521 vs 1403 vs 1366 vs 1363\"bestTrials:4.6\"gRest:0.3\"Qe\":1:0.303\"lag:3.33\"V\":27\":414.7\":0.08888:0.414}}:4.6\"gRest:0.3\"Qe\":1:0.303:3.33\":26.77\":414.9\":0.08776\":0.4152}}:4.6\"gRest:0.3\":1:0.303\":3.33\":26.94\"Vh\":415\"L\":0.09092\"g\":81\"results/step-028-graph-evaluate.json\"lastRefusal\"library\"scrubber.singlePassEfficiency\",.interModuleVentilation.designFlow.hatchClosed\",-crew-metabolic.-contract\"justify:null\"evaluation\"candidate\":1\"calibration\"diagnosis\"validation\"NOT_PERFORMED\",:true\"thresholds\"rmseMax\"absoluteMax:null\"unit\"ppm\"\"coverage\"expected:122\"predicted:122\"missing\":0\"valid:true\"residuals\"co2_lab_ppm\",\"rmse:4.6\"worst\":10\"worstMinute\":34\"co2_habb\":1:3\":59\"parameters\"gRest\"value:0.3\"unit\"L CO2 rest produces L/min between asleep awake 030 reference crewmember\"nasa-crew-metabolic-loads asleep awake\"Qe\"value scrubber's effective flow full command m3/min air flow times single-pass efficiency registered scrubber's number (effectiveFlowAtFull datasheet 1.0 held never scrubber's effectiveFlowAtFull (m3/s times scrubber-1-datasheet no device\"eta\"value:0.303:null scrubber's single-pass removal efficiency number (singlePassEfficiency datasheet 0.30 otherwise\"declared registered scrubber's singlePassEfficiency scrubber-1-datasheet no device given\"lag\"value:3.33 time constant scrubber's response change command minutes registered scrubber's number (lagTimeConstant datasheet's 3.33 otherwise\"declared registered scrubber's lagTimeConstant minutes scrubber-1-datasheet no device given\"V\"\"value\":26.73\"unit:\"m3\", Lab's volume scrubber serves commissioning measures fitted design drawing says 32 racks take some\"fitted\", scrubber serves design drawing 32\"Vh\"value\":411.7\"m3\",-B's volume m3 living quarters pressurised volume not documented built (library station-topology\"L\"value\":0.08784 filter's loading kg dust inter-module ventilation fan's curve filter's resistance 0 clean filter design flow (3 m3/min), 0.127 two thirds ventilation 0 clean filter design flow\"g\"value:0.4147\"L/min\", CO2 operator light work produces NASA's band crewmember awake 0.26 to 0.45 reference 0.38 within\"fitted\",\"declared\"nasa-crew-metabolic-loads crewmember awake 5th to 95th percentile reference 0.38\"NOT_ASSESSED\",\"estimate\":26.73\"nearOptimalRange[26.2,27.96\"underThresholdRange.95,31.54]:0.066\"nearOptimalRange[404.8,428.5[404.1,449.3]:0.058.08784\"nearOptimalRange[0.08169,0.111\"underThresholdRange[0.08169,0.1591].334:0.4147\"nearOptimalRange[0.4115,0.4191]\"underThresholdRange[0.4009,0.4222.8.6 not assessed profile likelihood optimiser's cluster V 25.95 to 31.54 threshold (best 26.73); Vh 404.1 to 449.3 411.7); L 0.08169 to 0.1591:81\"telemetryAvailable\"knownConstantsResolved\"referenceGraphsKnown\"sourcesConsistent\"candidateEvaluated V Vh L g not assessed profile likelihood sensitivitygives range trials under threshold): say when handing\"calibration passed on telemetry validation another profile hatch state occupancy not performed hand over calibrated not validated\"nextActions\"twin.registry_list_nodes\",_describe.document_validate\",.justify\",.facts\",\"physics.units_convert\",.registry_list_describe.document_validate\",.ask\",.fail\"memory:null Answer with tool calls tools Several in one answer taken depend on results run in order each judged own refused call stops after",
+      "exact_cuda_text_match": true
+    },
+    {
+      "call": 32,
+      "input_proxy_tokens": 13416,
+      "output_proxy_tokens": 8074,
+      "input_bytes": 50935,
+      "output_bytes": 29225,
+      "samples_seconds": [
+        67.68338880001102,
+        68.28922380000586,
+        66.07555769995088
+      ],
+      "median_seconds": 67.68338880001102,
+      "break_even_ms_per_saved_proxy_token": 12.670046574318798,
+      "original_state_json_parseable": true,
+      "compressed_state_json_parseable": false,
+      "compressed_prompt": "Observation step (state workshop:plan:library.graph:completed). harness's brief last task.plan refused 41 point(s): (1) node \"Physics.Habitat:hatch\" not catalogue (2) \"Physics.Scene:atmosphere-leak (3):atmosphere-mixer (4):atmosphere-splitter (5):atmosphere-source (6):atmosphere-sink (7):atmosphere-probe (8):atmosphere-command (9):atmosphere-constant (10).Scene:atmosphere-sum\" not 31 more. Change point names. Plan state holds task's invariants (objective outputs threshold known constants status), telemetry's shape library's shelf reference \"habitat\" node types variables status): nothing needs reading first Submit task.plan with node types copied shelf's \"types\" reference catalogue's exact ids), or structure catalogue (twin.registry_search); declare missing no node express required output no telemetry column judges mapped produced exact name selected type output port quantity common not enough person's CO2 mass flow not leak or declared missingrequired output node catalogue missing topic \"code\" contract library's card \"capability-contract\".read before writing shape rules examples forge runs contract node behavior measurement): code factory writes node forge runs contract request replayed node catalogue type code factory named under Generated task ends twin built on replay twin produce co2_lab (Concentration within RMSE 10 ppm per compared column variables Q_scrub_max = 3.3 m3/min (Air flow rate scrubber full speed η_scrub = 0.3 ratio (Single‐pass removal efficiency scrubber Q_vent_closed = 3 m3/min (Flow inter‐module ventilation hatch closed V_CO2_awake = 0.38 L/min (CO2 production person light work V_CO2_asleep = 0.24 L/min (CO2 rest Watch units against nodes flow m3/min enters node flow Reasoning state harness rebuilt step conversation not replayed):\"marchingOrder\"\"stages\"\":1\"Declare plan taskplan node types reference catalogue required output mapped declared missing\"tools\"task.plan\",\"library.graphs\",\"twin.registry_search\",.registry_describe_node\",.registry_list_nodes\",.registry\"status\"answered\"library.graphs\",\"forge.registry_search\",.registry_describe_node\"step:3\"stage\"candidates\",\"next\"\"step:4\"hand-over\",\"next\"allowedNow\"task.plan\",\"library.graphs\",.graph\",\"twin.registry_search\",_describe_node\",_list_nodes\",.registry\"closedNow\"doneWhen\"item plan needs telemetry documented constants reference graphs sources agree\",:true plan declared with task.plan accepted\",:false candidate holds within threshold nothing left add:false\"handed over with task.candidate's file artifact:false\"iteration\"iterationsLeft\"runsLeft:600\"invariants\"objective\"outputs\"co2_lab (Concentration ppm\"threshold\"rmseMax\"absoluteMax\"unit\"ppm\"constraints\"validation\"criteria\"Root‐mean‐square error simulated measured Lab CO2 concentration below 5 ppm\"compare\"output\"co2\"against\"co2_lab_ppm\"rmsePpmMax\"known\"Q_scrub:3.3\"unit\"m3/min\",\"scrubber-1-datasheet\",\"factId\"scrubber.flowAtFull\"η_scrub\",:0.3\"unit\"scrubber-1\"scrubber.singlePassEfficiency\"Q_vent_closed\",:3\"unit\"m3/min\",-topology\",\"factId\"habitat.interModuleVentilation.designFlow.hatchClosed\"V_CO2_awake\",\"value.38\"unit\"nasa-crew-metabolic-loads\",\"factId\"crew.co2Rate.awake\"V_CO2_asleep\",.24\"nasa-metabolic-loads\",\"factId\"crew.co2Rate.asleep\"Volume air scrubber one room\"Flow inter‐module ventilation between Lab Hab‐B hatch open\"hypotheses\"observed\"persons\"CDR hab-b\"FE-3 hab-b lab light lab light_work\"devices/habitat/hab-b/eclss/co2-2 (Co2Sensor/eclss/co2-1 (Co2Sensor/scrubber-1 commands speed set_speed 0 to 100 percent/lab/hatch-1/power/battery-1\"entities-B\"CO2 scrubber\",\"Inter‐module\"Crew\"observables\"co2_lab\",\"co2_habb\"controls\"scrubber_speed\"telemetry\"telemetry.:61\"columns_lab_ppm\",_habb_ppm\",_percent\"minutes:60\"shelf physical reference two-module lunar habitat Lab Hab-B volumes air substrate atmosphere four persons crew module centralised CO2 scrubber Lab datasheet units flow efficiency lag drawing Lab air measured command inter-module ventilation\"types.Sim:rk4-solver\",.Sensor:transducer\",.Time:timeline\",\"Physics.Habitat:crew\",.Particulate:lunar:atmosphere\",\"variables default 30, 10 to 200 m3\", 400, 50 to 1000 m3\", 0.127, 0 to 0.2 default 0.38, 0.26 to 0.45 L/min\", default 0.3 L default 1 m3/min\", 0.30303\", 3.33 min\"labOccupants default 2 (lab 2 (habB)\"probes\"co2-1.lastMeasured against co2_lab_ppm\", co2_habb_ppm\"contracts\"CONSISTENT\",\"conflicts[]\"missing[\"evidence\"forge.registry_search 10\"signed\"total:166\"matches[\"PhysicsLifeSupport:cabin-air\"label\"Cabin Air (CO2)\"signature\"purpose CO2 balance of sealed-mixed cabin sources scrubbing out concentration in ppm life-support state\"inputs\"scrubberRate\"Frequency\"unit\"1/min\"description scrubber's effective removal rate\"emissionA\"ConcentrationRate\"unit\"ppm/min\"description crew group's emission\"emissionB\"ConcentrationRate\"unit\"ppm/min\"emissionC\"ConcentrationRate\"unit\"ppm/min\"emissionD\"ConcentrationRate\"unit\"ppm/min\"outputs\"co2Ppm\"Concentration\"unit\"ppm\"description cabin's CO2 concentration\"state\"quantity\"Category\"description\"NOMINAL, ELEVATED or CRITICAL against thresholds\"removal\\:\"quantity\"ConcentrationRate\"unit\"ppm/min\"description scruremoves latest state\"capabilities\"prediction\"co2\"air_quality\"cabin\"mass_balance\"score:100\"produces\"port\"co2Ppm\"quantity\"Concentration\"unit\"ppm\"type\"Physics.Scene:atmosphere (4,370 characters\"bytes\":4370\"forge.registry_describe_node Physics.Scene:atmosphere\"head\"type\"Physics.Scene:atmosphere\"label\"Atmosphere\"category\"Physics.Scene\"inputPorts:\"slot\"layer_in_0\"optional:true\"type:\"layer\"unit:null\"kind:\"stream\"multiplicity:\"single{\"slot:\"delta_N2_0\"optional:true\"type:\"float\"unit:null\"kind:\"signal\"multiplicity:\"single\"slot:\"delta_O2_0\"optional:true\"type:\\\"float\"unit:null\"kind:\"signal\"multiplicity:\\\"single{\"slot\"delta_CO2_0\"optional:true\"type:\"float\"unit:null\"kind\"signal\"multiplicity:\\\"single\"slot:\"delta_H2O_0\"optional:true\"type:\"float\"unit:null\"kind:\"signal\"multiplicity:\\\"single{\"slot:\"delta_Ar_0\"optional:true\"type\"float\"unit:null\"kind:\"signal\"multiplicity:\\\"single\"outputPorts:\"slot\"pressure\"optional:true\"type\\:\"float\"unit:null\"kind\"stream\"multiplicity\"single\"slot\"temperature\"optional:true\"type\"float\"unit:null\"kind\"stream\"multiplicity\"single\"slot\"density\"optional:true\"type\"float\"unit:null\"kind\"stream\"multiplicity\"single\"slot\"atmosphere_out\"optional:true\"type\"atmosphere\"unit:null\"kind\"stream\"multiplicity\"single\"slot\"mass_N2\"optional:t... (6,224 characters\"bytes:6224}\"library.graphs\"graphs\"id\"\"habitat\",\"description physical reference two-module lunar habitat Lab Hab-B two volumes of air mass substrate atmosphere ideal gas), four persons activity wired crew module centralised CO2 scrubber in Lab datasheet's units flow (664 characters\"instructions\"Start from rebuild instantiate adapt numbers.documentation default scrubber's Qe eta lag datasheet resting installation knows Lab's volume V Hab-B's volume Vh filter loading L ventilation delivers (0 clean filter design fl... (619 characters\"nodes 30 10 to 200 m3\",\"Vh 400, 50 to 1000 0.127, 0 to 0.2 0.38, 0.26 to 0.45 L default 0.3 L 1 m3/min\", 0.30303\", 3.33 min\"labOccupants 2 (lab 2 (habB)\"co2-1.lastMeasured co2_lab co2_habb_ppm.registry_search cabin air CO2 concentration ppm 5:166\"PhysicsLifeSupport:cabin-air\"label\"Cabin Air (CO2)\"signature\"purpose CO2 balance of sealed-mixed cabin sources scrubbing out concentration in ppm life-support state\"inputs\"scrubberRate\"Frequency\"unit\"1/min\"description scrubber's effective removal rate\"emissionA\"ConcentrationRate\"unit\"ppm/min\"description crew group's emission\"emissionB\"ConcentrationRate\"unit\"ppm/min\"emissionC\"ConcentrationRate\"unit\"ppm/min\"emissionD\"ConcentrationRate\"unit\"ppm/min\"outputs\"co2Ppm\"Concentration\"unit\"ppm\"description cabin's CO2 concentration\"state\"quantity\"Category\"description\"NOMINAL, ELEVATED or CRITICAL against thresholds\"removal\\:\"quantity\"ConcentrationRate\"unit\"ppm/min\"description scruremoves latest state\"capabilities\"prediction\"co2_quality\"cabin\"mass_balance\"score:108\"produces\"co2Ppm\"quantity\"Concentration\"unit\"ppm\"Physics.Scene:atmosphere (7,617 characters\"bytes:7617\"library.graphs\"description physical reference two-module lunar habitat Lab Hab-B volumes air substrate atmosphere four persons activity wired crew module centralised CO2 scrubber Lab datasheet units (664 characters\"instructions rebuild instantiate adapt numbers documentation known default scrubber's Qe eta lag datasheet resting rate). installation knows Lab's volume V Hab-B's volume Vh filter loading L ventilation delivers (0 clean filter design (619 characters\"nodes\":20\"variables\"V\"fitted default 30, 10 to 200 m3\",\"Vh 400, 50 to 1000 m3\", 0.127, 0 to 0.2\"g default 0.38, 0.26 to 0.45 L\"gRest default 0.3 L default 1 m3/min\", default 0.30303\", default 3.33 min\"settings\"labOccupants 2 (lab 2 (habB)\"probes.lastMeasured against co2_lab co2_habb\"forge.registry_search 20\"signed\"PhysicsScene:atmosphere-gate\"signature\"purpose\"couple two atmospheres through opening (closed open passive forced ventilation way exchange both ways fan per-species mass flow mass conserved\"inputs\"VolumetricFlow\"unit\"m3ps\"description flow forced or exchange modes wired fan's delivered forcedFlow editable\"outputs_rate\"quantity\"VolumetricFlow\"unit\"m3ps\"description volumetric flow through gate positive from A to B\"capabilities\"exchange\"ventilation\"atmosphere\"mass_balance\"score\"produces[]\"PhysicsHabitat:crew (CO2 source)\"signature\"purpose CO2 source in kg/s persons wired into pool person input each pool growing as persons head count activity each rate in litres per minute (NASA's no volume\"inputs_0\"quantity\"MassFlow\"unit/s\"description (5,596 characters\"bytes\":5596\"library.graphs habitat physical reference two-module lunar habitat Lab and Hab-B volumes air four persons activity wired into crew centralised CO2 scrubber in Lab datasheet units flow (664 characters\"instructions from instantiate adapt numbers documentation known default scrubber's Qe, eta lag datasheet resting installation knows Lab's volume V Hab-B's volume Vh filter's loading L ventilation delivers (0 clean filter design (619 characters\"nodes\"variables default 30, 10 to 200 m3\",\"Vh 400, 50 to 1000 m3\", 0.127, 0 to 0.2 default 0.38, 0.26 to 045 L\"gRest default 0.3 L default 1 m3/min\", default 0.30303\", default 3.33 min\"settings\"labOccupants 2 (lab 2 (habB)\"probes.lastMeasured against co2_lab co2_habb\"forge.registry_search 10\"signed\"PhysicsLifeSupport:cabin-air\"label\"Cabin Air (CO2)\"signature\"purpose CO2 balance of sealed-mixed cabin sources scrubbing out concentration in ppm life-support state\"inputs\"scrubberRate\"Frequency\"unit\"1/min\"description scrubber's effective removal rate\"emissionA\"ConcentrationRate\"unit\"ppm/min\"description crew group's emission\"emissionB\"ConcentrationRate\"unit\"ppm/min\"emissionC\"ConcentrationRate\"unit\"ppm/min\"emissionD\"ConcentrationRate\"unit\"ppm/min\"outputs\"co2Ppm\"Concentration\"unit\"ppm\"description cabin's CO2 concentration\"state\"quantity\"Category\"description\"NOMINAL, ELEVATED or CRITICAL against thresholds\"removal\\:\"quantity\"ConcentrationRate\"unit\"ppm/min\"description scruremoves latest state\"capabilities\"prediction\"co2_quality\"cabin\"mass_balance\"score:120\"produces\"co2Ppm\"quantity\"Concentration\"unit\"ppm\"Physics.Scene:atmosphere (5,097 characters\"bytes\":5097\"library.graph habitat\"id\"habitat\", physical reference two-module...\"\"instructions\"Start not rebuild\"variables\"V\"status\"fitted\",:30\"min\":10\"max\":200\"unit\"m3\", Lab's volume m3\"Vh\"fitted\",:400\"min\":50\"max\":1000\"unit\"m3\",-B's volume m3 living quarters\"L\"fitted\",:0.127\"min\":0\"max:0.2\"unit filter's loading kg dust\"g\"band\",\":0.38\"min\":0.26\"max\":0.45\"unit\"L/min\", CO2 operator light work\"gRest\":0.3\"unit\"L/min\", CO2 person rest produces L/min...\"\"Qe\"\":1\"unit\"m3/min\", scrubber's effective flow full co...\"\"eta\":0.30303 scrubber's single-pass removal effic...\"\"lag\":3.33\"unit time constant scrubber's\"settings\"labOccupants\"\":2\"min\":0\"max\":8\"module many people Lab rost...\"\"habOccupants\"\"default\":2\":0\":8\"module many people Hab-B\"probes\"\"node\"co2-1\",\"lastMeasured\",\"co2_lab_ppm\", Lab's CO2 sensor\"node\"co2-2\",\"co2_habb_ppm\",-B's CO2 sensor\"node\"ppm_CO2\",\"column:null Lab's CO2\"\"node\"h\"property\"ppm_CO2\",\"column:null\"Hab-B's CO2\"node\"flowM3PerMinute\",\"column ventilation delivers\"column filter's clogging\"scrubber\",\"flowM3ps\", scrubber's air flow\"property\"removalKgps\", scrubber removes\"hvac\",\"property\"lastVolumetricFlow\", air exchanged between modules\"crew-lab\",\"property\"co2Delta\", Lab's crew\"\"crew-habb\",\"property\"co2Delta\",:null\"Hab-B's crew\"\"types\"Control.Sim:rk4-solver\",\"DSP.Sensor:transducer\",\"Logic.Time:timeline\",\"Physics.Habitat:crew\",:scrubber\",:lunar_dust\",.Scene:atmosphere\",-gate\",Scene:moon\"nodes-fe-1\"Physics.Habitat-fe-2.Habitat-cdr.Habitat-fe-3.Habitat\"scene\"Physics.Scene:moon\",\"solver.Sim:rk4-solver\",\"Physics.Scene:atmosphere\",\"habb.Scene:atmosphere\",\"co2-1\"DSP.Sensor:transducer\",\"crew-lab\"Physics.Habitat:crew\",-habb.Habitat:crew\",\"speed\"Logic.Time:timeline\",\"scrubber\"Physics:scrubber\",-command\"Logic.Time:timeline\",\"Physics.Habitat:fan\",\"filter\"Physics.Habitat:filter\",\"dust.Particulate:lunar_dust\",\"hvac\"Physics.Scene:atmosphere-gate\",\"hatch.Scene:atmosphere-gate\"spec\"connections\":22 parametric spec hand...\"\"readDocuments\"capability-contract contract generated node satisfy written node:5 Capability contract capability contract factory writes when no node produces required output node takes gives exposes does for inputsfactory writes node forge runs contract says fails contract never writes code acceptance makes generated node trustworthy by graph factory before declaring capability missing (`task.plan `missing_capabilities[].contract code factory read contract against\\n**Judged by code (`slots/forge/contract.ts `contractProblems`): shape units formulas forge runs behavior on node\\n\\n## Shape\\n\\n```json\\n{ \\\"inputs\":<port>:\"quantity\"Dimensionless\"unit\"ratio\"range: [0, 1]\"unwired: 1\"outputs: {<port>\"quantity\"MassFlow\"unit\"kg/s\"sign\"nonpositive\"parameters\\\":<name>:\"quantity\"MassFlow\"unit\"kg/s\"editable true\"value 0.002\"behaviors: [\"output(<input>=<number>, ...) == <formula>\"output(unwired) == <formula>\\\"\\n``` **inputs**, by port name: quantity unit range node accepts `unwired` value takes input when nothing wired Every input request names input with unwired value. **outputs** by port name: quantity unit sign when fixed (`negative` `positive `nonnegative contract with one output names `output` behaviors with several each behavior names output.**parameters** name editables node expose under names getter setter quantity unit knows `value` set before measuring constant quantity gas constant discharge coefficient molar mass parameter without quantity unit **behaviors** one line output for inputs nothing wired `output(command=0.5) == -0.5 * rate `output(unwired) == -rate` `co2Delta(opening=1 pressure=101325) == rate comparison is `==` 1e-6), `~=` `<` `>`== formula over parameters `value` inputs wired `unwired` `+ - * / ^` parentheses functions `sqrt` `abs` `exp` `log` `ln` `log10 `min` `max` `pow` optional plugin register under `Generated. left out code factory names outside refused Rules Say node does every behavior is measurement forge document node timeline per wired input transducer output ticks last measurement against input contract value when unwired forge reads node takes unwired wiring nothing contract forgets unwired value checkedtwo behaviors unwired case request node nothing wired behavior repeats same inputs teaches nothing Units system's (UCUM codes catalogue signatures `ppm `kg/s `m3ps `m3/min `L/min `percent `ratio `Pa `K unit system quantity refused units Two units quantity convert `m3/min` catalogue `m3ps` accepted parameter's `value acceptance sets behaviors written for values (-0.5 * rate 0.002 measured -0.001) Nothing contract names node file describes capability not implementation leak out volume constant rate scaled by command request mass flow out constant rate full opening scaled command between 0 1 leak open nothing commands rate editable\\n\\n```json\\n \"inputs:\"command:\"quantity\"Dimensionless\"unit\"ratio\"range: [0, 1]\"unwired: 1\"outputs: {\"co2Delta:\"quantity\"MassFlow\"unit\"kg/s\"sign\"nonpositive\"parameters:\"rateKgps\":\"quantity\"MassFlow\"unit\"kg/s\"editable true\"value 0.002\"behaviors:\"output(command=0) == 0\"output(command=0.5) == -0.5 * rateKgps\"output(command=1) == -rateKgps\"output(unwired) == -rateKgps first-order lag on command request said flow follows command with time constant steady state flow command times full flow.\\n\\n```json\\n \\\"inputs:\"command:\"quantity\"Dimensionless\"unit\"ratio\"range: [0, 1]\"unwired: 0\\\"outputs\\\": {\"flow:\"quantity\"VolumetricFlow\"unit\"m3ps\"sign\"nonnegative\"parameters:\"fullFlow\":\"quantity\"VolumetricFlow\"unit\"m3ps\"editable: true\"value: 0.05\"tauSeconds:\"quantity\"Time\"unit \\\"s\\\",\"editable: true\"value: 1\"behaviors\\:\"output(command=0) == 0\"output(command=1) ~= fullFlow\"output(unwired) == 0\\ acceptance runs few ticks of one second time constant of one second settling to node's physics contract measure transient says so in behavio...\"}}\"hypothesis\":null\"lastAction\"capability\":\"library.\"outcome\"completed\",\"summary\"habitat\",\"description physical reference two-module...\"\"instructions\"Start rebuild\"variables\"V\"\"fitted\",:30\":10:200\"unit\"m3\",\"description Lab's volume m3 scr...\"\"Vh\"fitted\",:400\":50:1000\"unit\"m3\",\"description\"Hab-B's volume m3 living quarters\"L\"\"fitted\",:0.127\"min\":0\":0.2\"unit filter's loading kg dust\"g\"\":0.38\"min\":0.26\"max\":0.45\"unit\"L/min\", CO2 operator light work\"gRest\":0.3\"unit\"L/min\", CO2 person rest produces L/min...\"\"Qe\"\":1\"unit\"m3/min\", scrubber's effective flow full co...\"\"eta\":0.30303 scrubber's single-pass removal effic...\"\"lag\":3.33\"unit time constant scrubber's\"settings\"labOccupants\"\":2\"min\":0\"max\":8\"module many people Lab rost...\"\"habOccupants\"\"default\":2\":0\":8\"module many people Hab-B\"probes\"\"node\"co2-1\",\"lastMeasured\",\"co2_lab_ppm\", Lab's CO2 sensor\"node\"co2-2\",\"co2_habb_ppm\",-B's CO2 sensor\"node\"ppm_CO2\",\"column:null Lab's CO2\"\"node\"h\"property\"ppm_CO2\",\"column:null\"Hab-B's CO2\"node\"flowM3PerMinute\",\"column ventilation delivers\"column filter's clogging\"scrubber\",\"flowM3ps\", scrubber's air flow\"property\"removalKgps\", scrubber removes\"hvac\",\"property\"lastVolumetricFlow\", air exchanged between modules\"crew-lab\",\"property\"co2Delta\", Lab's crew\"\"crew-habb\",\"property\"co2Delta\",:null\"Hab-B's crew\"\"types\"Control.Sim:rk4-solver\",\"DSP.Sensor:transducer\",\"Logic.Time:timeline\",\"Physics.Habitat:crew\",:scrubber\",:lunar_dust\",.Scene:atmosphere\",-gate\",Scene:moon\"nodes-fe-1.Habitat-fe-2.Habitat-cdr.Habitat-fe-3.Habitat\"Physics.Scene\"solver.Sim:rk4-solver\",\"Physics.Scene:atmosphere\",\"habb.Scene.Sensor:transducer\",\"crew-lab\"Physics.Habitat:crew\",-habb.Habitat\"Logic.Time:timeline\",\"scrubber\"Physics.Habitat:scrubber\",-command\"Logic.Time:timeline\",\"Physics.Habitat:fan\",.Habitat.Particulate:lunar_dust\",\"hvac\"Physics.Scene:atmosphere-gate\",\"hatch.Scene:atmosphere-gate\"connections\":22 parametric spec\"artifact\"results/step-016-library-graph.json\"lastRefusal\"capability\"task refused selected node.Habitat:hatch not in catalogue node\"Physics.Scene:atmosphere-leak not catalogue.Scene:atmosphere-mixer not in catalogue; selected node\"Physics.Scene:atmosphere-splitter not in node\"Physics.Scene:atmosphere-source not in\"Physics.Scene:atmosphere-sink\\ not in\"Physics.Scene:atmosphere-probe\\ not in\"Physics.Scene:atmosphere-command\\ not\"Physics.Scene:atmosphere-constant\\ not in\"Physics.Scene:atmosphere-sum\\ not in\"Physics.Scene:atmosphere-product\\ not in\"Physics.Scene:atmosphere-ratio\\ not in\"Physics.Scene:atmosphere-delay not\"Physics.Habitat:co2-sensor not in catalogue\"Physics.Habitat:scrubber-1-datasheet not in\"Physics.Habitat:scrubber-singlePassEfficiency not in node\"Physics.Habitat:interModuleVentilation\\ not in catalogue node\"Physics.Habitat:hatch-closed-flow\\ not in catalogue\"Physics.Habitat:crew-co2-rate-awake\\ not in catalogue\"Physics.Habitat:crew-co2-rate-asleep\\ not in catalogue node\"Physics.Habitat:crew-metabolic-loads not in catalogue selected node\"Physics.Habitat:scrubber-flow-at-full not\"Physics.Habitat:scrubber-single-pass-efficiency not\"Physics.Habitat:inter-module-ventilation-design-flow-hatch-closed not\"Physics.Habitat:crew-co2-rate-awake-nasa not\"Physics.Habitat:crew-co2-rate-asleep-nasa not\"Physics.Habitat:crew-metabolic-loads-nasa not\"Physics.Habitat:scrubber-flow-at-full-datasheet not catalogue\"Physics.Habitat:scrubber-single-pass-efficiency-datasheet not\"Physics.Habitat:inter-module-ventilation-design-flow-hatch-closed-station-topology not\"Physics.Habitat:crew-co2-rate-awake-nasa-crew-metabolic-loads not catalogue\"Physics.Habitat:crew-co2-rate-asleep-nasa-crew-metabolic-loads not catalogue\"Physics.Habitat:crew-metabolic-loads-nasa-crew-metabolic-loads not selected node\"Physics.Habitat:scrubber-flow-at-full-scrubber-1-datasheet not in catalogue selected node\"Physics.Habitat:scrubber-single-pass-efficiency-scrubber-1-datasheet not node\"Physics.Habitat:inter-module-ventilation-design-flow-hatch-closed not node\"Physics.Habitat:crew-co2-rate-awake-fact-crew-co2-rate not node\"Physics.Habitat:crew-co2-rate-asleep not:crew-metabolic-loads-fact-crew-co2-rate-asleep missing capability \"co2_lab contract: type \"code not named under\"Generated..Habitat:leak generated node leave type out code factory name library's card \"capability-contract gives shape examples\"input\"selected_nodes\"Physics.Habitat:crew\",:person\",:scrubber\",:hatch\",.Scene:atmosphere\",-gate\",-leak\",-mixer\",-splitter\",Scene:atmosphere-source\",\"Physics-sink\",-probe\",-command\",-constant\",-sum\",-ratio\",-delay\",.LifeSupport:cabin-air\",.Habitat:co2-sensor\",:scrubber-1-datasheet\",-singlePassEfficiency\",:interModuleVentilation\",:hatch-closed-flow\",-co2-rate-awake\",-co2-rate-asleep\",-metabolic-loads\",-flow-at-full\",-single-pass-efficiency\",-module-ventilation-design-flow-hatch-closed\",-co2-rate-awake-nasa\",-asleep-metabolic-loads-nasa\",:scrubber-flow-at-full-datasheet\",:scrubber-single-pass-efficiency-datasheet\",-module-ventilation-design-flow-hatch-closed-station-topology\",:crew-co2-rate-awake-nasa-crew-metabolic-loads\",:crew-co2-rate-asleep-nasa-crew-metabolic-loads\",-metabolic-loads-nasa:scrubber-flow-at-full-scrubber-1-single-pass-efficiency-scrubber-1-module-ventilation-design-flow-hatch-closed:crew-co2-rate-awake-crew-co2-rate-co2-rate-asleepHabitat:crew-metabolic-loads-co2-rate-asleep\"missing_capabilities\"required_output\"co2\"quantity\"unit node catalogue produces Concentration ppm exact output name co2_lab cabin-air node produces co2Ppm co2Ppm port output port name differs from required output name co2\"inputs\"co2_lab_ppm\"quantity\"unit[0,5000]\"unwired:400\"sign\"nonnegative\"outputs\"co2_lab\"quantity\"unit[0,5000]\"nonnegative\"parameters\"behaviors\"output(co2_lab_ppm=400) ==(co2_lab_ppm=1000)(unwired) 400\"produced\"co2_lab\"Physics.LifeSupport:cabin-air\",\"co2Ppm\",\"convert\"relation\"parameters\"times\":1\"problems node\"Physics.Habitat:hatch not in catalogueScene:atmosphere-leak not in catalogue node\"Physics.Scene:atmosphere-mixer not in catalogue node\"Physics.Scene:atmosphere-splitter not catalogue node\"Physics.Scene:atmosphere-source not in catalogue node\"Physics.Scene:atmosphere-sink not catalogue node\"Physics.Scene:atmosphere-probe not catalogue node\"Physics.Scene:atmosphere-command not in catalogue node\"Physics.Scene:atmosphere-constant not catalogue node\"Physics.Scene:atmosphere-sum not in catalogue node\"Physics.Scene:atmosphere-product not in catalogue node\"Physics.Scene:atmosphere-ratio not in catalogue node\"Physics.Scene:atmosphere-delay not in catalogue node\"Physics.Habitat:co2-sensor not in catalogue node\"Physics.Habitat:scrubber-1-datasheet not in catalogue\"selected node\"Physics.Habitat:scrubber-singlePassEfficiency not in catalogue node\"Physics.Habitat:interModuleVentilation not catalogue node\"Physics.Habitat:hatch-closed-flow not catalogue node\"Physics.Habitat:crew-co2-rate-awake not catalogue node.Habitat:crew-co2-rate-asleep not catalogue.Habitat:crew-metabolic-loads not catalogue node.Habitat:scrubber-flow-at-full not catalogue node\"Physics.Habitat:scrubber-single-pass-efficiency not catalogue node.Habitat:inter-module-ventilation-design-flow-hatch-closed not catalogue node\"Physics.Habitat:crew-co2-rate-awake-nasa not in catalogue node\"Physics.Habitat:crew-co2-rate-asleep-nasa not catalogue node\"Physics.Habitat:crew-metabolic-loads-nasa not in catalogue node\"Physics.Habitat:scrubber-flow-at-full-datasheet not catalogue.Habitat:scrubber-single-pass-efficiency-datasheet not node\"Physics.Habitat:inter-module-ventilation-design-flow-hatch-closed-station-topology not catalogue node.Habitat:crew-co2-rate-awake-nasa-crew-metabolic-loads not catalogue node.Habitat-co2-rate-asleep-nasa-crew-metabolic-loads not catalogue.Habitat:crew-metabolic-loads-nasa catalogue node.Habitat:scrubber-flow-at-full-scrubber-1-datasheet not catalogue node.Habitat:scrubber-single-pass-efficiency-scrubber-1-datasheet not in catalogue node\"Physics.Habitat:inter-module-ventilation-design-flow-hatch-closed not in catalogue\"selected node\"Physics.Habitat:crew-co2-rate-awake not in catalogue node-co2-rate-asleep:crew-metabolic-loads-fact-co2-rate-asleep\"missing capability \"co2_lab contract: type not named under\"Generated.:leak generated node\"leave type out code factory name library's card \"capability-contract gives shape examples\"sources\"library\"scrubber.flowAtFull\",\"scrubber-1-datasheet\",.singlePassEfficiency\",\"habitat.interModuleVentilation.designFlow.hatchClosed\",\"station-topology\",\"crew.co2Rate.awake\",\"nasa-crew-metabolic-loads\",\"crew.co2Rate.\"capability-contract\"web[\"justify:null\"evaluation:null\"requirements\"telemetryAvailable:true\"knownConstantsResolved:true\"referenceGraphsKnown:true\"sourcesConsistent:true\"planAccepted:false\"candidateEvaluated:false\"candidateHeld:false\"openQuestions[]\"nextActions\"twin.registry_list_nodes\",_describe_node\",\"workspace.list\",.read\",\"library.justify\",.search\",.graphs\",\"physics.units_convert\",\"forge.registry_list_nodes\",_describe_node\",\"task.ask\",.plan\",.fail\"memory:null Answer with tool calls Several answer taken depend results run in order each judged refused call stops results of 2 calls last answer 1. library.graph\"habitat completed\"artifact\"results/step-016-library-graph.\"summary\"habitat\",\"description physical reference two-module...\"\"instructions\"Start rebuild\"variables\"V\"\"fitted\",\":30\":10\":200\"unit\"m3\", Lab's volume m3 scr...\"\"Vh\"fitted\",:400\":50\":1000\"unit\"m3\",\"Hab-B's volume m3 living quarters\"L\"\"fitted\",:0.127\"min\":0\"max\":0.2\"unit filter's loading kg dust\"g\"\":0.38\"min\":0.26\"max\":0.45\"unit\"\"L/min\", CO2 operator light work\"gRest\"\"known\",\":0.3\"unit\"L/min\", CO2 person rest produces L/min...\"\"Qe\"\"status\":1\"unit\"m3/min\", scrubber's effective flow full co...\"\"eta\":0.30303 scrubber's single-pass removal effic...\"\"lag\":3.33\"unit time constant scrubber's\"settings\"labOccupants\"\"default\":2\"min\":0\"max\":8\"module\"description many people in Lab rost...\"\"habOccupants\"\"default\":2\":0\":8\"module people Hab-B roster...\"}}\"probes\"\"node\"co2-1\",\"property\"lastMeasured\", 2. task.plan\"selected_nodes\"Physics.Habitat:crew\",:scrubber\",:atmosphere\",-mixer\",Scene:atmosphere-splitter\",\"Physics.Scene:atmosphere-source\",-sink\",-probe\",-command\",-constant\",-sum\",-product\",-ratio\",-delay\",.LifeSupport:cabin-air\",:co2-sensor\",:scrubber-1-datasheet\",-singlePassEfficiency\",:interModuleVentilation\",:hatch-closed-flow\",-co2-rate-awake\",-asleep\",-metabolic-loads\",:scrubber-flow-at-full\",-single-pass-efficiency\",-module-ventilation-design-flow-hatch-closed\",-co2-rate-awake-nasa\",-asleep-metabolic-loads:scrubber-flow-at-full-datasheet\",:scrubber-single-pass-efficiency-datasheet\",-module-ventilation-design-flow-hatch-closed-station-topology\",:crew-co2-rate-awake-nasa-crew-metabolic-loads\",:crew-co2-rate-asleep-nasa-crew-metabolic-loads\",-metabolic-loads-nasa:scrubber-flow-at-full-scrubber-1-single-pass-efficiency-scrubber-1-module-ventilation-design-flow-hatch-closed:crew-co2-rate-awake-crew-co2-rate-co2-rate-asleepHabitat:crew-metabolic-loads-co2-rate-asleep\"missing_capabilities\"required_output\"co2\"unit node produces Concentration ppm exact output name co2_lab cabin-air node produces co2Ppm co2Ppm port output port name differs from required output name co2\"inputs\"co2_lab_ppm\"quantity\"unit[0,5000]\"unwired:400\"nonnegative\"outputs\"co2_lab[0,5000]\"nonnegative\"parameters\"behaviors\"output(co2_lab_ppm=400) ==(co2_lab_ppm=1000)(unwired) 400\"produced\"co2_lab\"Physics.LifeSupport:cabin-air\",\"co2Ppm\",\"convert\"relation\"parameters refused plan refused selected node \"Physics.Habitat:hatch\" not catalogue \"Physics.Scene:atmosphere-leak not \"Physics.Scene:atmosphere-mixer not \"Physics.Scene:atmosphere-splitter\" not in catalogue; node \"Physics.Scene:atmosphere-source\" not \"Physics.Scene:atmosphere-sink\" not \"Physics.Scene:atmosphere-probe\" not \"Physics.Scene:atmosphere-command\" not \"Physics.Scene:atmosphere-constant\" not \"Physics.Scene:atmosphere-sum\" not \"Physics.Scene:atmosphere-product\" not \"Physics.Scene:atmosphere-ratio\" not \"Physics.Scene:atmosphere-delay\" not \"Physics.Habitat:co2-sensor\" not in \"Physics.Habitat:scrubber-1-datasheet\" not \"Physics.Habitat:scrubber-singlePassEfficiency\" not \"Physics.Habitat:interModuleVentilation\" not \"Physics.Habitat:hatch-closed-flow\" not in \"Physics.Habitat:crew-co2-rate-awake\" not in catalogue \"Physics.Habitat:crew-co2-rate-asleep\" not in",
+      "exact_cuda_text_match": true
+    }
+  ]
+}

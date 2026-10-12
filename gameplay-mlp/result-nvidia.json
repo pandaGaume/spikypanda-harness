@@ -1,0 +1,353 @@
+{
+  "status": "passed",
+  "transport": "worker-per-operation",
+  "device": {
+    "vendor": "nvidia",
+    "architecture": "lovelace",
+    "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+    "description": "D3D12 driver version 32.0.16.1060",
+    "isFallbackAdapter": false,
+    "powerPreference": "high-performance",
+    "timestampQuery": false,
+    "maxBufferSize": 268435456,
+    "maxStorageBufferBindingSize": 134217728
+  },
+  "model": "gameplay-mlp-32-32-16-16",
+  "architecture": [
+    32,
+    32,
+    16,
+    16
+  ],
+  "parameters": 1856,
+  "weightBytes": 7424,
+  "output": "16 linear intention scores; fixture weights are not trained",
+  "gemmCases": [
+    {
+      "attrs": {},
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {},
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": null,
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [],
+      "maxError": 1.1175870895385742e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    }
+  ],
+  "batches": [
+    {
+      "batch": 1,
+      "maxError": 5.960464477539063e-8,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 1.662900000000036,
+        "p95Ms": 2.1919000000000324,
+        "minMs": 1.4026000000001204,
+        "maxMs": 4.055699999999888
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.1805000000001655,
+        "p95Ms": 3.276499999999942,
+        "minMs": 1.8719999999998436,
+        "maxMs": 3.5925999999999476
+      },
+      "cpu": {
+        "medianMs": 0.08609999999998763,
+        "p95Ms": 0.1674000000000433,
+        "minMs": 0.05819999999994252,
+        "maxMs": 0.23159999999984393
+      }
+    },
+    {
+      "batch": 16,
+      "maxError": 1.043081283569336e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 2.1282000000001062,
+        "p95Ms": 14.633499999999913,
+        "minMs": 1.4576999999999316,
+        "maxMs": 27.20560000000023
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.754699999999957,
+        "p95Ms": 5.62059999999974,
+        "minMs": 1.7780000000002474,
+        "maxMs": 61.76059999999984
+      },
+      "cpu": {
+        "medianMs": 0.12469999999984793,
+        "p95Ms": 0.16800000000012005,
+        "minMs": 0.09949999999980719,
+        "maxMs": 0.39019999999982247
+      }
+    },
+    {
+      "batch": 64,
+      "maxError": 1.0803341865539551e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 1.548399999999674,
+        "p95Ms": 2.1001000000001113,
+        "minMs": 1.2518999999997504,
+        "maxMs": 2.2747999999996864
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.1970000000001164,
+        "p95Ms": 3.819999999999709,
+        "minMs": 1.7460000000000946,
+        "maxMs": 7.353799999999865
+      },
+      "cpu": {
+        "medianMs": 0.264299999999821,
+        "p95Ms": 0.30960000000004584,
+        "minMs": 0.2363999999997759,
+        "maxMs": 0.474699999999757
+      }
+    },
+    {
+      "batch": 256,
+      "maxError": 1.4901161193847656e-7,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 1.5365999999999076,
+        "p95Ms": 2.5812000000000808,
+        "minMs": 1.1699000000003252,
+        "maxMs": 3.8275000000003274
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.115400000000136,
+        "p95Ms": 3.4565999999999804,
+        "minMs": 1.831499999999778,
+        "maxMs": 6.708499999999731
+      },
+      "cpu": {
+        "medianMs": 0.8274999999998727,
+        "p95Ms": 0.8894000000000233,
+        "minMs": 0.7888000000002648,
+        "maxMs": 1.437199999999848
+      }
+    }
+  ],
+  "concurrency": {
+    "sessions": 2,
+    "distinctContexts": true,
+    "correctResults": true
+  },
+  "limitations": [
+    "Native Node/Dawn benchmark; browser renderer interleaving not measured.",
+    "Wall-clock latency includes graph runtime and worker transport; not pure GPU shader time."
+  ],
+  "allocationsAfterClose": 0
+}

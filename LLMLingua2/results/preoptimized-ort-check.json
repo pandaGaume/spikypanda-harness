@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "graph_optimization": "ORT_DISABLE_ALL",
+  "threads": 8,
+  "frames": [
+    {
+      "key": "2056ba81302be6383350053c037380ebb49fc03836c5cc157194b9d1e0ce9ecc",
+      "shape": [
+        1,
+        22
+      ],
+      "seconds": 0.049846499983686954,
+      "max_absolute_error": 8.821487426757812e-06,
+      "class_mismatches": 0
+    },
+    {
+      "key": "14a8dd80411ad522d70d49a58ceb4b83fb202a688e074cb182dfa74ef5967e13",
+      "shape": [
+        1,
+        23
+      ],
+      "seconds": 0.03878850000910461,
+      "max_absolute_error": 6.079673767089844e-06,
+      "class_mismatches": 0
+    },
+    {
+      "key": "96aad6ebca301577d1240361f472f81684781951014ab08073dcec5c8c1a614e",
+      "shape": [
+        1,
+        23
+      ],
+      "seconds": 0.038770000042859465,
+      "max_absolute_error": 2.1576881408691406e-05,
+      "class_mismatches": 0
+    },
+    {
+      "key": "62a261f0ba839a5d8fcf2cf144ccd8d65025c081941e524686f898adbeaa511f",
+      "shape": [
+        3,
+        9
+      ],
+      "seconds": 0.041516800003591925,
+      "max_absolute_error": 1.704692840576172e-05,
+      "class_mismatches": 0
+    },
+    {
+      "key": "4d9aaf958a502a87144c3b7d816f5fc25d251c0c33817eb7dffd5383f3cba92a",
+      "shape": [
+        3,
+        15
+      ],
+      "seconds": 0.058472400007303804,
+      "max_absolute_error": 1.9073486328125e-05,
+      "class_mismatches": 0
+    },
+    {
+      "key": "959dc94a672c06a044f27dc90c60a13465db77654db9f5dd148fdc67328e8935",
+      "shape": [
+        2,
+        9
+      ],
+      "seconds": 0.03291780001018196,
+      "max_absolute_error": 3.170967102050781e-05,
+      "class_mismatches": 0
+    },
+    {
+      "key": "02ed7bfef42e264819a2d1b5644cd135589498745b364b7f66ae0b8864721acf",
+      "shape": [
+        1,
+        16
+      ],
+      "seconds": 0.03385040001012385,
+      "max_absolute_error": 5.781650543212891e-06,
+      "class_mismatches": 0
+    },
+    {
+      "key": "e0ab2c1bc4051fb237acd1d78a05510d58552bb9fa41e989f629dcf8adc2e6f3",
+      "shape": [
+        1,
+        16
+      ],
+      "seconds": 0.03429460001643747,
+      "max_absolute_error": 2.181529998779297e-05,
+      "class_mismatches": 0
+    },
+    {
+      "key": "1bb6dadd1081bdc04605b3271d20ba2f0096b166048e34c7d3a5ecf99f73a7ac",
+      "shape": [
+        2,
+        511
+      ],
+      "seconds": 1.1604764999938197,
+      "max_absolute_error": 1.430511474609375e-05,
+      "class_mismatches": 0
+    }
+  ]
+}

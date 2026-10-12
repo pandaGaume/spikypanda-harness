@@ -1,0 +1,311 @@
+{
+  "status": "passed",
+  "transport": "direct-device",
+  "device": {
+    "vendor": "nvidia",
+    "architecture": "lovelace",
+    "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+    "description": "D3D12 driver version 32.0.16.1060",
+    "powerPreference": "high-performance"
+  },
+  "model": "gameplay-mlp-32-32-16-16",
+  "architecture": [
+    32,
+    32,
+    16,
+    16
+  ],
+  "parameters": 1856,
+  "weightBytes": 7424,
+  "output": "16 linear intention scores; fixture weights are not trained",
+  "gemmCases": [
+    {
+      "attrs": {},
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {},
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {},
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": null,
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transB": 1
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": null,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [],
+      "maxError": 1.1175870895385742e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        1,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        1
+      ],
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "attrs": {
+        "transA": 1,
+        "transB": 1,
+        "alpha": 0.75,
+        "beta": -0.25
+      },
+      "bias": [
+        3,
+        19
+      ],
+      "maxError": 1.1920928955078125e-7
+    }
+  ],
+  "batches": [
+    {
+      "batch": 20,
+      "maxError": 8.940696716308594e-8,
+      "warmups": 5,
+      "repetitions": 40,
+      "gpuResident": {
+        "medianMs": 2.0989000000008673,
+        "p95Ms": 3.234599999999773,
+        "minMs": 1.3440999999993437,
+        "maxMs": 60.93010000000049
+      },
+      "gpuCpuRoundTrip": {
+        "medianMs": 2.54529999999977,
+        "p95Ms": 3.085800000000745,
+        "minMs": 1.880299999998897,
+        "maxMs": 3.520599999999831
+      },
+      "cpu": {
+        "medianMs": 0.18999999999959982,
+        "p95Ms": 0.3338000000003376,
+        "minMs": 0.1654000000007727,
+        "maxMs": 0.4877999999998792
+      }
+    }
+  ],
+  "concurrency": {
+    "sessions": 2,
+    "distinctContexts": true,
+    "correctResults": true
+  },
+  "limitations": [
+    "Native Node/Dawn benchmark; browser renderer interleaving not measured.",
+    "Wall-clock latency includes graph runtime and worker transport; not pure GPU shader time."
+  ],
+  "batch20Comparison": {
+    "people": 20,
+    "warmups": 3,
+    "repetitions": 12,
+    "verifiedSameOutputs": true,
+    "uploadedBytes": 2560,
+    "downloadedPayloadBytes": 1280,
+    "parallelSessions": {
+      "medianMs": 32.57940000000053,
+      "p95Ms": 44.93109999999979,
+      "minMs": 26.813900000001013,
+      "maxMs": 44.93109999999979,
+      "transactions": {
+        "uploads": 20,
+        "uploadedBytes": 2560,
+        "downloads": 20,
+        "dispatches": 100
+      }
+    },
+    "singleBatch": {
+      "medianMs": 2.442399999999907,
+      "p95Ms": 3.3765000000003056,
+      "minMs": 1.80409999999938,
+      "maxMs": 3.3765000000003056,
+      "transactions": {
+        "uploads": 1,
+        "uploadedBytes": 2560,
+        "downloads": 1,
+        "dispatches": 5
+      }
+    },
+    "medianSpeedup": 13.339092695709866,
+    "semantics": "Rows are independent characters sharing the same weights; batching does not merge their gameplay contexts."
+  },
+  "allocationsAfterClose": 0
+}

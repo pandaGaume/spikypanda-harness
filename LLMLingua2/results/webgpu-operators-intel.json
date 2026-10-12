@@ -1,0 +1,808 @@
+{
+  "status": "passed",
+  "notes": [
+    "CPU Flatten negative axis normalized in reference descriptor because generic CPU currently does not normalize it"
+  ],
+  "device": {
+    "vendor": "intel",
+    "architecture": "xe-lpg",
+    "device": "intel-r-arc-tm-140t-gpu-32gb-",
+    "description": "D3D12 driver version 32.0.101.8860",
+    "isFallbackAdapter": false,
+    "powerPreference": "low-power",
+    "timestampQuery": false,
+    "maxBufferSize": 268435456,
+    "maxStorageBufferBindingSize": 134217728
+  },
+  "cases": [
+    {
+      "op": "Add",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Add",
+      "shapes": [
+        [],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Add",
+      "shapes": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Sub",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Sub",
+      "shapes": [
+        [],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Sub",
+      "shapes": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Mul",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Mul",
+      "shapes": [
+        [],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Mul",
+      "shapes": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Div",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 5.960464477539063e-8
+    },
+    {
+      "op": "Div",
+      "shapes": [
+        [],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Div",
+      "shapes": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Pow",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          5
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 5.960464477539063e-8
+    },
+    {
+      "op": "Pow",
+      "shapes": [
+        [],
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 5.960464477539063e-8
+    },
+    {
+      "op": "Pow",
+      "shapes": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Relu",
+      "shapes": [
+        [
+          137
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Relu",
+      "shapes": [
+        [
+          0
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Sigmoid",
+      "shapes": [
+        [
+          137
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 5.960464477539063e-8
+    },
+    {
+      "op": "Sigmoid",
+      "shapes": [
+        [
+          0
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Tanh",
+      "shapes": [
+        [
+          137
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "op": "Tanh",
+      "shapes": [
+        [
+          0
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Erf",
+      "shapes": [
+        [
+          137
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 2.682209014892578e-7
+    },
+    {
+      "op": "Erf",
+      "shapes": [
+        [
+          0
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Exp",
+      "shapes": [
+        [
+          137
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0.0000057220458984375
+    },
+    {
+      "op": "Exp",
+      "shapes": [
+        [
+          0
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Sqrt",
+      "shapes": [
+        [
+          137
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "op": "Sqrt",
+      "shapes": [
+        [
+          0
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Softmax",
+      "shapes": [
+        [
+          2,
+          3,
+          17
+        ]
+      ],
+      "attrs": {
+        "axis": -1
+      },
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 1.4901161193847656e-8
+    },
+    {
+      "op": "Softmax",
+      "shapes": [
+        [
+          2,
+          3,
+          17
+        ]
+      ],
+      "attrs": {
+        "axis": 1
+      },
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 5.960464477539063e-8
+    },
+    {
+      "op": "Softmax",
+      "shapes": [
+        [
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Softmax",
+      "shapes": [
+        [
+          2,
+          0
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "LayerNormalization",
+      "shapes": [
+        [
+          2,
+          3,
+          17
+        ],
+        [
+          17
+        ],
+        [
+          17
+        ]
+      ],
+      "attrs": {
+        "axis": -1,
+        "epsilon": 0.00001
+      },
+      "lists": {},
+      "outputCount": 3,
+      "maxError": 2.384185791015625e-7
+    },
+    {
+      "op": "LayerNormalization",
+      "shapes": [
+        [
+          2,
+          3,
+          17
+        ],
+        [
+          3,
+          17
+        ]
+      ],
+      "attrs": {
+        "axis": 1
+      },
+      "lists": {},
+      "outputCount": 3,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "op": "LayerNormalization",
+      "shapes": [
+        [
+          2,
+          1024
+        ],
+        [
+          1024
+        ]
+      ],
+      "attrs": {
+        "axis": -1
+      },
+      "lists": {},
+      "outputCount": 3,
+      "maxError": 1.1920928955078125e-7
+    },
+    {
+      "op": "LayerNormalization",
+      "shapes": [
+        [
+          2,
+          17
+        ],
+        []
+      ],
+      "attrs": {
+        "axis": -1
+      },
+      "lists": {},
+      "outputCount": 3,
+      "maxError": 0.000030517578125
+    },
+    {
+      "op": "Transpose",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "attrs": {},
+      "lists": {
+        "perm": [
+          1,
+          2,
+          0
+        ]
+      },
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Transpose",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Transpose",
+      "shapes": [
+        [
+          0,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Transpose",
+      "shapes": [
+        []
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Gather",
+      "shapes": [
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Gather",
+      "shapes": [
+        [
+          2,
+          4,
+          3
+        ],
+        []
+      ],
+      "attrs": {
+        "axis": 1
+      },
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Gather",
+      "shapes": [
+        [
+          2,
+          4,
+          3
+        ],
+        [
+          0
+        ]
+      ],
+      "attrs": {
+        "axis": -2
+      },
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Pow",
+      "shapes": [
+        [
+          4
+        ],
+        [
+          4
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Reshape",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          2
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Flatten",
+      "shapes": [
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "attrs": {
+        "axis": -1
+      },
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Squeeze",
+      "shapes": [
+        [
+          1,
+          2,
+          1,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Squeeze",
+      "shapes": [
+        [
+          1,
+          2,
+          1,
+          3
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Unsqueeze",
+      "shapes": [
+        [
+          2,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Reshape",
+      "shapes": [
+        [
+          0,
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "attrs": {
+        "allowzero": 1
+      },
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Relu",
+      "shapes": [
+        [
+          4194305
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    },
+    {
+      "op": "Softmax",
+      "shapes": [
+        [
+          65536,
+          1
+        ]
+      ],
+      "attrs": {},
+      "lists": {},
+      "outputCount": 1,
+      "maxError": 0
+    }
+  ],
+  "integration": {
+    "invalidAttributesRejected": true,
+    "onnxGraphUnchanged": true,
+    "intermediateDownloads": 0,
+    "additionalUploads": 0,
+    "allocationsAfterRelease": 0
+  },
+  "sourceSha256": {
+    "validate-operators.mjs": "f54b95df1924485b83077292b7f81947a371c55ed26f2761251eec9fd2734c78",
+    "operator-chain.json": "1e594645ff84bda67dc6f21aa1bf39a7affb06f7ad185aea9964221099dd108a",
+    "worker-backend.mjs": "78c5ffd1454fe9d419859349a147b9934f3177f044c9c2ef46be91adb16f3d74",
+    "webgpu.worker.mjs": "04d4c87ec7748426612018af0ef7799ec6c1fd21ed1017726d3c2ca696be3256",
+    "onnx/device.backend.ts": "5fa6c627ab1ed278ac3ac17a20ff704210af38e2dac93aaf49f939b33c757cd4",
+    "onnx/webgpu/operators.shader.ts": "9615b3a404fb4c61516f6b60f7eb4fa7b3ef646ef93604e259f5c687064364e8",
+    "onnx/webgpu/webgpu.backend.ts": "7aedbf6ea893deffc58f46936be30bcc1bc0715c342bb88d3fcf31c9595214de"
+  }
+}

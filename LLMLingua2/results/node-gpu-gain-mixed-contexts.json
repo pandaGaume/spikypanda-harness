@@ -1,0 +1,1172 @@
+{
+  "status": "passed",
+  "validationDate": "2026-10-11",
+  "node": "v22.20.0",
+  "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+  "workers": 8,
+  "warmups": 3,
+  "repetitions": 7,
+  "inputs": "Deterministic synthetic FP32 arrays; projection dimensions representative of XLM-R large; not checkpoint weights",
+  "residentScope": "Inputs A and weights B resident or prepacked before measurement; fresh output allocation and native graph execution included",
+  "boundaryScope": "Same resident inputs; includes final CPU read for GPU results. CPU result already resides on CPU",
+  "cpuCurrentScope": "Includes B packing, shared copies of A and packed B, output allocation and eight-worker native graph dispatch",
+  "kernelTiming": "CUDA events per call; separate profiled WebGPU passes using timestamp-query, not included in unprofiled timing samples",
+  "sourceSha256": {
+    "native/matmul.cu": "04ffd898d3daad23f5523d686dabb3371555a880a69e309968b22b0888aead06",
+    "backend.mjs": "d540996cc4bcd71da6d70dc8d32d859458b878eafa247b4c0f4dec1154b1217a",
+    "worker.mjs": "664374d146b01a52f81c699145c580aa63157255043dbca643140131479412aa",
+    "worker-backend.mjs": "9e47cc3b8d9e9820f0ccb75b73db90032b12a0b8c73cb762280dc5c1f9ce7b36",
+    "webgpu.backend.mjs": "0a63f504eb063e9bcaeeaf3942329745903d496cc1f12516ace80e5f04b00555",
+    "webgpu.worker.mjs": "351b7c47d5079a14936901d5f3743ab09e1d1d6607c27a1ccb1419fa1037d033",
+    "benchmark-gain.mjs": "74763eff3b0fe52c34b4ada4efa4b67d42f7971a181047afa5de93a081d231ad",
+    "package-lock.json": "80cc5f6c38b8a306f693ed87ce5de40f45c6642a4b41b47b324d946714c558bc",
+    "onnx/ops/matrix.ts": "eae103972182863f756143f3eebda7db6808cdd693774332dd46395a843a323e",
+    "onnx/backends/webgpu/matmul.shader.ts": "3acc95e73110d6582d8f3d1b7f0dc0b4a6f3d307f95f7fe157517eb6c2ecb3ea",
+    "onnx/backends/webgpu/webgpu.backend.ts": "e6cfb3a0ac8997ef18fc2cfdde64e61f9eb6793d749bc62b2201fd6071745fe0",
+    "cpu/plan.mjs": "897dfffd28a8b5e182f9b1125d22723b45561a43f4056122d4ccbf668022fd17",
+    "cpu/kernels.mjs": "0d2f27103eaa1be783fb25e2a798f601ac681b5070b7a3b70ab3b61da3461d00",
+    "cpu/pool.mjs": "c90cc432d3f5dd003e1443c7e961d266d0b1822b057d131068a95fa402060bc9",
+    "cpu/worker.mjs": "b86d46a39725fce002db3b174b6e3304ee96bdcf3239f36f1c5ec5caccc3a658"
+  },
+  "devices": {
+    "node-cuda": {
+      "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "computeMajor": 8,
+      "computeMinor": 9,
+      "driverVersion": 13030,
+      "runtimeVersion": 13030,
+      "liveAllocations": 0,
+      "liveBytes": 0
+    },
+    "webgpu-nvidia": {
+      "vendor": "nvidia",
+      "architecture": "lovelace",
+      "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+      "description": "D3D12 driver version 32.0.16.1060",
+      "isFallbackAdapter": false,
+      "powerPreference": "high-performance",
+      "timestampQuery": false,
+      "maxBufferSize": 268435456,
+      "maxStorageBufferBindingSize": 134217728
+    },
+    "webgpu-intel": {
+      "vendor": "intel",
+      "architecture": "xe-lpg",
+      "device": "intel-r-arc-tm-140t-gpu-32gb-",
+      "description": "D3D12 driver version 32.0.101.8860",
+      "isFallbackAdapter": false,
+      "powerPreference": "low-power",
+      "timestampQuery": false,
+      "maxBufferSize": 268435456,
+      "maxStorageBufferBindingSize": 134217728
+    }
+  },
+  "cases": [
+    {
+      "name": "projection-short",
+      "aShape": [
+        22,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "measurements": {
+        "cpu-workers-current": {
+          "samples": [
+            {
+              "graphMilliseconds": 31.29150000000027,
+              "boundaryMilliseconds": 31.29150000000027,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 25.8766999999998,
+              "boundaryMilliseconds": 25.8766999999998,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 40.070299999999406,
+              "boundaryMilliseconds": 40.070299999999406,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 38.00630000000001,
+              "boundaryMilliseconds": 38.00630000000001,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 25.444800000000214,
+              "boundaryMilliseconds": 25.444800000000214,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 17.910100000000057,
+              "boundaryMilliseconds": 17.910100000000057,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 46.1877999999997,
+              "boundaryMilliseconds": 46.1877999999997,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 31.29150000000027,
+          "medianBoundaryMilliseconds": 31.29150000000027
+        },
+        "cpu-workers-prepared": {
+          "samples": [
+            {
+              "graphMilliseconds": 8.582300000000032,
+              "boundaryMilliseconds": 8.582300000000032,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 7.54319999999916,
+              "boundaryMilliseconds": 7.54319999999916,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 4.199100000000726,
+              "boundaryMilliseconds": 4.199100000000726,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 8.451700000000528,
+              "boundaryMilliseconds": 8.451700000000528,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 8.687000000000808,
+              "boundaryMilliseconds": 8.687000000000808,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 9.52559999999994,
+              "boundaryMilliseconds": 9.52559999999994,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 10.290799999999763,
+              "boundaryMilliseconds": 10.290799999999763,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 8.582300000000032,
+          "medianBoundaryMilliseconds": 8.582300000000032
+        },
+        "node-cuda": {
+          "uploadMilliseconds": 4.796900000000278,
+          "samples": [
+            {
+              "graphMilliseconds": 4.55869999999959,
+              "boundaryMilliseconds": 29.55450000000019,
+              "maxError": 4.917383193969727e-7,
+              "gpuMilliseconds": 0.13209599256515503
+            },
+            {
+              "graphMilliseconds": 11.840900000000147,
+              "boundaryMilliseconds": 15.23410000000058,
+              "maxError": 4.917383193969727e-7,
+              "gpuMilliseconds": 0.13926400244235992
+            },
+            {
+              "graphMilliseconds": 4.186099999999897,
+              "boundaryMilliseconds": 9.313599999999497,
+              "maxError": 4.917383193969727e-7,
+              "gpuMilliseconds": 0.14233599603176117
+            },
+            {
+              "graphMilliseconds": 7.5770000000002256,
+              "boundaryMilliseconds": 15.100400000000263,
+              "maxError": 4.917383193969727e-7,
+              "gpuMilliseconds": 0.14336000382900238
+            },
+            {
+              "graphMilliseconds": 7.743800000000192,
+              "boundaryMilliseconds": 9.024999999999636,
+              "maxError": 4.917383193969727e-7,
+              "gpuMilliseconds": 0.14643199741840363
+            },
+            {
+              "graphMilliseconds": 6.760000000000218,
+              "boundaryMilliseconds": 13.048799999999574,
+              "maxError": 4.917383193969727e-7,
+              "gpuMilliseconds": 0.14028799533843994
+            },
+            {
+              "graphMilliseconds": 3.403400000000147,
+              "boundaryMilliseconds": 8.52310000000034,
+              "maxError": 4.917383193969727e-7,
+              "gpuMilliseconds": 0.1443839967250824
+            }
+          ],
+          "medianGraphMilliseconds": 6.760000000000218,
+          "medianBoundaryMilliseconds": 13.048799999999574,
+          "additionalUploads": 0,
+          "medianKernelMilliseconds": 0.14233599603176117,
+          "speedupVsCpuCurrentBoundary": 2.3980366010668637,
+          "speedupVsCpuPreparedBoundary": 0.6577079884740599,
+          "speedupVsCpuPreparedResident": 1.2695710059171235
+        },
+        "webgpu-nvidia": {
+          "uploadMilliseconds": 31.07629999999972,
+          "samples": [
+            {
+              "graphMilliseconds": 6.637000000000626,
+              "boundaryMilliseconds": 9.328400000000329,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 4.30410000000029,
+              "boundaryMilliseconds": 11.776100000000042,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 3.388500000000022,
+              "boundaryMilliseconds": 9.091099999999642,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 7.661799999999857,
+              "boundaryMilliseconds": 9.804399999999987,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 2.3251000000000204,
+              "boundaryMilliseconds": 9.21810000000005,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 5.64889999999923,
+              "boundaryMilliseconds": 8.410699999999451,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 19.71390000000065,
+              "boundaryMilliseconds": 35.39940000000024,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 5.64889999999923,
+          "medianBoundaryMilliseconds": 9.328400000000329,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            0.131072,
+            0.131072,
+            0.131072,
+            0.131072,
+            0.131072,
+            0.131072,
+            0.131072
+          ],
+          "medianKernelMilliseconds": 0.131072,
+          "speedupVsCpuCurrentBoundary": 3.3544337721366113,
+          "speedupVsCpuPreparedBoundary": 0.9200184383173673,
+          "speedupVsCpuPreparedResident": 1.5192869408205494
+        },
+        "webgpu-intel": {
+          "uploadMilliseconds": 25.5032999999994,
+          "samples": [
+            {
+              "graphMilliseconds": 45.91830000000027,
+              "boundaryMilliseconds": 69.33910000000014,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 36.142800000000534,
+              "boundaryMilliseconds": 85.10950000000048,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 44.96279999999933,
+              "boundaryMilliseconds": 67.91829999999936,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 38.40529999999944,
+              "boundaryMilliseconds": 54.41240000000016,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 20.192000000000007,
+              "boundaryMilliseconds": 37.558899999999994,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 18.95259999999962,
+              "boundaryMilliseconds": 41.180199999999786,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 17.733500000000276,
+              "boundaryMilliseconds": 26.793499999999767,
+              "maxError": 5.662441253662109e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 36.142800000000534,
+          "medianBoundaryMilliseconds": 54.41240000000016,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            0.393216,
+            0.393216,
+            0.393216,
+            0.393216,
+            0.393216,
+            0.393216,
+            0.393216
+          ],
+          "medianKernelMilliseconds": 0.393216,
+          "speedupVsCpuCurrentBoundary": 0.5750803125758132,
+          "speedupVsCpuPreparedBoundary": 0.1577269151884498,
+          "speedupVsCpuPreparedResident": 0.23745531613488455
+        }
+      },
+      "cpuPreparationMilliseconds": 16.360499999999774
+    },
+    {
+      "name": "feedforward-short",
+      "aShape": [
+        22,
+        1024
+      ],
+      "bShape": [
+        1024,
+        4096
+      ],
+      "measurements": {
+        "cpu-workers-current": {
+          "samples": [
+            {
+              "graphMilliseconds": 75.84089999999924,
+              "boundaryMilliseconds": 75.84089999999924,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 71.13769999999931,
+              "boundaryMilliseconds": 71.13769999999931,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 78.26339999999982,
+              "boundaryMilliseconds": 78.26339999999982,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 69.0030999999999,
+              "boundaryMilliseconds": 69.0030999999999,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 85.1224000000002,
+              "boundaryMilliseconds": 85.1224000000002,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 51.540899999999965,
+              "boundaryMilliseconds": 51.540899999999965,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 69.76039999999921,
+              "boundaryMilliseconds": 69.76039999999921,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 71.13769999999931,
+          "medianBoundaryMilliseconds": 71.13769999999931
+        },
+        "cpu-workers-prepared": {
+          "samples": [
+            {
+              "graphMilliseconds": 24.064699999998993,
+              "boundaryMilliseconds": 24.064699999998993,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 16.66270000000077,
+              "boundaryMilliseconds": 16.66270000000077,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 15.000500000000102,
+              "boundaryMilliseconds": 15.000500000000102,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 14.53230000000076,
+              "boundaryMilliseconds": 14.53230000000076,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 21.461699999999837,
+              "boundaryMilliseconds": 21.461699999999837,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 12.701100000000224,
+              "boundaryMilliseconds": 12.701100000000224,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 12.07890000000043,
+              "boundaryMilliseconds": 12.07890000000043,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 15.000500000000102,
+          "medianBoundaryMilliseconds": 15.000500000000102
+        },
+        "node-cuda": {
+          "uploadMilliseconds": 21.80119999999988,
+          "samples": [
+            {
+              "graphMilliseconds": 5.531100000000151,
+              "boundaryMilliseconds": 6.3216999999986,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": 3.191807985305786
+            },
+            {
+              "graphMilliseconds": 9.662900000001173,
+              "boundaryMilliseconds": 10.867700000000696,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": 3.1928319931030273
+            },
+            {
+              "graphMilliseconds": 5.994200000001001,
+              "boundaryMilliseconds": 6.69760000000133,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": 3.1938560009002686
+            },
+            {
+              "graphMilliseconds": 5.113300000000891,
+              "boundaryMilliseconds": 7.5878000000011525,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": 3.1938560009002686
+            },
+            {
+              "graphMilliseconds": 5.037499999998545,
+              "boundaryMilliseconds": 5.697699999998804,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": 3.1928319931030273
+            },
+            {
+              "graphMilliseconds": 4.953199999999924,
+              "boundaryMilliseconds": 7.223599999999351,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": 3.1938560009002686
+            },
+            {
+              "graphMilliseconds": 5.965399999999136,
+              "boundaryMilliseconds": 6.86489999999867,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": 3.1948800086975098
+            }
+          ],
+          "medianGraphMilliseconds": 5.531100000000151,
+          "medianBoundaryMilliseconds": 6.86489999999867,
+          "additionalUploads": 0,
+          "medianKernelMilliseconds": 3.1938560009002686,
+          "speedupVsCpuCurrentBoundary": 10.362525309911739,
+          "speedupVsCpuPreparedBoundary": 2.185101021136944,
+          "speedupVsCpuPreparedResident": 2.712028348791324
+        },
+        "webgpu-nvidia": {
+          "uploadMilliseconds": 18.452499999999418,
+          "samples": [
+            {
+              "graphMilliseconds": 21.722199999998338,
+              "boundaryMilliseconds": 26.779199999999037,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 6.078499999999622,
+              "boundaryMilliseconds": 11.576399999999921,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 21.773000000001048,
+              "boundaryMilliseconds": 31.26890000000094,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 7.149199999999837,
+              "boundaryMilliseconds": 11.684400000000096,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 6.8082999999987805,
+              "boundaryMilliseconds": 8.907499999999345,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 7.897999999999229,
+              "boundaryMilliseconds": 26.647800000000643,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 20.174699999999575,
+              "boundaryMilliseconds": 25.930099999999584,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 7.897999999999229,
+          "medianBoundaryMilliseconds": 25.930099999999584,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            3.538944,
+            3.60448,
+            3.538944,
+            3.538944,
+            3.60448,
+            3.60448,
+            3.538944
+          ],
+          "medianKernelMilliseconds": 3.538944,
+          "speedupVsCpuCurrentBoundary": 2.7434410202814665,
+          "speedupVsCpuPreparedBoundary": 0.5784975761759632,
+          "speedupVsCpuPreparedResident": 1.8992782983035663
+        },
+        "webgpu-intel": {
+          "uploadMilliseconds": 29.754699999999502,
+          "samples": [
+            {
+              "graphMilliseconds": 10.603000000000975,
+              "boundaryMilliseconds": 12.27940000000126,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 4.0020999999997,
+              "boundaryMilliseconds": 6.427400000000489,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 12.425199999999677,
+              "boundaryMilliseconds": 18.457000000000335,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 9.206200000000536,
+              "boundaryMilliseconds": 17.958300000000236,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 8.53269999999975,
+              "boundaryMilliseconds": 10.359700000000885,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 3.508800000001429,
+              "boundaryMilliseconds": 6.341300000000047,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 7.402000000000044,
+              "boundaryMilliseconds": 14.533199999999852,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 8.53269999999975,
+          "medianBoundaryMilliseconds": 12.27940000000126,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            1.507328,
+            1.572864,
+            1.572864,
+            1.507328,
+            1.572864,
+            1.507328,
+            1.572864
+          ],
+          "medianKernelMilliseconds": 1.572864,
+          "speedupVsCpuCurrentBoundary": 5.793255370782938,
+          "speedupVsCpuPreparedBoundary": 1.2215987751843382,
+          "speedupVsCpuPreparedResident": 1.7580015704291188
+        }
+      },
+      "cpuPreparationMilliseconds": 77.24519999999939
+    },
+    {
+      "name": "projection-long",
+      "aShape": [
+        2,
+        511,
+        1024
+      ],
+      "bShape": [
+        1024,
+        1024
+      ],
+      "measurements": {
+        "cpu-workers-current": {
+          "samples": [
+            {
+              "graphMilliseconds": 121.09969999999885,
+              "boundaryMilliseconds": 121.09969999999885,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 133.08669999999984,
+              "boundaryMilliseconds": 133.08669999999984,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 155.21919999999955,
+              "boundaryMilliseconds": 155.21919999999955,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 175.10659999999916,
+              "boundaryMilliseconds": 175.10659999999916,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 157.41200000000026,
+              "boundaryMilliseconds": 157.41200000000026,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 162.8094000000001,
+              "boundaryMilliseconds": 162.8094000000001,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 159.9308000000001,
+              "boundaryMilliseconds": 159.9308000000001,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 157.41200000000026,
+          "medianBoundaryMilliseconds": 157.41200000000026
+        },
+        "cpu-workers-prepared": {
+          "samples": [
+            {
+              "graphMilliseconds": 104.46990000000005,
+              "boundaryMilliseconds": 104.46990000000005,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 116.83259999999973,
+              "boundaryMilliseconds": 116.83259999999973,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 106.22730000000047,
+              "boundaryMilliseconds": 106.22730000000047,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 114.48580000000038,
+              "boundaryMilliseconds": 114.48580000000038,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 113.02490000000034,
+              "boundaryMilliseconds": 113.02490000000034,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 120.96060000000216,
+              "boundaryMilliseconds": 120.96060000000216,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 120.37350000000151,
+              "boundaryMilliseconds": 120.37350000000151,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 114.48580000000038,
+          "medianBoundaryMilliseconds": 114.48580000000038
+        },
+        "node-cuda": {
+          "uploadMilliseconds": 10.356400000000576,
+          "samples": [
+            {
+              "graphMilliseconds": 28.625599999999395,
+              "boundaryMilliseconds": 31.960900000001857,
+              "maxError": 7.152557373046875e-7,
+              "gpuMilliseconds": 24.787967681884766
+            },
+            {
+              "graphMilliseconds": 28.475500000000466,
+              "boundaryMilliseconds": 31.641700000000128,
+              "maxError": 7.152557373046875e-7,
+              "gpuMilliseconds": 24.790016174316406
+            },
+            {
+              "graphMilliseconds": 29.05500000000029,
+              "boundaryMilliseconds": 32.19870000000083,
+              "maxError": 7.152557373046875e-7,
+              "gpuMilliseconds": 24.788991928100586
+            },
+            {
+              "graphMilliseconds": 28.482700000000477,
+              "boundaryMilliseconds": 31.687400000002526,
+              "maxError": 7.152557373046875e-7,
+              "gpuMilliseconds": 24.794111251831055
+            },
+            {
+              "graphMilliseconds": 28.6846000000005,
+              "boundaryMilliseconds": 31.829399999998714,
+              "maxError": 7.152557373046875e-7,
+              "gpuMilliseconds": 24.790016174316406
+            },
+            {
+              "graphMilliseconds": 28.45430000000124,
+              "boundaryMilliseconds": 31.83390000000145,
+              "maxError": 7.152557373046875e-7,
+              "gpuMilliseconds": 24.788991928100586
+            },
+            {
+              "graphMilliseconds": 28.373200000001816,
+              "boundaryMilliseconds": 31.871800000000803,
+              "maxError": 7.152557373046875e-7,
+              "gpuMilliseconds": 24.791040420532227
+            }
+          ],
+          "medianGraphMilliseconds": 28.482700000000477,
+          "medianBoundaryMilliseconds": 31.83390000000145,
+          "additionalUploads": 0,
+          "medianKernelMilliseconds": 24.790016174316406,
+          "speedupVsCpuCurrentBoundary": 4.944791558684079,
+          "speedupVsCpuPreparedBoundary": 3.5963485466749336,
+          "speedupVsCpuPreparedResident": 4.019485512258265
+        },
+        "webgpu-nvidia": {
+          "uploadMilliseconds": 6.986100000001898,
+          "samples": [
+            {
+              "graphMilliseconds": 42.49749999999767,
+              "boundaryMilliseconds": 48.02079999999842,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 39.88920000000144,
+              "boundaryMilliseconds": 44.29750000000058,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 39.47869999999966,
+              "boundaryMilliseconds": 44.43569999999818,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 39.79950000000099,
+              "boundaryMilliseconds": 66.13880000000063,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 39.310600000000704,
+              "boundaryMilliseconds": 43.86739999999918,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 41.4887000000017,
+              "boundaryMilliseconds": 65.59920000000056,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 39.36490000000049,
+              "boundaryMilliseconds": 57.74150000000009,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 39.79950000000099,
+          "medianBoundaryMilliseconds": 48.02079999999842,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            37.02784,
+            21.168128,
+            19.922944,
+            19.98848,
+            19.98848,
+            19.98848,
+            20.250624
+          ],
+          "medianKernelMilliseconds": 19.98848,
+          "speedupVsCpuCurrentBoundary": 3.277996201646067,
+          "speedupVsCpuPreparedBoundary": 2.3840877286510045,
+          "speedupVsCpuPreparedResident": 2.8765637759267713
+        },
+        "webgpu-intel": {
+          "uploadMilliseconds": 5.273699999997916,
+          "samples": [
+            {
+              "graphMilliseconds": 22.392800000001444,
+              "boundaryMilliseconds": 33.48120000000199,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 26.302499999997963,
+              "boundaryMilliseconds": 28.75659999999698,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 30.450600000000122,
+              "boundaryMilliseconds": 32.95140000000174,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 39.5695999999989,
+              "boundaryMilliseconds": 43.18029999999999,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 24.543499999999767,
+              "boundaryMilliseconds": 26.93279999999868,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 24.117299999998068,
+              "boundaryMilliseconds": 26.399199999999837,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 24.301699999999983,
+              "boundaryMilliseconds": 39.011099999999715,
+              "maxError": 6.556510925292969e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 24.543499999999767,
+          "medianBoundaryMilliseconds": 32.95140000000174,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            20.97152,
+            20.709376,
+            20.31616,
+            20.578304,
+            21.233664,
+            21.364736,
+            20.512768
+          ],
+          "medianKernelMilliseconds": 20.709376,
+          "speedupVsCpuCurrentBoundary": 4.777095965573297,
+          "speedupVsCpuPreparedBoundary": 3.474383485982214,
+          "speedupVsCpuPreparedResident": 4.664607737282844
+        }
+      },
+      "cpuPreparationMilliseconds": 11.664099999999962
+    },
+    {
+      "name": "feedforward-long",
+      "aShape": [
+        2,
+        511,
+        1024
+      ],
+      "bShape": [
+        1024,
+        4096
+      ],
+      "measurements": {
+        "cpu-workers-current": {
+          "samples": [
+            {
+              "graphMilliseconds": 295.5359999999964,
+              "boundaryMilliseconds": 295.5359999999964,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 290.8024000000005,
+              "boundaryMilliseconds": 290.8024000000005,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 288.97870000000694,
+              "boundaryMilliseconds": 288.97870000000694,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 313.9919000000009,
+              "boundaryMilliseconds": 313.9919000000009,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 298.8423000000039,
+              "boundaryMilliseconds": 298.8423000000039,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 312.1570999999967,
+              "boundaryMilliseconds": 312.1570999999967,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 364.00939999999537,
+              "boundaryMilliseconds": 364.00939999999537,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 298.8423000000039,
+          "medianBoundaryMilliseconds": 298.8423000000039
+        },
+        "cpu-workers-prepared": {
+          "samples": [
+            {
+              "graphMilliseconds": 274.8433999999979,
+              "boundaryMilliseconds": 274.8433999999979,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 255.72920000000158,
+              "boundaryMilliseconds": 255.72920000000158,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 253.17730000000302,
+              "boundaryMilliseconds": 253.17730000000302,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 297.67520000000513,
+              "boundaryMilliseconds": 297.67520000000513,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 281.850099999996,
+              "boundaryMilliseconds": 281.850099999996,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 291.53220000000147,
+              "boundaryMilliseconds": 291.53220000000147,
+              "maxError": 0
+            },
+            {
+              "graphMilliseconds": 357.11969999999565,
+              "boundaryMilliseconds": 357.11969999999565,
+              "maxError": 0
+            }
+          ],
+          "medianGraphMilliseconds": 281.850099999996,
+          "medianBoundaryMilliseconds": 281.850099999996
+        },
+        "node-cuda": {
+          "uploadMilliseconds": 27.267399999996996,
+          "samples": [
+            {
+              "graphMilliseconds": 96.1252999999997,
+              "boundaryMilliseconds": 107.24549999999726,
+              "maxError": 8.344650268554688e-7,
+              "gpuMilliseconds": 90.16729736328125
+            },
+            {
+              "graphMilliseconds": 91.90389999999752,
+              "boundaryMilliseconds": 102.87159999999858,
+              "maxError": 8.344650268554688e-7,
+              "gpuMilliseconds": 86.52799987792969
+            },
+            {
+              "graphMilliseconds": 92.48289999999542,
+              "boundaryMilliseconds": 103.29209999999875,
+              "maxError": 8.344650268554688e-7,
+              "gpuMilliseconds": 86.5249252319336
+            },
+            {
+              "graphMilliseconds": 87.04989999999816,
+              "boundaryMilliseconds": 98.02309999999852,
+              "maxError": 8.344650268554688e-7,
+              "gpuMilliseconds": 81.43769836425781
+            },
+            {
+              "graphMilliseconds": 71.84799999999814,
+              "boundaryMilliseconds": 82.63160000000062,
+              "maxError": 8.344650268554688e-7,
+              "gpuMilliseconds": 65.9240951538086
+            },
+            {
+              "graphMilliseconds": 72.29609999999957,
+              "boundaryMilliseconds": 83.42659999999887,
+              "maxError": 8.344650268554688e-7,
+              "gpuMilliseconds": 65.92511749267578
+            },
+            {
+              "graphMilliseconds": 93.4380999999994,
+              "boundaryMilliseconds": 104.57420000000275,
+              "maxError": 8.344650268554688e-7,
+              "gpuMilliseconds": 86.52595520019531
+            }
+          ],
+          "medianGraphMilliseconds": 91.90389999999752,
+          "medianBoundaryMilliseconds": 102.87159999999858,
+          "additionalUploads": 0,
+          "medianKernelMilliseconds": 86.5249252319336,
+          "speedupVsCpuCurrentBoundary": 2.9050029356985605,
+          "speedupVsCpuPreparedBoundary": 2.7398242080418687,
+          "speedupVsCpuPreparedResident": 3.066791507215729
+        },
+        "webgpu-nvidia": {
+          "uploadMilliseconds": 14.983400000004622,
+          "samples": [
+            {
+              "graphMilliseconds": 110.36599999999453,
+              "boundaryMilliseconds": 126.92699999999604,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 74.00270000000455,
+              "boundaryMilliseconds": 86.4340000000011,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 74.6984999999986,
+              "boundaryMilliseconds": 85.89519999999902,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 97.4774000000034,
+              "boundaryMilliseconds": 115.01989999999932,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 86.4455999999991,
+              "boundaryMilliseconds": 104.27690000000439,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 86.75,
+              "boundaryMilliseconds": 107.1198000000004,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 72.15439999999944,
+              "boundaryMilliseconds": 83.1981999999989,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 86.4455999999991,
+          "medianBoundaryMilliseconds": 104.27690000000439,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            54.460416,
+            54.525952,
+            25.55904,
+            19.398656,
+            19.398656,
+            19.398656,
+            19.398656
+          ],
+          "medianKernelMilliseconds": 19.398656,
+          "speedupVsCpuCurrentBoundary": 2.8658533193832123,
+          "speedupVsCpuPreparedBoundary": 2.702900642424009,
+          "speedupVsCpuPreparedResident": 3.2604331510221334
+        },
+        "webgpu-intel": {
+          "uploadMilliseconds": 10.762900000001537,
+          "samples": [
+            {
+              "graphMilliseconds": 76.75129999999626,
+              "boundaryMilliseconds": 84.16079999999783,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 64.17340000000695,
+              "boundaryMilliseconds": 71.77930000000197,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 62.53360000000248,
+              "boundaryMilliseconds": 70.6626000000033,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 55.44629999999597,
+              "boundaryMilliseconds": 65.37909999999829,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 64.9311000000016,
+              "boundaryMilliseconds": 71.73429999999644,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 67.43270000000484,
+              "boundaryMilliseconds": 82.11510000000271,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            },
+            {
+              "graphMilliseconds": 53.54460000000108,
+              "boundaryMilliseconds": 62.95040000000154,
+              "maxError": 7.748603820800781e-7,
+              "gpuMilliseconds": null
+            }
+          ],
+          "medianGraphMilliseconds": 64.17340000000695,
+          "medianBoundaryMilliseconds": 71.73429999999644,
+          "additionalUploads": 0,
+          "profileGpuSamplesMilliseconds": [
+            51.314688,
+            52.690944,
+            53.542912,
+            52.363264,
+            52.887552,
+            50.724864,
+            50.003968
+          ],
+          "medianKernelMilliseconds": 52.363264,
+          "speedupVsCpuCurrentBoundary": 4.165961053499076,
+          "speedupVsCpuPreparedBoundary": 3.9290841340894107,
+          "speedupVsCpuPreparedResident": 4.392008215241291
+        }
+      },
+      "cpuPreparationMilliseconds": 30.966599999999744
+    }
+  ]
+}

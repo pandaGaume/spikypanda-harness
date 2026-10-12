@@ -1,0 +1,658 @@
+{
+  "archivedAt": "2026-10-10",
+  "entries": [
+    "benchmarks",
+    "dist",
+    "docs",
+    "examples",
+    "node_modules",
+    "packages",
+    "scripts",
+    "tests",
+    ".npmrc",
+    "IMPLEMENTATION_PLAN.md",
+    "package-lock.json",
+    "package.json",
+    "README.md",
+    "tsconfig.base.json",
+    "tsconfig.json"
+  ],
+  "hashExclusions": [
+    "node_modules",
+    "dist"
+  ],
+  "files": [
+    {
+      "path": "benchmarks/comparators/langgraph/controller.mjs",
+      "sha256": "19120A81B71389351E4507B3B66FF80FE4791E1FE674ACBF238E08537447B138"
+    },
+    {
+      "path": "benchmarks/comparators/langgraph/equivalence.test.mjs",
+      "sha256": "06615EDBE43B2309AB877990EC6F1AC33A1BDBFACF1622E98C79D4F91DD50A93"
+    },
+    {
+      "path": "benchmarks/comparators/langgraph/package-lock.json",
+      "sha256": "8E207C304F6DE7A1F014C31F0C7F924B7B4697759911F156858F96BDBDBCEC19"
+    },
+    {
+      "path": "benchmarks/comparators/langgraph/package.json",
+      "sha256": "114160BB107C8F838279612EA6B461AEDCC836D9230E89CE974B75F9E4C53385"
+    },
+    {
+      "path": "benchmarks/comparators/langgraph/README.md",
+      "sha256": "BF2E50C4F902803EBC1BF72C41CF46EF90F4AD085E20D2ED2EA90999E9D01D41"
+    },
+    {
+      "path": "benchmarks/production-v1/architecture-scorecard.json",
+      "sha256": "C5342F96299E3D04F3E12B429147AE651B1FFE9B24FDBDF7AAEB788DF9EBD426"
+    },
+    {
+      "path": "benchmarks/production-v1/compare.mjs",
+      "sha256": "C30CF6B67D0ECC6371C601C3A2CA9936934EFECEDB59B482282D45999E10989E"
+    },
+    {
+      "path": "benchmarks/production-v1/metrics.mjs",
+      "sha256": "33F99842AB94737A571C6AF93DB0B0E9374FD84981AD012DCBC7E7123F5862BD"
+    },
+    {
+      "path": "benchmarks/production-v1/plant.mjs",
+      "sha256": "88102467F996F45C7943DB39E7A14F58A707599A2C7092D320EEED4054FD1607"
+    },
+    {
+      "path": "benchmarks/production-v1/report-comparison.mjs",
+      "sha256": "FAE75C74F19FAF9F0257808BE086ABB3FC234244F8FEA20BBB1ECFFBA52A8D40"
+    },
+    {
+      "path": "benchmarks/production-v1/run.mjs",
+      "sha256": "704A83EABDB489BDEDA4C6F86832C0ECC795A3C44B4EB571A53C36C346BE7D06"
+    },
+    {
+      "path": "benchmarks/production-v1/runner.mjs",
+      "sha256": "6E48116E3FDAC143C1E2B1F5C09FF091C6D781D9E9E0202A6F0DD70E72BB2492"
+    },
+    {
+      "path": "benchmarks/production-v1/scenario.mjs",
+      "sha256": "0EC5A5D80F6C9AE1FF56BE9CDB5F6D63BDE6AEAAB2B02E756E1E08627A865A58"
+    },
+    {
+      "path": "benchmarks/production-v1/suite.json",
+      "sha256": "076CE10FCABA3586C5C3739998F083479AEA6AD6161236C4B2280289F308F9CD"
+    },
+    {
+      "path": "benchmarks/production-v1/controllers/harness-graph.mjs",
+      "sha256": "E689F71E651C8FC624410826CC585860E9E36C10A92142CE179DB9233C5AF26A"
+    },
+    {
+      "path": "benchmarks/production-v1/controllers/harness.mjs",
+      "sha256": "370137D23691A9A571D5A0121511F11051858CF2A5AB1DF184CFB94E5B326BE7"
+    },
+    {
+      "path": "benchmarks/production-v1/controllers/production-contract.mjs",
+      "sha256": "C9F38DDC5DBBBDA27C363593F2F61E7EC76A4A1DD7CDD4B47B044B4370E23775"
+    },
+    {
+      "path": "benchmarks/production-v1/controllers/reference.mjs",
+      "sha256": "C2CDEF137D28BA1030862ED5A2B46B98377EBAA7609B62B1D3A030B8F62AEA13"
+    },
+    {
+      "path": "benchmarks/temporal-v1/run-signals.mjs",
+      "sha256": "FF7892E2B09652B959D829B701F8237831D0EB363CCD418F3C00310A6B6372C5"
+    },
+    {
+      "path": "benchmarks/temporal-v1/signals.mjs",
+      "sha256": "4B2AA4D915E1A19D0DC50FAEF145CE566093183F25D1756A2422F83014516D2C"
+    },
+    {
+      "path": "benchmarks/topology-t2/cases.mjs",
+      "sha256": "993097ADE7FC79DBA3BBFC9065643170953C9695F686945C8068460512438A6E"
+    },
+    {
+      "path": "benchmarks/topology-t2/measure.mjs",
+      "sha256": "8A460E1830AB23FE7761DB4A7E41F0E0E1D060308598E912D4286EDE622F5757"
+    },
+    {
+      "path": "benchmarks/topology-t2/run.mjs",
+      "sha256": "EF80D21CC802C4CBB12172A80D0C6E318F3D2A8E079D47096E70A6250F7BE82C"
+    },
+    {
+      "path": "docs/ACTIVATION_TOPOLOGIQUE_CONTRAT.md",
+      "sha256": "9566F5B3C3701ED18DF7CCA0C8251559A3DDFB860461EAE7FDB21F32D3A53434"
+    },
+    {
+      "path": "docs/ACTIVATION_TOPOLOGIQUE_T1.md",
+      "sha256": "ED5A9CF6D078ED0676663A3CFFE58CD70247063BB1851F80A7BD023AD411BC45"
+    },
+    {
+      "path": "docs/ACTIVATION_TOPOLOGIQUE_T2.md",
+      "sha256": "87912EF77D59745DE27B6DCBD08BD408DA1C680C32890A3B8988D804972632C8"
+    },
+    {
+      "path": "docs/BENCHMARK_PRODUCTION_V1.md",
+      "sha256": "EE73022AEF964B5D23412E136604CEDABC8C281FC5D80A6BD0F06D273751F297"
+    },
+    {
+      "path": "docs/ETAT_DES_LIEUX_V1.md",
+      "sha256": "64EC108B387E35BAC0198A8453BB838E47381BCEFD18177EB11E2F7DDB63C4F0"
+    },
+    {
+      "path": "docs/EXECUTION.md",
+      "sha256": "867AF598A78E9C1D76C92718537722FF758619A4E015B415F4CDD97F064D5638"
+    },
+    {
+      "path": "docs/GENERALISATION_ET_BANCS.md",
+      "sha256": "4E14A8F1D82488670163F34086A77C04C28D673ED9B0B7013194D2CF2D66E9CC"
+    },
+    {
+      "path": "docs/NOTE_PLASTICITE_ET_CONTEXTE.md",
+      "sha256": "C4205053546E76498F50D32519FE636F7F8A7F31275E1D7FEC6688FCE4F18195"
+    },
+    {
+      "path": "docs/OBSERVATEUR_V0_1.md",
+      "sha256": "66F613ABA8A36116663CC21EC6642368E9148CD893F38A932CCDA60BC896119A"
+    },
+    {
+      "path": "docs/RACCORDEMENT_GRAPHES_PRODUCTION.md",
+      "sha256": "DB59FE7D1C0D926D35257BE8D3E78EAC69E74936CE10D588DD3489F54019C380"
+    },
+    {
+      "path": "docs/REFACTORISATION_NOEUDS.md",
+      "sha256": "7E1E9CF5CED3CF224DA467C2A08DA63E557B56F55AA6BA6D843D5EEF01EF5423"
+    },
+    {
+      "path": "docs/RESULTATS_BANC_INITIAL.md",
+      "sha256": "4E2ACF83B6452323C33A5458A13C8EE2D4B1A66D311777BCF5822BCCBB418B82"
+    },
+    {
+      "path": "docs/RESULTATS_CONSOLIDATION_V3.md",
+      "sha256": "02BA1675296AAA073AD0BE53DE242C3DAE4B83E7E58ACE4A49F0B301F21932AF"
+    },
+    {
+      "path": "docs/RESULTATS_GRAPHES_PRODUCTION.md",
+      "sha256": "D72748FD859C8EC22C63D230C2F07C188EAEBF8AD5F84723FD17819E541D4B2C"
+    },
+    {
+      "path": "docs/RESULTATS_PROPAGATION_V3.md",
+      "sha256": "1D95260D2EFFD969959C7F96F614DAFCECDEFB37658F26BE2E7397AA04142904"
+    },
+    {
+      "path": "docs/RESULTATS_TOPOLOGIE_T2.md",
+      "sha256": "F43DA60368B1848D052C43744030BF94458F4FF8B9C944F7611EACBC315C0EF9"
+    },
+    {
+      "path": "docs/TRAJECTOIRE_V1_V2_V3.md",
+      "sha256": "F72DCA84FAB80F2C54B7A92FC9868252E939577D5A6E31A01A5E1F007907F59F"
+    },
+    {
+      "path": "docs/V2_MEMOIRE_CONTEXTUELLE.md",
+      "sha256": "FF24E15C73E12202690E2E8D556946D578279601A0C03B699D641529FCFF099B"
+    },
+    {
+      "path": "docs/V3_CONSOLIDATION_TEMPORELLE.md",
+      "sha256": "AC4B416811C4B04866163281D69A8BA1C511D327304DE2D9CD0CB5362072D1CE"
+    },
+    {
+      "path": "docs/V3_PROPAGATION_TEMPORELLE.md",
+      "sha256": "064DD47909834699886A14E74EFECDE31CD1235AF3DE3A6878E0CAAAFE09C161"
+    },
+    {
+      "path": "docs/V3_RESET_MODULE.md",
+      "sha256": "9DFD766F769EF6CD444ABF9E14CFC54B5BC1E5989D54B02D5C966770BB788A20"
+    },
+    {
+      "path": "docs/VALIDATION.md",
+      "sha256": "264B12AAD2EA5C46B0DEACAC3496203B4470B186C94E2D9D9209BF3E65D05E93"
+    },
+    {
+      "path": "examples/counter/contextual.mjs",
+      "sha256": "6CA2EFCB9BFE7675734B7030F7A81AAEC0CB40FEAD5F2E4CC2661B29A2503F2B"
+    },
+    {
+      "path": "examples/counter/harness.mjs",
+      "sha256": "A2168E2DB775220E2AE57503F4A6415034FAE1B68869C6201CAD2CF195CA9629"
+    },
+    {
+      "path": "examples/counter/perceptive.mjs",
+      "sha256": "15D2ECCE2FA74E7F6473704AE05DF22026FE3EF9F43E7818ACA0EDE637A8DCFD"
+    },
+    {
+      "path": "examples/counter/run-v3.mjs",
+      "sha256": "CD2397FA3667A9C1FAC68D9AD3FC37A365BCA659A48044C1C253C1B5184517F4"
+    },
+    {
+      "path": "examples/counter/run.mjs",
+      "sha256": "4669748C9A3482DF571083EA5DE564626C44BE637B9853FF1EFA60A2EC43C470"
+    },
+    {
+      "path": "examples/counter/world.mjs",
+      "sha256": "41757571DA8649E3C2A97AF080868A6926768CCC53026BF82124C2F2521E8FFD"
+    },
+    {
+      "path": "examples/editor/app.mjs",
+      "sha256": "60E4B9C212DE7F70BBBC69129003C6230E99997331CDEA46006337881E3AE861"
+    },
+    {
+      "path": "examples/editor/cue-model.mjs",
+      "sha256": "D5D848596748C5E470B24458C182EA10CD132A0D1C954A7F7E22E08FE09536C5"
+    },
+    {
+      "path": "examples/editor/cue-view.mjs",
+      "sha256": "DACCFA7381CA3B9EB1F19672A02B892D99432D316C7BDCEC48C96A0144CFF0EE"
+    },
+    {
+      "path": "examples/editor/index.html",
+      "sha256": "0321AFA622A5E50BE58BE919A6D165339E37FE654588940409E42B21F46317BD"
+    },
+    {
+      "path": "examples/editor/memory-model.mjs",
+      "sha256": "7818542BCFEAC12411697A4B56084DDD271EA649E35761E93BEF9283528A38F4"
+    },
+    {
+      "path": "examples/editor/memory-view.mjs",
+      "sha256": "0F26AAB94A58511DCA56A74C0FC0CED08F6FF9FA93851A556A21CF7039AF1DF1"
+    },
+    {
+      "path": "examples/editor/style.css",
+      "sha256": "4497B2DD0A85B9DCDE40AB50A3F432F8E51AC63E02BD3DCD7CC53D4F4D79A995"
+    },
+    {
+      "path": "examples/helios/run.mjs",
+      "sha256": "7BE8FACEE8ED7F9D7AF789C1A1F01F26D59F193ECC9993CC342C11152CAC4EA8"
+    },
+    {
+      "path": "examples/shared/policy-flow.mjs",
+      "sha256": "F0C7E27FC9D5B6F4F98CEA14E4FDBA8682D7266CF148BF38075EE7F9C4E79C31"
+    },
+    {
+      "path": "examples/topology/fixture.mjs",
+      "sha256": "E89D6132D750D5649FC9C92E22F8D02E6AB75D819762FCD7464F91435BB875CE"
+    },
+    {
+      "path": "examples/topology/flow.mjs",
+      "sha256": "AC57060B8A50DFED55F46461BEF35FC00AB9857DAF981BD2693CEA6EB72DA551"
+    },
+    {
+      "path": "examples/topology/run.mjs",
+      "sha256": "5F1BE6835802E3DD8CB25AC85246136F323E3D0BBC147A820820772568654E50"
+    },
+    {
+      "path": "examples/topology/world.mjs",
+      "sha256": "5EC7ABF3D92215D05E82C27FDB04262A0D7D05FFDF556964FC9B7F59211A0ADF"
+    },
+    {
+      "path": "packages/harness/package.json",
+      "sha256": "68079A53A96F3D2D0B21C1172550D6D2417CEE7C70FC9A4C285FBECDB13BEDEF"
+    },
+    {
+      "path": "packages/harness/tsconfig.json",
+      "sha256": "D7147974E7B3627301406886462533C4B5F360249111FD5951B704DF8F59423C"
+    },
+    {
+      "path": "packages/harness/src/authorization.ts",
+      "sha256": "4D8ABD9639463BF2B0778908138919E442A23CB656EF0C6206BD93A39C88BD8A"
+    },
+    {
+      "path": "packages/harness/src/canonical.ts",
+      "sha256": "89E5F7A4C13B0E3F04337C2D4BB898A21356565F273BD22D985DA3ADC9018B9C"
+    },
+    {
+      "path": "packages/harness/src/capability.ts",
+      "sha256": "CD255DA525A3EE4AE3A83F6248009CB033EC40EB954590A65592E44313432449"
+    },
+    {
+      "path": "packages/harness/src/catalog.ts",
+      "sha256": "86E0AB8B7A6C07E6A45E8277577D83C62215B61D40B697AEEC1B216CF3363112"
+    },
+    {
+      "path": "packages/harness/src/consolidation.ts",
+      "sha256": "DF43E3F8E0D08DFE0169360543273E449D10A31AC1CBAEEDB8AB6FB3D2D89A71"
+    },
+    {
+      "path": "packages/harness/src/contextual-nodes.ts",
+      "sha256": "405B6A744B7743F89F60A224B6F280F3963EA31CBD5137E7B71DA031C00C077E"
+    },
+    {
+      "path": "packages/harness/src/contextual-policy.ts",
+      "sha256": "CE12634821EB83889DC2D2B3A2C8506A5DA64CD079660397446C456D7D5B33DF"
+    },
+    {
+      "path": "packages/harness/src/contracts.ts",
+      "sha256": "74ADE16F97B09D6FEBB8393AEDE5F86D6278C2AA812D7628733520FD0C2E4BA7"
+    },
+    {
+      "path": "packages/harness/src/cue-nodes.ts",
+      "sha256": "816A19F9DAACDCEB2E97355E460FE1F9969E66EE538CBAC88DCB20D6D4688774"
+    },
+    {
+      "path": "packages/harness/src/cue-observer.ts",
+      "sha256": "30DB9D7470883326BC46271573DBA64AE49B5034195D5174AF683F69389A832E"
+    },
+    {
+      "path": "packages/harness/src/cue-types.ts",
+      "sha256": "A5D4DF18E8BC7E1480AD996054D38A0E4D6F02B6F3B1EE81873DE56EE60E983E"
+    },
+    {
+      "path": "packages/harness/src/graph.ts",
+      "sha256": "52E18F77CD70EC864C63EDDD7D8CC95D3A88927835DF3560CEF528929E665488"
+    },
+    {
+      "path": "packages/harness/src/index.ts",
+      "sha256": "8600C8605C289F3B7D899F51A170E98F7AD337282F7A6AF2A910193E749CE616"
+    },
+    {
+      "path": "packages/harness/src/matching.ts",
+      "sha256": "3B55E9B70771BF9994633E8EE51C6AA91036C956A35F6FF44077D8458467E7F3"
+    },
+    {
+      "path": "packages/harness/src/metrics.ts",
+      "sha256": "D2222E9E08FD28F53D9880AD8DE3F133232E47ED88D45DCD72D8F824C12338AC"
+    },
+    {
+      "path": "packages/harness/src/model.ts",
+      "sha256": "C4F6549DD9E9619BFBA517615F033EB17B49C9F68E79DBAC424EE30408C9FC9C"
+    },
+    {
+      "path": "packages/harness/src/nodes.ts",
+      "sha256": "442E65ED569DA4E0928E6E0462BD0FCAEB1881AB690E7E1BEEFC4995ABEBD916"
+    },
+    {
+      "path": "packages/harness/src/operating-context.ts",
+      "sha256": "674D5A3F47A5B905FFDC2A969974A5160E204D3F640015A80B8C7CB765B6AD83"
+    },
+    {
+      "path": "packages/harness/src/operating-types.ts",
+      "sha256": "F56379EB5D97582799C1A38AB7C3BBEB6A4E881C7E873D70E67F3BBB3CB96E2E"
+    },
+    {
+      "path": "packages/harness/src/plasticity.ts",
+      "sha256": "4F58D3D333D2A0C98186A8B0E7DCB179947AD82C081BCCE1DEAE6D0E4734DD4B"
+    },
+    {
+      "path": "packages/harness/src/policy-graph.ts",
+      "sha256": "EC0255CCA54E350F8303223395C1CFCBB5225ED8B8BA278B49FF9500200C4FAC"
+    },
+    {
+      "path": "packages/harness/src/runtime.ts",
+      "sha256": "C73F6D857B59912D318F21475EDC5711D85C18136AA5DFB8F29DA2E3E1970FB0"
+    },
+    {
+      "path": "packages/harness/src/session.ts",
+      "sha256": "A33F4537865C0A11034071D844FD14DA6203EA9254322F973E92790AC90421DE"
+    },
+    {
+      "path": "packages/harness/src/temporal-cue-observer.ts",
+      "sha256": "9DA2E7339CCD6A378AEE35EE429D3224B639D6984C027DB92615FD1CC1009613"
+    },
+    {
+      "path": "packages/harness/src/temporal-evidence.ts",
+      "sha256": "849A4998F00359875D7A9699E68EF4402C1E7136D0F8499B3DA71C2F98020F4E"
+    },
+    {
+      "path": "packages/harness/src/topology-execution.ts",
+      "sha256": "F4084BF5EB745839E39B02828EA9E395D14CDB46E932AF9B425C6C0DED8F67E3"
+    },
+    {
+      "path": "packages/harness/src/topology-memory.ts",
+      "sha256": "9CB62004CD9CC6B47D0031D17AB9CD935A319D92546E586F39FFEBBFA1D79862"
+    },
+    {
+      "path": "packages/harness/src/topology-nodes.ts",
+      "sha256": "83D24BE054B6147822D14388798648769BAC5ED4386FF8496BA408ED6C7047E9"
+    },
+    {
+      "path": "packages/harness/src/topology-session.ts",
+      "sha256": "5FF861C7A42C3B2070C7D0D9F0404C47A34618DF68CEE4F175C687198DE9DA50"
+    },
+    {
+      "path": "packages/harness/src/topology-temporal-cells.ts",
+      "sha256": "869A8103A7E38AF257CCDD69A5D4EC36ECCFC22F145EC39B2E60BA5B87B38F95"
+    },
+    {
+      "path": "packages/harness/src/topology-temporal-types.ts",
+      "sha256": "76E7826164AD40D9BDCA6378F2E2ECB4BC17205FAD17BFBE1C8308247B2C0C4D"
+    },
+    {
+      "path": "packages/harness/src/topology-temporal.ts",
+      "sha256": "10DE3893CB9233295F59085E8F5E5D26B6826FE1FEAE981B406552173ED1D7FE"
+    },
+    {
+      "path": "packages/harness/src/topology-types.ts",
+      "sha256": "E52B84E1F6D12DA631C054947981089FE92AF316F457E01A28161ECB46102597"
+    },
+    {
+      "path": "packages/harness/src/validation.ts",
+      "sha256": "AC5D03B279F452E73118033CBE72EC19D927D0F519C360A81C5EF846C6C63434"
+    },
+    {
+      "path": "packages/plugin-harness/manifest.json",
+      "sha256": "4FAD13FC94EF57E62169D8D4443F903F81AE008DBEA08F54063F37C54F3C89D2"
+    },
+    {
+      "path": "packages/plugin-harness/package.json",
+      "sha256": "0C32EADF0D682E56F712435AF3536C85246D6399DB9E116D9B3493BF78F4DA6C"
+    },
+    {
+      "path": "packages/plugin-harness/tsconfig.json",
+      "sha256": "7109A37E57E932688C84B23289A94CD6CB4E30C4A908CECBE7974336CF40ADBF"
+    },
+    {
+      "path": "packages/plugin-harness/bundle/SpkPluginHarness.js",
+      "sha256": "C0C5B7FD5F2AC490209C17CE7BB66C10624146F8EF9D97D5BEF14BDB6E9A1F80"
+    },
+    {
+      "path": "packages/plugin-harness/bundle/SpkPluginHarness.js.map",
+      "sha256": "B20444A81BB128B0D190C7631C5FD89969335C540773724D7BC90802BE6C29CA"
+    },
+    {
+      "path": "packages/plugin-harness/bundle/SpkPluginHarness.studio.js",
+      "sha256": "D2EB770E8AEF951AD8F4B22A88AED85186BCB180624DFD808356441323B6848C"
+    },
+    {
+      "path": "packages/plugin-harness/bundle/SpkPluginHarness.studio.js.map",
+      "sha256": "AB55A0B20DF71283A29405CF08201F691B791274572BB12D4740F8ED4364D56B"
+    },
+    {
+      "path": "packages/plugin-harness/src/graph.ts",
+      "sha256": "6772450B7ED4149D16CCBF48A9687F070E4CDC7D073E5304F0701BF764FE5756"
+    },
+    {
+      "path": "packages/plugin-harness/src/index.ts",
+      "sha256": "95EEA6D7F8CC43F3FB227B83C061E531AA88AEF18C15B74A1E8B41A955CC8A5A"
+    },
+    {
+      "path": "packages/plugin-harness/src/monitor.ts",
+      "sha256": "93F1EF415A06F586997452BB3315AE6E45FAC597A31C7E11DCF1CAF401CCDCBB"
+    },
+    {
+      "path": "packages/plugin-harness/src/nodes.ts",
+      "sha256": "52AC47B58B411564D3A391BAEA19BD32D083836193EC60D5C993FE646AC23875"
+    },
+    {
+      "path": "packages/plugin-harness/src/plugin-types.ts",
+      "sha256": "49950A6DE08D396CFD585B0C35171BFDD4CE2CB974509F87A7B82D1EA027847F"
+    },
+    {
+      "path": "packages/provider-mock/package.json",
+      "sha256": "9FDDB976010D3E78D879234D3960C82C2DBD28B56DF5FDAFE9C926A182A5C672"
+    },
+    {
+      "path": "packages/provider-mock/tsconfig.json",
+      "sha256": "7109A37E57E932688C84B23289A94CD6CB4E30C4A908CECBE7974336CF40ADBF"
+    },
+    {
+      "path": "packages/provider-mock/src/index.ts",
+      "sha256": "2B84C9D13605312554786E8C61076D400946F7DC8EAC5AF16EA430B3336841F6"
+    },
+    {
+      "path": "scripts/build-browser.mjs",
+      "sha256": "BBB42D308A0B2D602ABA85BD692BD1B4C89D5B632ECFFB625C3DEB51A50A0110"
+    },
+    {
+      "path": "scripts/build-studio-plugin.mjs",
+      "sha256": "1C9B047BDC9DD172FDA088A08561B666430FA1968D5A98A6625A02EC2986B39E"
+    },
+    {
+      "path": "scripts/demo-server.mjs",
+      "sha256": "28731972FC1B2A282C4946026C12148B010723BBD66A8E0C421A4B06D648ED3C"
+    },
+    {
+      "path": "scripts/link-spikypanda.mjs",
+      "sha256": "39C1A652EDCF6D2DB7D1263184D9AF760472B09D31BB2A8B96390E38484BC05F"
+    },
+    {
+      "path": "scripts/register-spikypanda-loader.mjs",
+      "sha256": "5A97F766C8363204FE3FDC0969A52D30F351AFA4FB51EB22B09E07A21435911F"
+    },
+    {
+      "path": "scripts/serve-demo.mjs",
+      "sha256": "86C0BB6C886155C5606E0AC53D39237B1E51C3BD16B28252898B1090EE385C37"
+    },
+    {
+      "path": "scripts/spikypanda-esm-loader.mjs",
+      "sha256": "A0C16C8F5DF10A1332A645F2EAC021F5F7F76B6C7AAD7F5FAD9075265138FBAD"
+    },
+    {
+      "path": "tests/bundle.smoke.mjs",
+      "sha256": "3DA0E2B40CE29C2AF50D21BC1D74DC7DDE53CD3956CFA70A3A0EF9271BC20CE4"
+    },
+    {
+      "path": "tests/consolidation.test.mjs",
+      "sha256": "6BF4E483E398D201F87E436476038621A0D8165BF02EC4D8B96E78B1864052E9"
+    },
+    {
+      "path": "tests/contextual-memory-view.test.mjs",
+      "sha256": "67FA91F56B232C6AFFC27296589E01651F17663582DC357920F64F9C81C52D50"
+    },
+    {
+      "path": "tests/contextual-policy.test.mjs",
+      "sha256": "5B3721CAA144BD35571E16EA786E84D814E11589D8BBBDA979E9C4337A36161C"
+    },
+    {
+      "path": "tests/cue-observer.test.mjs",
+      "sha256": "33E296EC1B6D58BD5F94EBB0324ED0DF43489276F608827F3F40ED1CAFDC8F8B"
+    },
+    {
+      "path": "tests/cue-runtime.test.mjs",
+      "sha256": "21A42E8BE240B4DC2C6CE9860EC3B01F64057A653E9FFC21B6C8FF2C1E29C3D2"
+    },
+    {
+      "path": "tests/cue-view.test.mjs",
+      "sha256": "680E3D126E26299405F24A71E36633698138D6ECA8C922E38218C2ECDDC551C0"
+    },
+    {
+      "path": "tests/demo-server.test.mjs",
+      "sha256": "29FB76B352611E7E9AE957FA88DF0078A68D10D46F61DD50288CF2D8C4AD928D"
+    },
+    {
+      "path": "tests/harness.test.mjs",
+      "sha256": "1960F2018306B124E4E112C8A8EBF8248B3DA4DB6899FCA3E3579A962C3312BC"
+    },
+    {
+      "path": "tests/memory-view.test.mjs",
+      "sha256": "8609A0AA0B862D12EC9EC6047C39B8A56D6FE80DE4AA394CE49CE0630EBEC93A"
+    },
+    {
+      "path": "tests/modulated-reset.test.mjs",
+      "sha256": "80CC8EF900A03A713F2A26CFC0851F882545BFCFEA26486F36F58EF83073DB64"
+    },
+    {
+      "path": "tests/node-execution.test.mjs",
+      "sha256": "860D439EA739079B66CF8D94AFF08E78637E61E1067C943D61E141B965F52A69"
+    },
+    {
+      "path": "tests/plugin.test.mjs",
+      "sha256": "578720441B53E4918A84A5C30F58352B8088812BDC3678A5AF90E0A3144A4A76"
+    },
+    {
+      "path": "tests/policy.test.mjs",
+      "sha256": "8AA853285DC2C85C4792646C4191CA5CEA4BAE7492DF775F00C53A6C62CD43C7"
+    },
+    {
+      "path": "tests/production-benchmark.test.mjs",
+      "sha256": "83FD1396F6FFA20CC7BCF84CFECBE9EB7C63C6B20CA25D114F9B19EA7E5DD7E0"
+    },
+    {
+      "path": "tests/production-harness.test.mjs",
+      "sha256": "D9F1D78029344A433D8415E3F97B66B6BD9594E166916B4A282D46699E4C8E86"
+    },
+    {
+      "path": "tests/runtime.test.mjs",
+      "sha256": "ABD2E9676C5785D049813F9E1B00ED17B36A6F108EB9187AD58079D803091A52"
+    },
+    {
+      "path": "tests/temporal-evidence.test.mjs",
+      "sha256": "F746D05790A21249D64C38C70A77C722624C38B5F37A4C35491EB3A40DE446D2"
+    },
+    {
+      "path": "tests/temporal-runtime.test.mjs",
+      "sha256": "2D589B5B22B0D1A1FAFEE5534B0CB6A038E6D89D73383E2DB116E13D780144B0"
+    },
+    {
+      "path": "tests/temporal-signals.test.mjs",
+      "sha256": "B648E43A74ECE65D62DBB2AB872BE985640F0FA2869FA577344FC37CA191D4D3"
+    },
+    {
+      "path": "tests/topology-activation.test.mjs",
+      "sha256": "F46F9A618B5014BE2B8402AF9D587BB57F8AC5B571DE2E23B42A2724FEC31E93"
+    },
+    {
+      "path": "tests/topology-runtime.test.mjs",
+      "sha256": "D2E9EFA5A029F11F77ED99C45157B34FC54A0CF2EF778607FE19747717C95FD6"
+    },
+    {
+      "path": "tests/topology-temporal-benchmark.test.mjs",
+      "sha256": "0541679CFCF8B6393EB1422D6B90CF1ED0B8BCF25F962F758D8805C987D96420"
+    },
+    {
+      "path": "tests/topology-temporal-runtime.test.mjs",
+      "sha256": "10B32909915AFE4D252F73A5C16A8C3AF1149F506BD4ED796FC17977801FCA3F"
+    },
+    {
+      "path": "tests/topology-temporal.test.mjs",
+      "sha256": "3DE89970DF7E0F03AAEDBA3C8BFB2C26D0102DDD8900AD1A5FDE61A486A2E170"
+    },
+    {
+      "path": "tests/fixtures/temporal-signals-baseline.json",
+      "sha256": "038E13B69E84C9836D084E5FA0315D384E99944EC22EA2451EA90EAD5BAF9B8B"
+    },
+    {
+      "path": "tests/fixtures/topology-t1-baseline.json",
+      "sha256": "B68CBFEE955FFB3BB9F03A49A21F3F31B624BA626BE203D60EE79C2E48742B40"
+    },
+    {
+      "path": "tests/fixtures/topology-t2-baseline.json",
+      "sha256": "54BBFD9FB00365B8F1F4CA8A6C10855B34DD045EDBD3B08A8545A7868952BA8E"
+    },
+    {
+      "path": "tests/fixtures/v1-counter-trace.json",
+      "sha256": "9B3256937CFD228203B4AE3EBE9C6CB640161A469735FD090245260BC64735F3"
+    },
+    {
+      "path": ".npmrc",
+      "sha256": "E5D64F70DDF644B3B69058EA89B9587498E6EFD0DF26F3697675D5F17E7334EB"
+    },
+    {
+      "path": "IMPLEMENTATION_PLAN.md",
+      "sha256": "988316EB011DDA3775EBEC5D848344C506B4D7D7D4185F29567F6D2715621A01"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "5F7C922C658725D251CB4BAD26238F7E4EF689F5F8F3E47A8447D17F66E21595"
+    },
+    {
+      "path": "package.json",
+      "sha256": "BDCBE8D00535363C7B83BF14734FD1941779FC9DFCA51F306173999D7637C703"
+    },
+    {
+      "path": "README.md",
+      "sha256": "06B4845DF16A16D91D0385A2FA79601CCF12FDD2D4459B9F3E65CAE0B0353E71"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "sha256": "FE5A40C0687FA0BEF3350641980512A9FF9DD7EF14041C3848CFDC27473C30CE"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "F77FFC68666699248EB9C476EF10B1614BAD92D0AF60C7A6C7971934B07E1C5E"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+ M README.md
+ M package.json
+ M packages/harness/package.json
+ M packages/plugin-harness/manifest.json
+ M packages/plugin-harness/package.json
+ M packages/plugin-harness/src/index.ts
+?? doc/
+?? packages/plugin-harness/src/monitor.ts
+?? scripts/build-studio-plugin.mjs

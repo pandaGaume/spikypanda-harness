@@ -1,0 +1,275 @@
+{
+  "status": "passed",
+  "device": {
+    "vendor": "intel",
+    "architecture": "xe-lpg",
+    "device": "intel-r-arc-tm-140t-gpu-32gb-",
+    "description": "D3D12 driver version 32.0.101.8860",
+    "isFallbackAdapter": false,
+    "powerPreference": "low-power",
+    "timestampQuery": false,
+    "maxBufferSize": 1073741824,
+    "maxStorageBufferBindingSize": 1073741824
+  },
+  "backend": "Native ONNX graph with WebGPU operator kernels; CPU control and shape kernels",
+  "modelSha256": "34360e77b6c501d083baa05126534612363f1c0f88dc338515da1ed0855e7b52",
+  "operators": 2366,
+  "gpuNodes": 824,
+  "warmups": 1,
+  "repetitions": 3,
+  "frames": {
+    "2056ba81302be6383350053c037380ebb49fc03836c5cc157194b9d1e0ce9ecc": {
+      "shape": [
+        1,
+        22
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.5502515999999996,
+          "seconds": 0.5504939000000013,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5708236999999972,
+          "seconds": 0.5712536999999975,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6261676000000007,
+          "seconds": 0.6264997000000003,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.5712536999999975
+    },
+    "14a8dd80411ad522d70d49a58ceb4b83fb202a688e074cb182dfa74ef5967e13": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.7151461999999992,
+          "seconds": 0.7154773999999997,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6762829999999994,
+          "seconds": 0.6767243999999991,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6815056000000004,
+          "seconds": 0.6818526999999994,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.6818526999999994
+    },
+    "96aad6ebca301577d1240361f472f81684781951014ab08073dcec5c8c1a614e": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.689794600000001,
+          "seconds": 0.6901761000000006,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6878597000000009,
+          "seconds": 0.6881978000000017,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6621467999999986,
+          "seconds": 0.6625011999999988,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.6881978000000017
+    },
+    "62a261f0ba839a5d8fcf2cf144ccd8d65025c081941e524686f898adbeaa511f": {
+      "shape": [
+        3,
+        9
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.8179034000000028,
+          "seconds": 0.8182494000000006,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.8133137999999999,
+          "seconds": 0.8136424000000007,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.7734959999999992,
+          "seconds": 0.7737956999999988,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.8136424000000007
+    },
+    "4d9aaf958a502a87144c3b7d816f5fc25d251c0c33817eb7dffd5383f3cba92a": {
+      "shape": [
+        3,
+        15
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.9133849000000009,
+          "seconds": 0.9138629,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.8395891000000011,
+          "seconds": 0.8401127000000015,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.8219318999999996,
+          "seconds": 0.8222623000000021,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.8401127000000015
+    },
+    "959dc94a672c06a044f27dc90c60a13465db77654db9f5dd148fdc67328e8935": {
+      "shape": [
+        2,
+        9
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.7068866999999954,
+          "seconds": 0.7071494999999995,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6825037999999986,
+          "seconds": 0.6828243000000003,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6873395999999994,
+          "seconds": 0.6876738000000041,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.6876738000000041
+    },
+    "02ed7bfef42e264819a2d1b5644cd135589498745b364b7f66ae0b8864721acf": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.6736653999999981,
+          "seconds": 0.6740370000000039,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5790059000000037,
+          "seconds": 0.579318600000006,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6256889999999985,
+          "seconds": 0.6259527999999991,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.6259527999999991
+    },
+    "e0ab2c1bc4051fb237acd1d78a05510d58552bb9fa41e989f629dcf8adc2e6f3": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.6650336000000024,
+          "seconds": 0.6653712000000014,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6430683999999964,
+          "seconds": 0.6434280999999974,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5731361000000034,
+          "seconds": 0.5734551000000065,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.6434280999999974
+    },
+    "1bb6dadd1081bdc04605b3271d20ba2f0096b166048e34c7d3a5ecf99f73a7ac": {
+      "shape": [
+        2,
+        511
+      ],
+      "samples": [
+        {
+          "residentSeconds": 4.974476000000003,
+          "seconds": 4.974845200000003,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 5.4849162,
+          "seconds": 5.485813600000001,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 5.036468499999995,
+          "seconds": 5.036843399999998,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 5.036843399999998
+    }
+  },
+  "sourceSha256": {
+    "run-model.mjs": "56652450f3810dd6e6ccea555f36a93438631439cae9f5be01fc7529377c4490",
+    "webgpu.backend.mjs": "ed44223deb707f02fabc08c488ea26395a7d9aab54c7168e78bae5f7787b4b6d",
+    "webgpu.worker.mjs": "04d4c87ec7748426612018af0ef7799ec6c1fd21ed1017726d3c2ca696be3256",
+    "worker-backend.mjs": "764f70d1e6fa71aedca6c022196c7abb98dc13e02539b793705c3d2a846d9453"
+  },
+  "weightUploadSeconds": 2.1575406000000004,
+  "weightBytes": 2235781128,
+  "validationReport": "validation-spikypanda-webgpu-intel.json",
+  "exactCompressedOutputs": 8
+}

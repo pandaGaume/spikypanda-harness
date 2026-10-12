@@ -1,0 +1,6 @@
+{
+  "policy": "handoff",
+  "sourceAfterHandoff": "await-result",
+  "ingress": {"sourceNode": "tokenize", "targetDomain": "onnx"},
+  "return": {"transition": "tensor-to-text", "destinationNode": "reconstruct", "destinationPort": 0}
+}

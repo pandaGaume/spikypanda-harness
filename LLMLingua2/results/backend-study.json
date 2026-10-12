@@ -1,0 +1,79 @@
+{
+  "created_utc": "2026-10-11T11:15:02.783483+00:00",
+  "onnxruntime_tag": "v1.24.4",
+  "upstream_sources": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/LICENSE",
+      "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c",
+      "bytes": 1073
+    },
+    {
+      "path": "onnxruntime/core/mlas/inc/mlas.h",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/onnxruntime/core/mlas/inc/mlas.h",
+      "sha256": "996f097fb2e675f626612cd561083b405816be84a7c417bd5e8befeccedf9dd1",
+      "bytes": 56066
+    },
+    {
+      "path": "onnxruntime/core/mlas/lib/mlasi.h",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/onnxruntime/core/mlas/lib/mlasi.h",
+      "sha256": "b599e738e900617ece99740eec6704ca3ca9752c66733dad01853d3187543aa0",
+      "bytes": 86128
+    },
+    {
+      "path": "onnxruntime/core/mlas/lib/threading.cpp",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/onnxruntime/core/mlas/lib/threading.cpp",
+      "sha256": "775a30153ef4a43b8aa61e4059b20f7dc9fc5d8540d90112c4cce8bb4fc7f722",
+      "bytes": 2737
+    },
+    {
+      "path": "cmake/onnxruntime_mlas.cmake",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/cmake/onnxruntime_mlas.cmake",
+      "sha256": "22230bf01ac3ccc7fe7da0f63287581d12f91800b055259ab72507fae51152c8",
+      "bytes": 40454
+    },
+    {
+      "path": "cmake/onnxruntime_webassembly.cmake",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/cmake/onnxruntime_webassembly.cmake",
+      "sha256": "c4d604e87fc4d514dd9bdf8ac61270e539c334d1821579475ec1844a0ba278c5",
+      "bytes": 14933
+    },
+    {
+      "path": "onnxruntime/core/providers/webgpu/math/matmul.cc",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/onnxruntime/core/providers/webgpu/math/matmul.cc",
+      "sha256": "f7d11f375585ecc2b945adaa32e80d4972f228e1aaffaf5e01518eb1cb3ffba7",
+      "bytes": 16964
+    },
+    {
+      "path": "onnxruntime/core/providers/webgpu/math/matmul.h",
+      "url": "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.24.4/onnxruntime/core/providers/webgpu/math/matmul.h",
+      "sha256": "a82aaf10ae4d4de09004a4b253331a30ee990cd3e9a78a2d24b702a03fceb88c",
+      "bytes": 2486
+    }
+  ],
+  "local_source_sha256": {
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\core\\src\\compute\\compute.interfaces.ts": "da615254d0e2622d0f1819455dacba3a923d8617f4a91e7f2004e14f1a89f7bb",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\core\\src\\compute\\compute.node.base.ts": "4aeaac137fd250012f28d5e9abf8dc52544c7420a88028bdc737dd136b7df39e",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\onnx\\src\\onnx\\registry.ts": "b814e530857acff15ab22ea95001da241356e4462ff25c027d7407d79d1ec7e6",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\onnx\\src\\onnx\\graph-builder.ts": "53d2a95c7fe694c867d8305e8db661893b01f307eeaa5205dcd6354490961f95",
+    "C:\\Users\\GuillaumePelletier\\Documents\\GitHub\\spikypanda\\packages\\dev\\onnx\\src\\onnx\\ops\\matrix.ts": "17fbe8f2dcda68fc78fe5777c42af0013b576fb4ebb3f7ed2a6a96070542a2df"
+  },
+  "model_weight_bytes": 2235781128,
+  "initializers": 391,
+  "weights_over_128_MiB": [
+    {
+      "name": "model.roberta.embeddings.word_embeddings.weight",
+      "shape": [
+        250102,
+        1024
+      ],
+      "bytes": 1024417792
+    }
+  ],
+  "standalone_threading_observation": "BUILD_MLAS_NO_ONNXRUNTIME branch executes serial for loops in v1.24.4 threading.cpp",
+  "implementation_status": "Study only; no native CPU or browser WebGPU backend compiled or benchmarked",
+  "study_files_sha256": {
+    "doc\\etude-backends-cpu-natif-webgpu.md": "0a8acec1d01236f20338f2c9c6a47b4532eb5194e9ac54fafb3e32061662abf7",
+    "LLMLingua2\\research\\analyse-backends.py": "871a8782b4847707ec61294e77c70b98fb454d0e6b9c0c235d0b087dd43a4bee"
+  }
+}

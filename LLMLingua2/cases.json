@@ -1,0 +1,10 @@
+[
+  {"name":"francais", "context":["Le capteur indique une pression de 12 bars. Fermer la vanne avant toute intervention."], "rate":0.5},
+  {"name":"english", "context":["The safety valve must remain open during inspection. Record the pressure before restarting the pump."], "rate":0.5},
+  {"name":"forced-words-digits", "context":["La pompe HX-204 fonctionne à 42 degrés. Préserver le diagnostic industriel et arrêter la pompe."], "rate":0.4, "force_tokens":["HX-204", "diagnostic industriel"], "force_reserve_digit":true},
+  {"name":"multilingual-batch", "context":["La température augmente rapidement.", "The motor remains stable.", "Die Pumpe muss sofort stoppen."], "rate":0.5},
+  {"name":"context-selection", "context":["Inspection completed. The valve is leaking.", "The weather is sunny today.", "Stop the pump immediately."], "rate":0.5, "use_context_level_filter":true, "target_context":2},
+  {"name":"word-first-target-budget", "context":["The operator must inspect the damaged seal before starting the pump again."], "target_token":8, "token_to_word":"first"},
+  {"name":"forced-consecutive", "context":["ALARM ALARM the pressure is too high. ALARM Stop the pump now."], "rate":0.5, "force_tokens":["ALARM"], "drop_consecutive":true},
+  {"name":"chunking-over-512", "context":["The pump leaks. Stop immediately. "], "repeat_context":70, "rate":0.5}
+]

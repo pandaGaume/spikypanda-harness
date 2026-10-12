@@ -1,0 +1,381 @@
+{
+  "status": "passed",
+  "node": "v22.20.0",
+  "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+  "workers": 8,
+  "warmups": 1,
+  "repetitions": 3,
+  "backend": "Preoptimized ONNX weights; MatMul workers; generic optimized broadcast and dynamic Transpose; zero runtime Transpose cache calls; native ComputeGraph.inferAsync",
+  "packing": "B packed and copied to shared memory every MatMul call; no immutable weight packing cache",
+  "reference": "Previous generic full model single-pass measurements, same exact export and inputs",
+  "graph_nodes": 2759,
+  "initializers": 391,
+  "frames": {
+    "2056ba81302be6383350053c037380ebb49fc03836c5cc157194b9d1e0ce9ecc": {
+      "shape": [
+        1,
+        22
+      ],
+      "samples": [
+        {
+          "seconds": 2.777804899999999,
+          "matmul_seconds": 2.4806920999999784,
+          "other_seconds": 0.2971128000000207,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.809304199999999,
+          "matmul_seconds": 2.5119219999999807,
+          "other_seconds": 0.29738220000001814,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.7774696000000003,
+          "matmul_seconds": 2.4883906000000025,
+          "other_seconds": 0.28907899999999787,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 2.777804899999999,
+      "reference_seconds": 20.2486526,
+      "speedup": 7.289443761871111
+    },
+    "14a8dd80411ad522d70d49a58ceb4b83fb202a688e074cb182dfa74ef5967e13": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "seconds": 3.0652261,
+          "matmul_seconds": 2.7309628999999624,
+          "other_seconds": 0.3342632000000374,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.822484900000003,
+          "matmul_seconds": 2.50966459999996,
+          "other_seconds": 0.31282030000004335,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.864225600000005,
+          "matmul_seconds": 2.556021700000005,
+          "other_seconds": 0.3082039000000001,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 2.864225600000005,
+      "reference_seconds": 22.181509,
+      "speedup": 7.744330265046147
+    },
+    "96aad6ebca301577d1240361f472f81684781951014ab08073dcec5c8c1a614e": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "seconds": 2.865742100000003,
+          "matmul_seconds": 2.5531897999999345,
+          "other_seconds": 0.3125523000000685,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.831733100000005,
+          "matmul_seconds": 2.536279399999934,
+          "other_seconds": 0.295453700000071,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.826643799999998,
+          "matmul_seconds": 2.5387056999999693,
+          "other_seconds": 0.28793810000002873,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 2.831733100000005,
+      "reference_seconds": 22.52505679999999,
+      "speedup": 7.9545126622279305
+    },
+    "62a261f0ba839a5d8fcf2cf144ccd8d65025c081941e524686f898adbeaa511f": {
+      "shape": [
+        3,
+        9
+      ],
+      "samples": [
+        {
+          "seconds": 3.0429112000000025,
+          "matmul_seconds": 2.702752700000012,
+          "other_seconds": 0.3401584999999905,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.898172599999998,
+          "matmul_seconds": 2.5734553999999554,
+          "other_seconds": 0.32471720000004245,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.875040500000003,
+          "matmul_seconds": 2.5549639000000752,
+          "other_seconds": 0.32007659999992777,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 2.898172599999998,
+      "reference_seconds": 24.218247499999997,
+      "speedup": 8.356385503058036
+    },
+    "4d9aaf958a502a87144c3b7d816f5fc25d251c0c33817eb7dffd5383f3cba92a": {
+      "shape": [
+        3,
+        15
+      ],
+      "samples": [
+        {
+          "seconds": 3.7262143000000068,
+          "matmul_seconds": 3.1805475999999473,
+          "other_seconds": 0.5456667000000595,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.4635972999999938,
+          "matmul_seconds": 2.9944921000000178,
+          "other_seconds": 0.469105199999976,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.5606631999999956,
+          "matmul_seconds": 3.0422945000000037,
+          "other_seconds": 0.5183686999999919,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 3.5606631999999956,
+      "reference_seconds": 34.620632400000005,
+      "speedup": 9.723085407235384
+    },
+    "959dc94a672c06a044f27dc90c60a13465db77654db9f5dd148fdc67328e8935": {
+      "shape": [
+        2,
+        9
+      ],
+      "samples": [
+        {
+          "seconds": 2.863419399999999,
+          "matmul_seconds": 2.6271563999999636,
+          "other_seconds": 0.2362630000000352,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.7965002000000094,
+          "matmul_seconds": 2.562985999999888,
+          "other_seconds": 0.23351420000012135,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.7893185999999988,
+          "matmul_seconds": 2.5709614000001455,
+          "other_seconds": 0.21835719999985326,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 2.7965002000000094,
+      "reference_seconds": 19.1005429,
+      "speedup": 6.830159676012158
+    },
+    "02ed7bfef42e264819a2d1b5644cd135589498745b364b7f66ae0b8864721acf": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "seconds": 2.837453099999999,
+          "matmul_seconds": 2.6086066000000137,
+          "other_seconds": 0.2288464999999853,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.943881699999998,
+          "matmul_seconds": 2.7055262000000075,
+          "other_seconds": 0.23835549999999062,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.251080600000001,
+          "matmul_seconds": 3.0006589999998976,
+          "other_seconds": 0.2504216000001036,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 2.943881699999998,
+      "reference_seconds": 18.186487699999997,
+      "speedup": 6.177723683665688
+    },
+    "e0ab2c1bc4051fb237acd1d78a05510d58552bb9fa41e989f629dcf8adc2e6f3": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "seconds": 2.8107305999999954,
+          "matmul_seconds": 2.6007249000000154,
+          "other_seconds": 0.21000569999997998,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.8289995999999955,
+          "matmul_seconds": 2.6126727999999275,
+          "other_seconds": 0.216326800000068,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 2.7355766999999904,
+          "matmul_seconds": 2.524689700000061,
+          "other_seconds": 0.21088699999992944,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 2.8107305999999954,
+      "reference_seconds": 18.03376880000002,
+      "speedup": 6.416043145508164
+    },
+    "1bb6dadd1081bdc04605b3271d20ba2f0096b166048e34c7d3a5ecf99f73a7ac": {
+      "shape": [
+        2,
+        511
+      ],
+      "samples": [
+        {
+          "seconds": 38.3693939,
+          "matmul_seconds": 23.201009699999762,
+          "other_seconds": 15.168384200000236,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 36.0501642,
+          "matmul_seconds": 21.76626460000011,
+          "other_seconds": 14.283899599999888,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 35.78627979999999,
+          "matmul_seconds": 21.577570199999727,
+          "other_seconds": 14.208709600000262,
+          "matmul_calls": 193,
+          "transpose_cache_calls": 0,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 36.0501642,
+      "reference_seconds": 661.5197605999999,
+      "speedup": 18.34997912714084
+    }
+  },
+  "native_source_sha256": {
+    "core/src/graph/graph.optimizer.ts": "661e06649d27048189cb88b9b2aa7feca2ea1126943213ebb4aa7536ff9c7b74",
+    "onnx/src/onnx/optimization/constant-transpose.optimizer.ts": "631d31c8fe47e1eddcacfe32c43b0e610282c7e65e98a9a65c5093b9324425b0",
+    "core/src/compute/compute.interfaces.ts": "2a9b966b1668ed7cbb0eff9d5943ee111353e177ae9ac25ef0ba88209243b501",
+    "core/src/compute/compute.node.base.ts": "372d818f80da8d418e0dc39ddab5589433201d7eaea156f260bb91a162b03482",
+    "onnx/src/onnx/graph-builder.ts": "322bdd41e743a4188f882eec281ab5c07a51ec75625aee04cb4ed95cfa038d87",
+    "onnx/src/onnx/ops/matrix.ts": "eae103972182863f756143f3eebda7db6808cdd693774332dd46395a843a323e",
+    "onnx/src/onnx/ops/tensor-utils.ts": "351dc8274623273d218274588b86e2114f64552fc2d060159e9b7d170bbd957b"
+  },
+  "source_sha256": {
+    "matmul\\backend.mjs": "8ef58fcc8643cf7eade88a1642c3958587d448649eb68c75464237cbc27a3986",
+    "matmul\\backend.test.mjs": "5b9fe72e0a7accfb95655d2184ed563e45815c4a94050dbc2d03817036cfc06d",
+    "matmul\\benchmark.mjs": "5a64b2675ab68090663ca68e7ed5296d7bc2251b372e605d530687905bbc8d8b",
+    "matmul\\kernels.mjs": "0d2f27103eaa1be783fb25e2a798f601ac681b5070b7a3b70ab3b61da3461d00",
+    "matmul\\plan.mjs": "897dfffd28a8b5e182f9b1125d22723b45561a43f4056122d4ccbf668022fd17",
+    "matmul\\pool.mjs": "c90cc432d3f5dd003e1443c7e961d266d0b1822b057d131068a95fa402060bc9",
+    "matmul\\profile-model.mjs": "07d20498482f81338891c68fce638484827c5976c29c64ec3f81af3972952f55",
+    "matmul\\run-model-optimized.mjs": "a940cd7c8bb58810755dc3f7548ba7227f1a58ce8e14388857b6013f22344238",
+    "matmul\\run-model-preoptimized.mjs": "f269a4bdfac9aeac608f323d9b3907125a4e103a3781b30b131865e915bb8764",
+    "matmul\\run-model.mjs": "c7c4d97d8326b6f1c8a6238c46de940c70b408802d01d304648d42ebb210b568",
+    "matmul\\worker.mjs": "b86d46a39725fce002db3b174b6e3304ee96bdcf3239f36f1c5ec5caccc3a658"
+  },
+  "preoptimized_model_manifest_sha256": "20a7406f8b7fc8577facc951733b3a3d0c282239ac05258503300b3ef8a4d403",
+  "reference_logits_sha256": "95ca9dff3b2b48b39c3e0468030c166c1dc1837ab611cc62b1a5469e8a7dd98f"
+}

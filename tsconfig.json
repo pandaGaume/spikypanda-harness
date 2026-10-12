@@ -1,9 +1,16 @@
 {
-  "files": [],
-  "references": [
-    { "path": "packages/harness" },
-    { "path": "packages/provider-mock" },
-    { "path": "packages/plugin-harness" }
-  ]
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "skipLibCheck": true,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*.ts"]
 }
-

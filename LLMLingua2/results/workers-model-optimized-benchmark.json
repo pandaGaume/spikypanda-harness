@@ -1,0 +1,350 @@
+{
+  "status": "passed",
+  "node": "v22.20.0",
+  "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+  "workers": 8,
+  "warmups": 1,
+  "repetitions": 3,
+  "backend": "MatMul workers; generic Transpose content-validated session cache and optimized permutations; generic optimized binary broadcast; native ComputeGraph.inferAsync",
+  "packing": "B packed and copied to shared memory every MatMul call; no immutable weight packing cache",
+  "reference": "Previous generic full model single-pass measurements, same exact export and inputs",
+  "graph_nodes": 2904,
+  "initializers": 391,
+  "frames": {
+    "2056ba81302be6383350053c037380ebb49fc03836c5cc157194b9d1e0ce9ecc": {
+      "shape": [
+        1,
+        22
+      ],
+      "samples": [
+        {
+          "seconds": 4.8241688,
+          "matmul_seconds": 3.607373300000003,
+          "other_seconds": 1.2167954999999968,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 4.964041600000004,
+          "matmul_seconds": 3.755013200000052,
+          "other_seconds": 1.2090283999999523,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 10.872847699999998,
+          "matmul_seconds": 8.899773899999898,
+          "other_seconds": 1.9730738000000994,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 4.964041600000004,
+      "reference_seconds": 20.2486526,
+      "speedup": 4.079065856337703
+    },
+    "14a8dd80411ad522d70d49a58ceb4b83fb202a688e074cb182dfa74ef5967e13": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "seconds": 13.817266300000004,
+          "matmul_seconds": 11.338875100000063,
+          "other_seconds": 2.4783911999999404,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 7.632092799999999,
+          "matmul_seconds": 5.976494800000102,
+          "other_seconds": 1.6555979999998964,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 5.952099900000001,
+          "matmul_seconds": 4.5392503000000435,
+          "other_seconds": 1.4128495999999577,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 7.632092799999999,
+      "reference_seconds": 22.181509,
+      "speedup": 2.9063468672707966
+    },
+    "96aad6ebca301577d1240361f472f81684781951014ab08073dcec5c8c1a614e": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "seconds": 5.745864699999991,
+          "matmul_seconds": 4.445749199999875,
+          "other_seconds": 1.3001155000001168,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.9959128999999955,
+          "matmul_seconds": 2.8566058999999075,
+          "other_seconds": 1.139307000000088,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.440174700000003,
+          "matmul_seconds": 2.4102496999999277,
+          "other_seconds": 1.0299250000000755,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 3.9959128999999955,
+      "reference_seconds": 22.52505679999999,
+      "speedup": 5.637023970167122
+    },
+    "62a261f0ba839a5d8fcf2cf144ccd8d65025c081941e524686f898adbeaa511f": {
+      "shape": [
+        3,
+        9
+      ],
+      "samples": [
+        {
+          "seconds": 4.034764999999999,
+          "matmul_seconds": 2.77822229999995,
+          "other_seconds": 1.256542700000049,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.925059899999993,
+          "matmul_seconds": 2.788740499999985,
+          "other_seconds": 1.1363194000000076,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.8328522000000085,
+          "matmul_seconds": 2.7126205999999655,
+          "other_seconds": 1.120231600000043,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 3.925059899999993,
+      "reference_seconds": 24.218247499999997,
+      "speedup": 6.17015997641209
+    },
+    "4d9aaf958a502a87144c3b7d816f5fc25d251c0c33817eb7dffd5383f3cba92a": {
+      "shape": [
+        3,
+        15
+      ],
+      "samples": [
+        {
+          "seconds": 4.362088199999999,
+          "matmul_seconds": 3.113675700000138,
+          "other_seconds": 1.2484124999998607,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 4.556090200000006,
+          "matmul_seconds": 3.2473839999999616,
+          "other_seconds": 1.3087062000000445,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 4.693976200000004,
+          "matmul_seconds": 3.3874979999999923,
+          "other_seconds": 1.306478200000012,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 4.556090200000006,
+      "reference_seconds": 34.620632400000005,
+      "speedup": 7.598759216839025
+    },
+    "959dc94a672c06a044f27dc90c60a13465db77654db9f5dd148fdc67328e8935": {
+      "shape": [
+        2,
+        9
+      ],
+      "samples": [
+        {
+          "seconds": 3.7916940999999933,
+          "matmul_seconds": 2.716084300000046,
+          "other_seconds": 1.0756097999999472,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.6404554999999816,
+          "matmul_seconds": 2.661358899999759,
+          "other_seconds": 0.9790966000002226,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.8361690999999993,
+          "matmul_seconds": 2.833843300000008,
+          "other_seconds": 1.0023257999999915,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 3.7916940999999933,
+      "reference_seconds": 19.1005429,
+      "speedup": 5.037469372858964
+    },
+    "02ed7bfef42e264819a2d1b5644cd135589498745b364b7f66ae0b8864721acf": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "seconds": 3.5608070999999764,
+          "matmul_seconds": 2.6031516000000994,
+          "other_seconds": 0.957655499999877,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.497356400000019,
+          "matmul_seconds": 2.5480834999998914,
+          "other_seconds": 0.9492729000001274,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.5081649000000033,
+          "matmul_seconds": 2.559898799999908,
+          "other_seconds": 0.9482661000000951,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 3.5081649000000033,
+      "reference_seconds": 18.186487699999997,
+      "speedup": 5.18404585257665
+    },
+    "e0ab2c1bc4051fb237acd1d78a05510d58552bb9fa41e989f629dcf8adc2e6f3": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "seconds": 3.491127200000017,
+          "matmul_seconds": 2.5383125,
+          "other_seconds": 0.9528147000000171,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.4436679000000003,
+          "matmul_seconds": 2.5211397000001745,
+          "other_seconds": 0.9225281999998258,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 3.467792599999986,
+          "matmul_seconds": 2.521510700000072,
+          "other_seconds": 0.9462818999999141,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 3.467792599999986,
+      "reference_seconds": 18.03376880000002,
+      "speedup": 5.20035967548927
+    },
+    "1bb6dadd1081bdc04605b3271d20ba2f0096b166048e34c7d3a5ecf99f73a7ac": {
+      "shape": [
+        2,
+        511
+      ],
+      "samples": [
+        {
+          "seconds": 79.6406624,
+          "matmul_seconds": 47.62075440000007,
+          "other_seconds": 32.01990799999993,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 45.25597200000001,
+          "matmul_seconds": 26.469146899999817,
+          "other_seconds": 18.78682510000019,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        },
+        {
+          "seconds": 46.60468200000003,
+          "matmul_seconds": 27.712583199999994,
+          "other_seconds": 18.89209880000004,
+          "matmul_calls": 193,
+          "max_absolute_error_against_generic": 0,
+          "unequal_values_against_generic": 0
+        }
+      ],
+      "median_seconds": 46.60468200000003,
+      "reference_seconds": 661.5197605999999,
+      "speedup": 14.194276888317775
+    }
+  },
+  "native_source_sha256": {
+    "core/src/compute/compute.interfaces.ts": "2a9b966b1668ed7cbb0eff9d5943ee111353e177ae9ac25ef0ba88209243b501",
+    "core/src/compute/compute.node.base.ts": "372d818f80da8d418e0dc39ddab5589433201d7eaea156f260bb91a162b03482",
+    "onnx/src/onnx/graph-builder.ts": "322bdd41e743a4188f882eec281ab5c07a51ec75625aee04cb4ed95cfa038d87",
+    "onnx/src/onnx/ops/matrix.ts": "eae103972182863f756143f3eebda7db6808cdd693774332dd46395a843a323e",
+    "onnx/src/onnx/ops/tensor-utils.ts": "351dc8274623273d218274588b86e2114f64552fc2d060159e9b7d170bbd957b"
+  },
+  "source_sha256": {
+    "matmul\\backend.mjs": "8ef58fcc8643cf7eade88a1642c3958587d448649eb68c75464237cbc27a3986",
+    "matmul\\backend.test.mjs": "5b9fe72e0a7accfb95655d2184ed563e45815c4a94050dbc2d03817036cfc06d",
+    "matmul\\benchmark.mjs": "5a64b2675ab68090663ca68e7ed5296d7bc2251b372e605d530687905bbc8d8b",
+    "matmul\\kernels.mjs": "0d2f27103eaa1be783fb25e2a798f601ac681b5070b7a3b70ab3b61da3461d00",
+    "matmul\\plan.mjs": "897dfffd28a8b5e182f9b1125d22723b45561a43f4056122d4ccbf668022fd17",
+    "matmul\\pool.mjs": "c90cc432d3f5dd003e1443c7e961d266d0b1822b057d131068a95fa402060bc9",
+    "matmul\\profile-model.mjs": "07d20498482f81338891c68fce638484827c5976c29c64ec3f81af3972952f55",
+    "matmul\\run-model-optimized.mjs": "a940cd7c8bb58810755dc3f7548ba7227f1a58ce8e14388857b6013f22344238",
+    "matmul\\run-model.mjs": "c7c4d97d8326b6f1c8a6238c46de940c70b408802d01d304648d42ebb210b568",
+    "matmul\\worker.mjs": "b86d46a39725fce002db3b174b6e3304ee96bdcf3239f36f1c5ec5caccc3a658"
+  },
+  "reference_logits_sha256": "95ca9dff3b2b48b39c3e0468030c166c1dc1837ab611cc62b1a5469e8a7dd98f"
+}

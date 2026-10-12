@@ -1,0 +1,10 @@
+{
+  "model_id": "microsoft/llmlingua-2-xlm-roberta-large-meetingbank",
+  "revision": "ebaba9b0e874dadd3003ffcff828e4397e568089",
+  "llmlingua_version": "0.2.2",
+  "transformers_version": "4.44.2",
+  "opset": 17,
+  "precision": "float32",
+  "exporter": "torch.onnx.export, dynamo=false, eager attention",
+  "status": "validated-exact-export-two-backends"
+}

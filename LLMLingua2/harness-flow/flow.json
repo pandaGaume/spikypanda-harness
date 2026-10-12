@@ -1,0 +1,24 @@
+{
+  "version": 4,
+  "id": "harness-llmlingua-continuous-flow",
+  "onnx": {"source": "../exports/preoptimized/model.onnx", "execution": "flattened-native-kernels", "activation":{"from":{"node":"tokenize","port":3},"to":"source-nodes","port":"_enable"}},
+  "model": {
+    "nodes": [
+      {"id":"prompt","typeId":"test.prompt","data":{"resolver":"prompt","region":"harness"}},
+      {"id":"tokenize","typeId":"test.tokenize","data":{"resolver":"tokenize","region":"text"}},
+      {"id":"input_ids","typeId":"onnx.input_ids"},
+      {"id":"attention_mask","typeId":"onnx.attention_mask"},
+      {"id":"logits","typeId":"onnx.logits"},
+      {"id":"reconstruct","typeId":"test.reconstruct","data":{"resolver":"reconstruct","region":"text"}},
+      {"id":"reasoner","typeId":"test.reasoner","data":{"resolver":"reasoner","region":"harness"}}
+    ],
+    "connections": [
+      {"typeId":"test.transition-link","data":{"transition":"harness-to-text","targetDomain":"text"},"from":{"node":"prompt","port":0},"to":{"node":"tokenize","port":0}},
+      {"typeId":"test.transition-link","data":{"outputIndex":0,"transition":"text-to-tensor","targetDomain":"onnx"},"from":{"node":"tokenize","port":0},"to":{"node":"input_ids","port":0}},
+      {"typeId":"test.tensor-link","data":{"outputIndex":1},"from":{"node":"tokenize","port":1},"to":{"node":"attention_mask","port":0}},
+      {"typeId":"test.context-link","from":{"node":"tokenize","port":2},"to":{"node":"reconstruct","port":1}},
+      {"typeId":"test.transition-link","data":{"outputIndex":0,"transition":"tensor-to-text","targetDomain":"text"},"from":{"node":"logits","port":0},"to":{"node":"reconstruct","port":0}},
+      {"typeId":"test.transition-link","data":{"transition":"text-to-reasoner","targetDomain":"harness"},"from":{"node":"reconstruct","port":0},"to":{"node":"reasoner","port":0}}
+    ]
+  }
+}

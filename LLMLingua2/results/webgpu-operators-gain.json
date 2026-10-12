@@ -1,0 +1,1524 @@
+{
+  "status": "passed",
+  "date": "2026-10-11T17:22:32.269Z",
+  "cpu": "Intel(R) Core(TM) Ultra 7 255H",
+  "node": "v22.20.0",
+  "warmups": 3,
+  "repetitions": 7,
+  "cpuScope": "Existing generic CPU operator kernels; chain uses eight-worker MatMul with prepacked resident weights",
+  "gpuScope": "Native ONNX graph in Node/Dawn; resident inputs, fresh output allocations; boundary includes final CPU read; initial uploads excluded and separately timed; CPU control data retained for Gather and Reshape",
+  "gpuContextScope": "One active backend at a time",
+  "cases": [
+    {
+      "name": "add-bias-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            2,
+            511,
+            4096
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X1",
+          "shape": [
+            4096
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Add"
+      ],
+      "cpuMilliseconds": 6.406000000000063,
+      "cpuSamples": [
+        6.406000000000063,
+        7.143599999999992,
+        6.027699999999982,
+        5.900099999999952,
+        7.324200000000019,
+        7.091299999999933,
+        6.037500000000023
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 13.415700000000015,
+          "residentMilliseconds": 2.3267000000000735,
+          "boundaryMilliseconds": 9.560600000000022,
+          "speedupResident": 2.753255684015928,
+          "speedupBoundary": 0.6700416291864577,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 2.3709000000001197,
+              "boundaryMilliseconds": 9.072400000000016
+            },
+            {
+              "graphMilliseconds": 2.669300000000021,
+              "boundaryMilliseconds": 9.722800000000007
+            },
+            {
+              "graphMilliseconds": 2.1105999999999767,
+              "boundaryMilliseconds": 10.073100000000068
+            },
+            {
+              "graphMilliseconds": 2.3267000000000735,
+              "boundaryMilliseconds": 8.846700000000055
+            },
+            {
+              "graphMilliseconds": 3.012899999999945,
+              "boundaryMilliseconds": 9.865600000000086
+            },
+            {
+              "graphMilliseconds": 2.248299999999972,
+              "boundaryMilliseconds": 9.505899999999883
+            },
+            {
+              "graphMilliseconds": 2.0045000000000073,
+              "boundaryMilliseconds": 9.560600000000022
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 10.96289999999999,
+          "residentMilliseconds": 4.538000000000011,
+          "boundaryMilliseconds": 10.977800000000116,
+          "speedupResident": 1.4116350815337257,
+          "speedupBoundary": 0.5835413288637064,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 4.669900000000098,
+              "boundaryMilliseconds": 10.681600000000117
+            },
+            {
+              "graphMilliseconds": 4.538000000000011,
+              "boundaryMilliseconds": 10.977800000000116
+            },
+            {
+              "graphMilliseconds": 4.109100000000126,
+              "boundaryMilliseconds": 10.806700000000092
+            },
+            {
+              "graphMilliseconds": 4.895099999999957,
+              "boundaryMilliseconds": 11.01279999999997
+            },
+            {
+              "graphMilliseconds": 5.212600000000066,
+              "boundaryMilliseconds": 12.403999999999996
+            },
+            {
+              "graphMilliseconds": 2.7807999999999993,
+              "boundaryMilliseconds": 10.5779
+            },
+            {
+              "graphMilliseconds": 4.525300000000016,
+              "boundaryMilliseconds": 12.787399999999934
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "mul-scalar-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            2,
+            511,
+            1024
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X1",
+          "shape": [],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Mul"
+      ],
+      "cpuMilliseconds": 1.669499999999971,
+      "cpuSamples": [
+        1.676600000000235,
+        1.807800000000043,
+        1.487500000000182,
+        1.3746000000001004,
+        1.669499999999971,
+        1.6299999999996544,
+        1.8500000000003638
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 4.156399999999849,
+          "residentMilliseconds": 0.578899999999976,
+          "boundaryMilliseconds": 2.428899999999885,
+          "speedupResident": 2.8839177750907585,
+          "speedupBoundary": 0.6873481823047676,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 0.6698999999998705,
+              "boundaryMilliseconds": 2.539800000000014
+            },
+            {
+              "graphMilliseconds": 0.6976999999997133,
+              "boundaryMilliseconds": 2.9510999999997694
+            },
+            {
+              "graphMilliseconds": 0.578899999999976,
+              "boundaryMilliseconds": 2.428899999999885
+            },
+            {
+              "graphMilliseconds": 0.5430999999998676,
+              "boundaryMilliseconds": 2.2164999999999964
+            },
+            {
+              "graphMilliseconds": 0.7692000000001826,
+              "boundaryMilliseconds": 2.4277000000001863
+            },
+            {
+              "graphMilliseconds": 0.5423999999998159,
+              "boundaryMilliseconds": 2.4542999999998756
+            },
+            {
+              "graphMilliseconds": 0.5533000000000357,
+              "boundaryMilliseconds": 2.2658000000001266
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 3.3601000000003296,
+          "residentMilliseconds": 1.127100000000155,
+          "boundaryMilliseconds": 3.0625,
+          "speedupResident": 1.4812350279476012,
+          "speedupBoundary": 0.5451428571428476,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 1.7038000000002285,
+              "boundaryMilliseconds": 4.033700000000408
+            },
+            {
+              "graphMilliseconds": 1.23700000000008,
+              "boundaryMilliseconds": 2.96349999999984
+            },
+            {
+              "graphMilliseconds": 1.1260999999999513,
+              "boundaryMilliseconds": 3.3535000000001673
+            },
+            {
+              "graphMilliseconds": 1.0347999999999047,
+              "boundaryMilliseconds": 2.6795999999999367
+            },
+            {
+              "graphMilliseconds": 1.3638999999998305,
+              "boundaryMilliseconds": 3.0625
+            },
+            {
+              "graphMilliseconds": 1.127100000000155,
+              "boundaryMilliseconds": 3.1941000000001623
+            },
+            {
+              "graphMilliseconds": 1.1201999999998407,
+              "boundaryMilliseconds": 2.9814000000001215
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "erf-short",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            22,
+            4096
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Erf"
+      ],
+      "cpuMilliseconds": 0.6430000000000291,
+      "cpuSamples": [
+        0.9031999999997424,
+        0.6759000000001834,
+        0.6418999999996231,
+        0.7383999999997286,
+        0.6329000000000633,
+        0.6387000000004264,
+        0.6430000000000291
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 2.2545000000000073,
+          "residentMilliseconds": 0.4290000000000873,
+          "boundaryMilliseconds": 0.8175999999998567,
+          "speedupResident": 1.4988344988342617,
+          "speedupBoundary": 0.7864481409003692,
+          "maxError": 4.991888999938965e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 0.406800000000203,
+              "boundaryMilliseconds": 0.7919000000001688
+            },
+            {
+              "graphMilliseconds": 0.4533999999998741,
+              "boundaryMilliseconds": 0.8529999999996107
+            },
+            {
+              "graphMilliseconds": 0.4290000000000873,
+              "boundaryMilliseconds": 0.8175999999998567
+            },
+            {
+              "graphMilliseconds": 0.3627999999998792,
+              "boundaryMilliseconds": 0.7427999999999884
+            },
+            {
+              "graphMilliseconds": 0.5619999999998981,
+              "boundaryMilliseconds": 0.9692000000000007
+            },
+            {
+              "graphMilliseconds": 0.3793000000000575,
+              "boundaryMilliseconds": 0.757799999999861
+            },
+            {
+              "graphMilliseconds": 0.4622999999996864,
+              "boundaryMilliseconds": 0.8449000000000524
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 3.9459999999999127,
+          "residentMilliseconds": 0.8428999999996449,
+          "boundaryMilliseconds": 1.2799999999997453,
+          "speedupResident": 0.7628425673274409,
+          "speedupBoundary": 0.5023437500001227,
+          "maxError": 5.206093192100525e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 0.6427000000003318,
+              "boundaryMilliseconds": 1.0338000000001557
+            },
+            {
+              "graphMilliseconds": 0.9744999999993524,
+              "boundaryMilliseconds": 1.440599999999904
+            },
+            {
+              "graphMilliseconds": 1.0715000000000146,
+              "boundaryMilliseconds": 1.836699999999837
+            },
+            {
+              "graphMilliseconds": 0.8284999999996217,
+              "boundaryMilliseconds": 1.2799999999997453
+            },
+            {
+              "graphMilliseconds": 0.8428999999996449,
+              "boundaryMilliseconds": 1.232199999999466
+            },
+            {
+              "graphMilliseconds": 0.6965999999993073,
+              "boundaryMilliseconds": 1.063199999999597
+            },
+            {
+              "graphMilliseconds": 1.5459000000000742,
+              "boundaryMilliseconds": 2.9327000000002954
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "erf-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            2,
+            511,
+            4096
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Erf"
+      ],
+      "cpuMilliseconds": 28.419299999999566,
+      "cpuSamples": [
+        29.717099999999846,
+        26.42360000000008,
+        31.017799999999625,
+        26.804199999999582,
+        29.99369999999999,
+        28.125299999999697,
+        28.419299999999566
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 11.222899999999754,
+          "residentMilliseconds": 2.5583000000005995,
+          "boundaryMilliseconds": 9.235099999999875,
+          "speedupResident": 11.108665910953722,
+          "speedupBoundary": 3.0773137269764215,
+          "maxError": 5.923211574554443e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 2.6098000000001775,
+              "boundaryMilliseconds": 9.617100000000391
+            },
+            {
+              "graphMilliseconds": 2.6556999999993423,
+              "boundaryMilliseconds": 10.110399999999572
+            },
+            {
+              "graphMilliseconds": 3.0101000000004206,
+              "boundaryMilliseconds": 10.077299999999923
+            },
+            {
+              "graphMilliseconds": 2.5583000000005995,
+              "boundaryMilliseconds": 9.025800000000345
+            },
+            {
+              "graphMilliseconds": 1.9724999999998545,
+              "boundaryMilliseconds": 8.793099999999868
+            },
+            {
+              "graphMilliseconds": 2.4089999999996508,
+              "boundaryMilliseconds": 9.235099999999875
+            },
+            {
+              "graphMilliseconds": 1.7422999999998865,
+              "boundaryMilliseconds": 8.993900000000394
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 8.642100000000028,
+          "residentMilliseconds": 2.975199999999859,
+          "boundaryMilliseconds": 9.745899999999892,
+          "speedupResident": 9.552063726808589,
+          "speedupBoundary": 2.916026226413146,
+          "maxError": 5.969777703285217e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 2.3377000000000407,
+              "boundaryMilliseconds": 8.786799999999857
+            },
+            {
+              "graphMilliseconds": 3.074899999999616,
+              "boundaryMilliseconds": 10.183500000000095
+            },
+            {
+              "graphMilliseconds": 2.9780000000000655,
+              "boundaryMilliseconds": 9.745899999999892
+            },
+            {
+              "graphMilliseconds": 2.7509000000000015,
+              "boundaryMilliseconds": 8.92949999999928
+            },
+            {
+              "graphMilliseconds": 3.5349999999998545,
+              "boundaryMilliseconds": 9.76260000000002
+            },
+            {
+              "graphMilliseconds": 1.9976000000006024,
+              "boundaryMilliseconds": 7.885699999999815
+            },
+            {
+              "graphMilliseconds": 2.975199999999859,
+              "boundaryMilliseconds": 10.023699999999735
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "softmax-attention-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            2,
+            16,
+            511,
+            511
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Softmax"
+      ],
+      "cpuMilliseconds": 60.613100000000486,
+      "cpuSamples": [
+        56.79140000000007,
+        60.70689999999922,
+        61.02809999999954,
+        58.82129999999961,
+        60.77950000000055,
+        54.334100000000035,
+        60.613100000000486
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 20.317399999999907,
+          "residentMilliseconds": 7.113199999999779,
+          "boundaryMilliseconds": 20.403200000000652,
+          "speedupResident": 8.52121408086408,
+          "speedupBoundary": 2.9707643898995526,
+          "maxError": 6.984919309616089e-10,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 7.113199999999779,
+              "boundaryMilliseconds": 20.403200000000652
+            },
+            {
+              "graphMilliseconds": 9.697900000001027,
+              "boundaryMilliseconds": 23.19210000000021
+            },
+            {
+              "graphMilliseconds": 3.662900000001173,
+              "boundaryMilliseconds": 16.794700000000375
+            },
+            {
+              "graphMilliseconds": 2.6988000000001193,
+              "boundaryMilliseconds": 17.12510000000111
+            },
+            {
+              "graphMilliseconds": 9.20889999999963,
+              "boundaryMilliseconds": 23.69800000000032
+            },
+            {
+              "graphMilliseconds": 3.4544999999998254,
+              "boundaryMilliseconds": 16.49459999999999
+            },
+            {
+              "graphMilliseconds": 9.643700000000536,
+              "boundaryMilliseconds": 27.69890000000123
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 17.335500000001048,
+          "residentMilliseconds": 7.529199999999037,
+          "boundaryMilliseconds": 20.90400000000045,
+          "speedupResident": 8.050403761356883,
+          "speedupBoundary": 2.899593379257519,
+          "maxError": 6.984919309616089e-10,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 7.039099999999962,
+              "boundaryMilliseconds": 19.341300000000047
+            },
+            {
+              "graphMilliseconds": 6.998600000000806,
+              "boundaryMilliseconds": 20.947000000000116
+            },
+            {
+              "graphMilliseconds": 9.702500000001237,
+              "boundaryMilliseconds": 23.62920000000122
+            },
+            {
+              "graphMilliseconds": 8.39849999999933,
+              "boundaryMilliseconds": 20.90400000000045
+            },
+            {
+              "graphMilliseconds": 22.4992000000002,
+              "boundaryMilliseconds": 38.67369999999937
+            },
+            {
+              "graphMilliseconds": 7.1472000000012486,
+              "boundaryMilliseconds": 20.069499999999607
+            },
+            {
+              "graphMilliseconds": 7.529199999999037,
+              "boundaryMilliseconds": 19.842899999999645
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "layernorm-short",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            22,
+            1024
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X1",
+          "shape": [
+            1024
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X2",
+          "shape": [
+            1024
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "LayerNormalization"
+      ],
+      "cpuMilliseconds": 0.6289999999989959,
+      "cpuSamples": [
+        0.426499999999578,
+        0.6707000000005792,
+        0.44950000000062573,
+        0.4470999999994092,
+        0.6563999999998487,
+        0.6293000000005122,
+        0.6289999999989959
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 2.4299000000009983,
+          "residentMilliseconds": 0.45830000000023574,
+          "boundaryMilliseconds": 0.7422000000005937,
+          "speedupResident": 1.3724634518845131,
+          "speedupBoundary": 0.8474804634848999,
+          "maxError": 2.384185791015625e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 0.5290999999997439,
+              "boundaryMilliseconds": 0.7939000000005763
+            },
+            {
+              "graphMilliseconds": 0.4834000000009837,
+              "boundaryMilliseconds": 0.7422000000005937
+            },
+            {
+              "graphMilliseconds": 0.39470000000073924,
+              "boundaryMilliseconds": 0.689700000000812
+            },
+            {
+              "graphMilliseconds": 0.6067999999995664,
+              "boundaryMilliseconds": 0.888199999999415
+            },
+            {
+              "graphMilliseconds": 0.39350000000013097,
+              "boundaryMilliseconds": 0.6431000000011409
+            },
+            {
+              "graphMilliseconds": 0.34509999999863794,
+              "boundaryMilliseconds": 0.8716999999996915
+            },
+            {
+              "graphMilliseconds": 0.45830000000023574,
+              "boundaryMilliseconds": 0.7348000000001775
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 2.059800000000905,
+          "residentMilliseconds": 0.9627000000000407,
+          "boundaryMilliseconds": 1.5262000000002445,
+          "speedupResident": 0.6533707281593116,
+          "speedupBoundary": 0.4121347136672095,
+          "maxError": 2.384185791015625e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 1.4603000000006432,
+              "boundaryMilliseconds": 2.128000000000611
+            },
+            {
+              "graphMilliseconds": 1.097300000001269,
+              "boundaryMilliseconds": 1.7589000000007218
+            },
+            {
+              "graphMilliseconds": 0.9627000000000407,
+              "boundaryMilliseconds": 1.5465000000003783
+            },
+            {
+              "graphMilliseconds": 1.2085000000006403,
+              "boundaryMilliseconds": 1.5262000000002445
+            },
+            {
+              "graphMilliseconds": 0.5733999999993102,
+              "boundaryMilliseconds": 0.9864999999990687
+            },
+            {
+              "graphMilliseconds": 0.5534000000006927,
+              "boundaryMilliseconds": 1.1388000000006286
+            },
+            {
+              "graphMilliseconds": 0.7289999999993597,
+              "boundaryMilliseconds": 1.0522000000000844
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "layernorm-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            2,
+            511,
+            1024
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X1",
+          "shape": [
+            1024
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X2",
+          "shape": [
+            1024
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "LayerNormalization"
+      ],
+      "cpuMilliseconds": 23.343800000000556,
+      "cpuSamples": [
+        21.555099999999584,
+        23.887899999999718,
+        23.343800000000556,
+        21.51339999999982,
+        24.34230000000025,
+        21.795600000001286,
+        30.178899999998976
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 5.069600000000719,
+          "residentMilliseconds": 0.49420000000100117,
+          "boundaryMilliseconds": 2.3119000000006054,
+          "speedupResident": 47.23553217311466,
+          "speedupBoundary": 10.097236039618688,
+          "maxError": 3.5762786865234375e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 0.4930999999996857,
+              "boundaryMilliseconds": 2.186100000000806
+            },
+            {
+              "graphMilliseconds": 0.5609999999996944,
+              "boundaryMilliseconds": 2.7785000000003492
+            },
+            {
+              "graphMilliseconds": 0.8034000000006927,
+              "boundaryMilliseconds": 2.653200000000652
+            },
+            {
+              "graphMilliseconds": 0.7728000000006432,
+              "boundaryMilliseconds": 2.770599999999831
+            },
+            {
+              "graphMilliseconds": 0.4495999999999185,
+              "boundaryMilliseconds": 2.177300000001196
+            },
+            {
+              "graphMilliseconds": 0.49420000000100117,
+              "boundaryMilliseconds": 2.3119000000006054
+            },
+            {
+              "graphMilliseconds": 0.47040000000015425,
+              "boundaryMilliseconds": 2.2065999999995256
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 4.472799999999552,
+          "residentMilliseconds": 1.1386999999995169,
+          "boundaryMilliseconds": 3.0097999999998137,
+          "speedupResident": 20.5003951875037,
+          "speedupBoundary": 7.755930626620374,
+          "maxError": 2.384185791015625e-7,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 1.281299999998737,
+              "boundaryMilliseconds": 3.0385999999998603
+            },
+            {
+              "graphMilliseconds": 1.1181999999989785,
+              "boundaryMilliseconds": 2.8174999999991996
+            },
+            {
+              "graphMilliseconds": 1.2047999999995227,
+              "boundaryMilliseconds": 3.3894000000000233
+            },
+            {
+              "graphMilliseconds": 1.3824000000004162,
+              "boundaryMilliseconds": 3.4152999999987514
+            },
+            {
+              "graphMilliseconds": 1.0617999999994936,
+              "boundaryMilliseconds": 2.7246999999988475
+            },
+            {
+              "graphMilliseconds": 1.007900000000518,
+              "boundaryMilliseconds": 2.73109999999906
+            },
+            {
+              "graphMilliseconds": 1.1386999999995169,
+              "boundaryMilliseconds": 3.0097999999998137
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "transpose-attention-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            2,
+            16,
+            511,
+            64
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Transpose"
+      ],
+      "cpuMilliseconds": 1.128500000000713,
+      "cpuSamples": [
+        1.1807000000007974,
+        0.9175999999988562,
+        0.9765999999999622,
+        0.8993999999984226,
+        1.128500000000713,
+        1.7800000000006548,
+        2.8968999999997322
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 5.000699999998687,
+          "residentMilliseconds": 0.608700000000681,
+          "boundaryMilliseconds": 2.3791000000001077,
+          "speedupResident": 1.8539510432059314,
+          "speedupBoundary": 0.47433903577010716,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 0.6206999999994878,
+              "boundaryMilliseconds": 2.5388999999995576
+            },
+            {
+              "graphMilliseconds": 0.6242000000002008,
+              "boundaryMilliseconds": 2.39220000000023
+            },
+            {
+              "graphMilliseconds": 0.4816000000009808,
+              "boundaryMilliseconds": 2.3791000000001077
+            },
+            {
+              "graphMilliseconds": 0.46450000000004366,
+              "boundaryMilliseconds": 2.2330000000001746
+            },
+            {
+              "graphMilliseconds": 0.7738000000008469,
+              "boundaryMilliseconds": 3.0023000000001048
+            },
+            {
+              "graphMilliseconds": 0.5793000000012398,
+              "boundaryMilliseconds": 2.319100000000617
+            },
+            {
+              "graphMilliseconds": 0.608700000000681,
+              "boundaryMilliseconds": 2.363499999999476
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 6.8281000000006316,
+          "residentMilliseconds": 1.6095000000004802,
+          "boundaryMilliseconds": 4.076900000000023,
+          "speedupResident": 0.7011494252875902,
+          "speedupBoundary": 0.27680345360462766,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 2.383399999998801,
+              "boundaryMilliseconds": 4.090199999998731
+            },
+            {
+              "graphMilliseconds": 1.3901999999998225,
+              "boundaryMilliseconds": 3.720100000000457
+            },
+            {
+              "graphMilliseconds": 1.6095000000004802,
+              "boundaryMilliseconds": 4.438099999999395
+            },
+            {
+              "graphMilliseconds": 2.087600000000748,
+              "boundaryMilliseconds": 4.166900000000169
+            },
+            {
+              "graphMilliseconds": 2.3733999999985826,
+              "boundaryMilliseconds": 4.076900000000023
+            },
+            {
+              "graphMilliseconds": 1.1287000000011176,
+              "boundaryMilliseconds": 3.227100000000064
+            },
+            {
+              "graphMilliseconds": 0.7312000000001717,
+              "boundaryMilliseconds": 2.67069999999876
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "gather-embedding-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            8192,
+            1024
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X1",
+          "shape": [
+            2,
+            511
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Gather"
+      ],
+      "cpuMilliseconds": 0.8485000000000582,
+      "cpuSamples": [
+        0.8485000000000582,
+        0.8186999999998079,
+        0.8283999999985099,
+        0.8287000000000262,
+        2.1336999999984982,
+        1.1134000000001834,
+        1.7981999999992695
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 17.994199999999182,
+          "residentMilliseconds": 0.5797000000002299,
+          "boundaryMilliseconds": 2.378499999998894,
+          "speedupResident": 1.4636881145415244,
+          "speedupBoundary": 0.35673743956293996,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 0.744700000001103,
+              "boundaryMilliseconds": 2.696300000001429
+            },
+            {
+              "graphMilliseconds": 0.6223000000009051,
+              "boundaryMilliseconds": 2.5025000000005093
+            },
+            {
+              "graphMilliseconds": 0.6102000000009866,
+              "boundaryMilliseconds": 2.352899999999863
+            },
+            {
+              "graphMilliseconds": 0.47339999999894644,
+              "boundaryMilliseconds": 2.2735999999986234
+            },
+            {
+              "graphMilliseconds": 0.5344999999997526,
+              "boundaryMilliseconds": 2.2132999999994354
+            },
+            {
+              "graphMilliseconds": 0.561599999999089,
+              "boundaryMilliseconds": 2.378499999998894
+            },
+            {
+              "graphMilliseconds": 0.5797000000002299,
+              "boundaryMilliseconds": 2.5226000000002387
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 17.90140000000065,
+          "residentMilliseconds": 1.1731999999992695,
+          "boundaryMilliseconds": 3.114400000000387,
+          "speedupResident": 0.723235594954472,
+          "speedupBoundary": 0.272444130490609,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 1.304600000001301,
+              "boundaryMilliseconds": 3.6696000000010827
+            },
+            {
+              "graphMilliseconds": 1.0079999999998108,
+              "boundaryMilliseconds": 3.114400000000387
+            },
+            {
+              "graphMilliseconds": 1.3176000000003114,
+              "boundaryMilliseconds": 3.4994000000006054
+            },
+            {
+              "graphMilliseconds": 1.3894000000000233,
+              "boundaryMilliseconds": 3.3627999999989697
+            },
+            {
+              "graphMilliseconds": 1.1731999999992695,
+              "boundaryMilliseconds": 3.1084999999984575
+            },
+            {
+              "graphMilliseconds": 1.150100000000748,
+              "boundaryMilliseconds": 2.8245000000006257
+            },
+            {
+              "graphMilliseconds": 0.8668000000016036,
+              "boundaryMilliseconds": 2.721000000001368
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "reshape-long",
+      "inputs": [
+        {
+          "name": "X0",
+          "shape": [
+            2,
+            511,
+            4096
+          ],
+          "dataType": 1
+        },
+        {
+          "name": "X1",
+          "shape": [
+            2
+          ],
+          "dataType": 1
+        }
+      ],
+      "operators": [
+        "Reshape"
+      ],
+      "cpuMilliseconds": 5.1260999999994965,
+      "cpuSamples": [
+        5.268500000000131,
+        5.089599999999336,
+        5.362300000000687,
+        2.3576999999986583,
+        5.1260999999994965,
+        6.511099999999715,
+        3.8717000000015105
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 14.342199999999139,
+          "residentMilliseconds": 2.577900000000227,
+          "boundaryMilliseconds": 9.559499999999389,
+          "speedupResident": 1.9884789945300614,
+          "speedupBoundary": 0.5362309744233301,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 2.8597000000008848,
+              "boundaryMilliseconds": 9.69970000000103
+            },
+            {
+              "graphMilliseconds": 2.196799999997893,
+              "boundaryMilliseconds": 9.578599999997095
+            },
+            {
+              "graphMilliseconds": 2.306300000000192,
+              "boundaryMilliseconds": 9.559499999999389
+            },
+            {
+              "graphMilliseconds": 2.8915000000015425,
+              "boundaryMilliseconds": 9.631199999999808
+            },
+            {
+              "graphMilliseconds": 2.73410000000149,
+              "boundaryMilliseconds": 9.249100000000908
+            },
+            {
+              "graphMilliseconds": 2.577900000000227,
+              "boundaryMilliseconds": 9.471199999999953
+            },
+            {
+              "graphMilliseconds": 1.9468000000015309,
+              "boundaryMilliseconds": 9.025300000001153
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 15.53360000000248,
+          "residentMilliseconds": 2.870500000000902,
+          "boundaryMilliseconds": 9.596600000000763,
+          "speedupResident": 1.7857864483532087,
+          "speedupBoundary": 0.5341579309337775,
+          "maxError": 0,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 2.6273000000001048,
+              "boundaryMilliseconds": 9.342899999999645
+            },
+            {
+              "graphMilliseconds": 2.870500000000902,
+              "boundaryMilliseconds": 9.596600000000763
+            },
+            {
+              "graphMilliseconds": 2.872800000001007,
+              "boundaryMilliseconds": 9.76169999999911
+            },
+            {
+              "graphMilliseconds": 2.688799999999901,
+              "boundaryMilliseconds": 9.12619999999879
+            },
+            {
+              "graphMilliseconds": 2.4936999999990803,
+              "boundaryMilliseconds": 8.739699999998265
+            },
+            {
+              "graphMilliseconds": 3.2057000000022526,
+              "boundaryMilliseconds": 9.749600000002829
+            },
+            {
+              "graphMilliseconds": 3.0908999999992375,
+              "boundaryMilliseconds": 10.134299999997893
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "onnx-chain-long",
+      "inputs": [
+        {
+          "name": "A",
+          "dataType": 1,
+          "shape": [
+            2,
+            511,
+            1024
+          ]
+        },
+        {
+          "name": "B",
+          "dataType": 1,
+          "shape": [
+            1024,
+            4096
+          ]
+        },
+        {
+          "name": "bias",
+          "dataType": 1,
+          "shape": [
+            4096
+          ]
+        },
+        {
+          "name": "scale",
+          "dataType": 1,
+          "shape": [
+            4096
+          ]
+        }
+      ],
+      "operators": [
+        "MatMul",
+        "Add",
+        "Relu",
+        "LayerNormalization",
+        "Softmax"
+      ],
+      "cpuMilliseconds": 399.09000000000015,
+      "cpuSamples": [
+        456.1095999999998,
+        424.08699999999953,
+        399.09000000000015,
+        404.1329000000005,
+        389.53830000000016,
+        387.4831000000013,
+        375.96819999999934
+      ],
+      "gpu": {
+        "nvidia": {
+          "device": {
+            "vendor": "nvidia",
+            "architecture": "lovelace",
+            "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+            "description": "D3D12 driver version 32.0.16.1060",
+            "isFallbackAdapter": false,
+            "powerPreference": "high-performance",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 15.969499999999243,
+          "residentMilliseconds": 29.14020000000164,
+          "boundaryMilliseconds": 36.22400000000198,
+          "speedupResident": 13.695513414457611,
+          "speedupBoundary": 11.01728136042343,
+          "maxError": 4.307366907596588e-9,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 29.50409999999829,
+              "boundaryMilliseconds": 36.3086000000003
+            },
+            {
+              "graphMilliseconds": 58.38119999999981,
+              "boundaryMilliseconds": 65.15820000000167
+            },
+            {
+              "graphMilliseconds": 29.14020000000164,
+              "boundaryMilliseconds": 36.22400000000198
+            },
+            {
+              "graphMilliseconds": 31.184400000001915,
+              "boundaryMilliseconds": 38.00080000000162
+            },
+            {
+              "graphMilliseconds": 28.553100000000995,
+              "boundaryMilliseconds": 36.09400000000096
+            },
+            {
+              "graphMilliseconds": 27.994800000000396,
+              "boundaryMilliseconds": 34.94230000000243
+            },
+            {
+              "graphMilliseconds": 27.911299999999756,
+              "boundaryMilliseconds": 34.93449999999939
+            }
+          ]
+        },
+        "intel": {
+          "device": {
+            "vendor": "intel",
+            "architecture": "xe-lpg",
+            "device": "intel-r-arc-tm-140t-gpu-32gb-",
+            "description": "D3D12 driver version 32.0.101.8860",
+            "isFallbackAdapter": false,
+            "powerPreference": "low-power",
+            "timestampQuery": false,
+            "maxBufferSize": 268435456,
+            "maxStorageBufferBindingSize": 134217728
+          },
+          "uploadMilliseconds": 16.52049999999872,
+          "residentMilliseconds": 34.48570000000109,
+          "boundaryMilliseconds": 41.33820000000196,
+          "speedupResident": 11.572622855270085,
+          "speedupBoundary": 9.654266513780987,
+          "maxError": 4.3655745685100555e-9,
+          "additionalUploads": 0,
+          "samples": [
+            {
+              "graphMilliseconds": 38.58599999999933,
+              "boundaryMilliseconds": 45.112600000000384
+            },
+            {
+              "graphMilliseconds": 34.095500000003085,
+              "boundaryMilliseconds": 40.96820000000298
+            },
+            {
+              "graphMilliseconds": 34.48570000000109,
+              "boundaryMilliseconds": 41.33820000000196
+            },
+            {
+              "graphMilliseconds": 33.41929999999775,
+              "boundaryMilliseconds": 39.76979999999821
+            },
+            {
+              "graphMilliseconds": 36.16149999999834,
+              "boundaryMilliseconds": 43.11360000000059
+            },
+            {
+              "graphMilliseconds": 31.586299999999028,
+              "boundaryMilliseconds": 37.57340000000113
+            },
+            {
+              "graphMilliseconds": 72.40300000000207,
+              "boundaryMilliseconds": 78.79130000000077
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sourceSha256": {
+    "benchmark-operators.mjs": "6bdd756011b3333f074a72687a544d357c3f47135a7b29465716db7b76b123ce",
+    "benchmark-chain.json": "0044fc78f51caeffe22e47b6948535da537073eae9a59bb5fe954cb039aa20cd",
+    "worker-backend.mjs": "764f70d1e6fa71aedca6c022196c7abb98dc13e02539b793705c3d2a846d9453",
+    "webgpu.worker.mjs": "ede8d208fb844f80c40f11d73d8f5ad8d01729b2a67249cb006bdb3720fb25ba",
+    "webgpu.backend.mjs": "0a63f504eb063e9bcaeeaf3942329745903d496cc1f12516ace80e5f04b00555",
+    "package-lock.json": "80cc5f6c38b8a306f693ed87ce5de40f45c6642a4b41b47b324d946714c558bc",
+    "onnx/device.backend.ts": "5fa6c627ab1ed278ac3ac17a20ff704210af38e2dac93aaf49f939b33c757cd4",
+    "onnx/webgpu/operators.shader.ts": "2f14cab9aef93a4d1323ec15c8104543f612628cd2bfd841caf3eeba10d44022",
+    "onnx/webgpu/webgpu.backend.ts": "d472c90cadde8a8e65674626526c7096d7150453b1a2f99e4b0146fdcb15ca82",
+    "onnx/webgpu/matmul.shader.ts": "3acc95e73110d6582d8f3d1b7f0dc0b4a6f3d307f95f7fe157517eb6c2ecb3ea"
+  }
+}

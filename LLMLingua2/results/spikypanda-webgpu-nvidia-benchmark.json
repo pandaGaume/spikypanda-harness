@@ -1,0 +1,275 @@
+{
+  "status": "passed",
+  "device": {
+    "vendor": "nvidia",
+    "architecture": "lovelace",
+    "device": "nvidia-geforce-rtx-4050-laptop-gpu",
+    "description": "D3D12 driver version 32.0.16.1060",
+    "isFallbackAdapter": false,
+    "powerPreference": "high-performance",
+    "timestampQuery": false,
+    "maxBufferSize": 1073741824,
+    "maxStorageBufferBindingSize": 1073741824
+  },
+  "backend": "Native ONNX graph with WebGPU operator kernels; CPU control and shape kernels",
+  "modelSha256": "34360e77b6c501d083baa05126534612363f1c0f88dc338515da1ed0855e7b52",
+  "operators": 2366,
+  "gpuNodes": 824,
+  "warmups": 1,
+  "repetitions": 3,
+  "frames": {
+    "2056ba81302be6383350053c037380ebb49fc03836c5cc157194b9d1e0ce9ecc": {
+      "shape": [
+        1,
+        22
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.4547596999999987,
+          "seconds": 0.4550432000000001,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.42008690000000204,
+          "seconds": 0.4202943000000014,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.45214689999999974,
+          "seconds": 0.45239129999999933,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.45239129999999933
+    },
+    "14a8dd80411ad522d70d49a58ceb4b83fb202a688e074cb182dfa74ef5967e13": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.5648593000000001,
+          "seconds": 0.5652277000000031,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5288883999999998,
+          "seconds": 0.5291336999999985,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5320081000000028,
+          "seconds": 0.5323377,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.5323377
+    },
+    "96aad6ebca301577d1240361f472f81684781951014ab08073dcec5c8c1a614e": {
+      "shape": [
+        1,
+        23
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.5512502000000022,
+          "seconds": 0.5516100000000006,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5920537999999979,
+          "seconds": 0.5923269,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6234186999999983,
+          "seconds": 0.6236770999999972,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.5923269
+    },
+    "62a261f0ba839a5d8fcf2cf144ccd8d65025c081941e524686f898adbeaa511f": {
+      "shape": [
+        3,
+        9
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.7374825999999993,
+          "seconds": 0.7377629000000016,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6730625,
+          "seconds": 0.6733058999999993,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6552955000000001,
+          "seconds": 0.6555388999999996,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.6733058999999993
+    },
+    "4d9aaf958a502a87144c3b7d816f5fc25d251c0c33817eb7dffd5383f3cba92a": {
+      "shape": [
+        3,
+        15
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.6560227000000014,
+          "seconds": 0.6562595000000001,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.6420508000000009,
+          "seconds": 0.6422822000000015,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5751291999999995,
+          "seconds": 0.5753669000000009,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.6422822000000015
+    },
+    "959dc94a672c06a044f27dc90c60a13465db77654db9f5dd148fdc67328e8935": {
+      "shape": [
+        2,
+        9
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.5553588000000018,
+          "seconds": 0.5556821999999992,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5323938999999991,
+          "seconds": 0.5326270999999979,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.541124200000002,
+          "seconds": 0.5414003000000012,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.5414003000000012
+    },
+    "02ed7bfef42e264819a2d1b5644cd135589498745b364b7f66ae0b8864721acf": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.5338191000000007,
+          "seconds": 0.5340979000000007,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5110252999999975,
+          "seconds": 0.5112593000000015,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5065201000000016,
+          "seconds": 0.5067497999999978,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.5112593000000015
+    },
+    "e0ab2c1bc4051fb237acd1d78a05510d58552bb9fa41e989f629dcf8adc2e6f3": {
+      "shape": [
+        1,
+        16
+      ],
+      "samples": [
+        {
+          "residentSeconds": 0.5207981999999974,
+          "seconds": 0.5210279999999984,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5547335999999996,
+          "seconds": 0.5551345000000001,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 0.5132642999999952,
+          "seconds": 0.5134963999999964,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 0.5210279999999984
+    },
+    "1bb6dadd1081bdc04605b3271d20ba2f0096b166048e34c7d3a5ecf99f73a7ac": {
+      "shape": [
+        2,
+        511
+      ],
+      "samples": [
+        {
+          "residentSeconds": 2.480232799999998,
+          "seconds": 2.480409099999997,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 2.4441152,
+          "seconds": 2.4443415999999996,
+          "uploads": 120,
+          "downloads": 1
+        },
+        {
+          "residentSeconds": 2.4934912000000042,
+          "seconds": 2.4937382999999973,
+          "uploads": 120,
+          "downloads": 1
+        }
+      ],
+      "medianSeconds": 2.480409099999997
+    }
+  },
+  "sourceSha256": {
+    "run-model.mjs": "56652450f3810dd6e6ccea555f36a93438631439cae9f5be01fc7529377c4490",
+    "webgpu.backend.mjs": "ed44223deb707f02fabc08c488ea26395a7d9aab54c7168e78bae5f7787b4b6d",
+    "webgpu.worker.mjs": "04d4c87ec7748426612018af0ef7799ec6c1fd21ed1017726d3c2ca696be3256",
+    "worker-backend.mjs": "764f70d1e6fa71aedca6c022196c7abb98dc13e02539b793705c3d2a846d9453"
+  },
+  "weightUploadSeconds": 1.4899071999999995,
+  "weightBytes": 2235781128,
+  "validationReport": "validation-spikypanda-webgpu-nvidia.json",
+  "exactCompressedOutputs": 8
+}
