@@ -1,4 +1,4 @@
-import { cloneable, RuntimeNode, type IPortDescriptor } from "@spiky-panda/core";
+import { cloneable, RuntimeNode, type IPortDescriptor } from "@cyanmycelium/graph-core";
 import type { ICapabilityNeed, IHarnessGraphNode, JsonValue } from "../contracts/graph.js";
 
 /** Nœud Core restauré depuis data par serialize/deserialize natifs. */
@@ -11,7 +11,7 @@ export class HarnessGraphNode extends RuntimeNode implements IHarnessGraphNode {
   @cloneable public readonly needs: readonly ICapabilityNeed[] = [];
   @cloneable public readonly config: JsonValue = {};
 
-  public override fire(): never {
+  public override fire(): void {
     throw new Error("Resolver non implémenté dans la proposition : " + this.resolver);
   }
 }

@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { Channel, RuntimeGraph, RuntimeNode } from "@spiky-panda/core";
+import { Channel, RuntimeGraph, RuntimeNode } from "@cyanmycelium/graph-core";
 import { buildReferenceGraph } from "../dist/graphs/reference.js";
 import { HarnessGraphFactory } from "../dist/graph/factory.js";
 

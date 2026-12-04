@@ -1,4 +1,4 @@
-import { LinkRegistry, NodeRegistry } from "@spiky-panda/core";
+import { LinkRegistry, NodeRegistry } from "@cyanmycelium/graph-core";
 import type { IHarnessGraphFactory } from "../contracts/factory.js";
 import { HarnessGraphNode } from "./nodes.js";
 import { HarnessLink } from "./links.js";

@@ -1,4 +1,4 @@
-import type { IChannel, IPortDescriptor, IRuntimeGraph, IRuntimeNode } from "@spiky-panda/core";
+import type { IChannel, IPortDescriptor, IRuntimeGraph, IRuntimeNode } from "@cyanmycelium/graph-core";
 
 /** Le métamodèle de graphe et d'exécution est celui de Core. */
 export type JsonValue = null | boolean | number | string | readonly JsonValue[] | { readonly [key: string]: JsonValue };

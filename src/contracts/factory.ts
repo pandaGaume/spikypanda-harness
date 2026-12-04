@@ -1,4 +1,4 @@
-import type { ILinkRegistry, INodeRegistry } from "@spiky-panda/core";
+import type { ILinkRegistry, INodeRegistry } from "@cyanmycelium/graph-core";
 
 /** Les factories de nœuds et de liens sont les registres natifs de Core. */
 export interface IHarnessGraphFactory {

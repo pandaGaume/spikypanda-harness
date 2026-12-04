@@ -1,6 +1,12 @@
 # Harness industriel
 
-Cette base contient une **proposition d'implémentation à contrôler**, pas un moteur opérationnel.
+Cette base contient un **premier graphe de décision exécutable**, construit et exécuté par `@cyanmycelium/graph-core`. Le grand graphe industriel de référence reste une proposition ; ses résolveurs ne sont pas tous implémentés.
+
+Le [graphe de décision](src/graphs/decision.json) relie boucle, branchements, raisonneur et actions MCP dans une même topologie. Les agents sont des sessions distinctes parcourant les mêmes nœuds, avec leurs propres données, services et connexions. Le seul moteur utilisé est le runtime de graphe Core, y compris pour les boucles asynchrones. Aucun contrôleur de mission externe ne déroule les étapes.
+
+Voir la [reprise architecturale et le mode d'emploi](doc/graphe-decision-executable.md) pour les contrats, les tests et les limites de ce premier lot. L'apprentissage topologique archivé reste exploratoire, hors du chemin nominal.
+
+Le [deuxième lot](doc/reprise-conduite-delegation.md) ajoute les circuits de conduite et la délégation locale : `AgentSession`, liens de projection et de retour, corrélation des tentatives et branches indépendantes pendant l'attente d'un spécialiste. La [topologie commune](src/graphs/agents.json) comprend ces régions et leurs actions MCP. Voir aussi la [liste des slots à reprendre](doc/slots-reprise.md), avec leurs sources et leur état réel.
 
 Le harness est le graphe avec ses runtimes. Les sessions portent les contextes. L'ordre, les branches, les attentes et les reprises sont définis par les relations du graphe.
 
@@ -23,12 +29,12 @@ Le prototype précédent est conservé dans `archive/exploration-2026-10-10/`, a
 
 ## Vérification
 
-Après installation des dépendances de développement, `npm run check` vérifie les contrats TypeScript. `npm run build:proposal` compile la proposition dans `dist/`, puis `npm run inspect:proposal` vérifie et résume la topologie chargée depuis le JSON. `npm test` contrôle les registres, la restauration et le refus des définitions incomplètes. Ces commandes ne lancent aucun agent ni appel externe.
+Après installation des dépendances de développement, `npm run check` vérifie les contrats TypeScript. `npm run build` compile dans `dist/` ; `build:proposal` reste disponible pour compatibilité. `npm run inspect:proposal` résume le grand graphe de référence. `npm test` vérifie chargement, exécution cyclique, isolation des sessions et échanges MCP. Un test démarre un broker réel sur une adresse locale avec des identités de test ; aucun modèle distant, recherche web ou équipement matériel n'est appelé.
 
-Le graphe est une instance native `RuntimeGraph`, construite avec `RuntimeGraphBuilder`. `IHarnessGraph` étend `IRuntimeGraph` avec sa version et ses points d'entrée. `IHarnessGraphNode` étend `IRuntimeNode` et `IHarnessLink` étend `IChannel`. Les classes concrètes héritent de `RuntimeNode` et `Channel`. Les resolvers métier, le raccordement des sessions et le stockage restent à implémenter ; les nœuds signalent explicitement cette absence si on tente de les exécuter.
+Le graphe est une instance native `RuntimeGraph`, construite avec les mécanismes de graph-core. `IHarnessGraph` étend `IRuntimeGraph` avec sa version et ses points d'entrée. `IHarnessGraphNode` étend `IRuntimeNode` et `IHarnessLink` étend `IChannel`. Les classes concrètes héritent de `RuntimeNode` et `Channel`. Les nœuds `DecisionNode` sont exécutables dans une `DecisionSession`. Les nœuds génériques de la grande proposition continuent à signaler explicitement l'absence de leurs résolveurs.
 
-Pour ce workspace de développement, la dépendance broker pointe vers le paquet du dépôt voisin `../mcp-broker/node/packages/broker`. Cela permet de contrôler les contrats réellement construits dans ce dépôt. Une distribution future devra référencer une version publiée compatible.
+Les dépendances sont des paquets publiés sur npm, en versions exactes : `@cyanmycelium/mcp-core` 1.6.0, `@cyanmycelium/mcp-broker` 1.15.0 et `@cyanmycelium/graph-core` 0.2.0. Les tests s'exécutent contre ces paquets, sans lien vers un dépôt voisin.
 
-La dépendance SpikyPanda Core utilise le paquet local `../../spikypanda/packages/dev/core`, déjà employé par le prototype. Le JSON est la source de la topologie ; `materializeSubGraphInto` de Core assure création, désérialisation et câblage natif, en utilisant son builder.
+Le modèle de graphe et son exécution viennent de `@cyanmycelium/graph-core` (Apache-2.0), extrait de SpikyPanda Core ; le harness ne dépend plus du dépôt SpikyPanda. Le JSON est la source de la topologie ; `materializeSubGraphInto` de graph-core assure création, désérialisation et câblage natif, en utilisant son builder.
 
 La topologie expose `buildReferenceGraph(factory: IHarnessGraphFactory)`. L'hôte fournit les registres natifs `INodeRegistry` et `ILinkRegistry`, qui créent symétriquement nœuds et liens par `typeId`. Le script d'inspection choisit `HarnessGraphFactory` ; la définition du graphe n'importe aucun constructeur concret du harness et ne crée pas de singleton à l'import.

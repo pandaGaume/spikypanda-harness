@@ -1,4 +1,4 @@
-import { Channel, cloneable } from "@spiky-panda/core";
+import { Channel, cloneable } from "@cyanmycelium/graph-core";
 import type { IHarnessLink } from "../contracts/graph.js";
 
 /** Créé sans extrémités ; Core restaure data puis raccorde les ports et nœuds. */

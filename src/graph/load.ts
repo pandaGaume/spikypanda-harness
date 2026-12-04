@@ -1,4 +1,4 @@
-import { materializeSubGraphInto, RuntimeGraph } from "@spiky-panda/core";
+import { materializeSubGraphInto, RuntimeGraph } from "@cyanmycelium/graph-core";
 import type { IHarnessGraphFactory } from "../contracts/factory.js";
 import type { IHarnessGraph, IHarnessGraphNode, IHarnessLink, TriggerKind } from "../contracts/graph.js";
 

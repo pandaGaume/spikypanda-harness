@@ -90,7 +90,7 @@ La simulation est ici obligatoire pour le scénario de contrôle. Les scénarios
 
 ## 5. Spécialisations de Core
 
-Le métamodèle de graphe et d'exécution est fourni par `@spiky-panda/core`. Les contrats génériques locaux `IGraphNode`, `IGraphLink` et `IGraphDefinition` sont supprimés.
+Le métamodèle de graphe et d'exécution est fourni par `@cyanmycelium/graph-core`. Les contrats génériques locaux `IGraphNode`, `IGraphLink` et `IGraphDefinition` sont supprimés.
 
 ```typescript
 interface IHarnessGraphNode extends IRuntimeNode { /* informations du harness */ }
